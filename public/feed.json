@@ -25,7 +25,7 @@
       "70-14-05-400-022"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:46.320779+00:00",
+    "scrapedAt": "2026-12-10T01:23:21.284315+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -49,7 +49,7 @@
     "pdfItems": "1. Public Hearing for Special Land Use for 559 10th Street\n2. Site Plan for 559 10th Street\n3. Public Hearing for Ordinance 198 Permitting Camping Trailers as\n4. Public Hearing for Ordinance 199 Setbacks for Energy Storage Systems\n1. Semi-Truck Ordinance\n3. Data Center Ordinance",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:35.713485+00:00",
+    "scrapedAt": "2026-12-10T01:22:21.784395+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -73,6 +73,28 @@
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
+    "id": "1ab873dfacd00743",
+    "county": "Ottawa",
+    "source": "Jamestown Charter Township Planning Commission",
+    "title": "Planning Commission Agenda 2026-12-15",
+    "date": "2026-12-15",
+    "dateDisplay": "Tue, Dec 15",
+    "time": "",
+    "summary": "• Renewables Language Draft",
+    "details": "",
+    "link": "https://twp.jamestown.mi.us/wp-content/uploads/2026/12/Planning-Commission-Agenda-2026-12-15-1.pdf",
+    "tag": "Upcoming",
+    "docType": "Agenda",
+    "topics": [
+      "Industrial"
+    ],
+    "pdfItems": "• Renewables Language Draft",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-10T01:23:46.470850+00:00",
+    "sourceId": "OTT-JAME-TWP-PC"
+  },
+  {
     "id": "f24ca2737a56f2b9",
     "county": "Allegan",
     "source": "Leighton Township Planning Commission",
@@ -83,13 +105,13 @@
     "summary": "",
     "details": "PDF extraction failed on the latest check; previously extracted content is retained.",
     "link": "https://leightontownship.org/wp-content/uploads/2026/12/PC-Agenda-12-9-26.pdf",
-    "tag": "Upcoming",
+    "tag": "Recent",
     "docType": "Agenda",
     "topics": [],
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:16:57.525654+00:00",
+    "scrapedAt": "2026-12-10T01:22:35.002772+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -103,13 +125,13 @@
     "summary": "",
     "details": "PDF extraction failed on the latest check; previously extracted content is retained.",
     "link": "http://waytwp.org/wp-content/uploads/2026/11/Notice-of-Public-Hearing-Planning-Commission.pdf",
-    "tag": "Upcoming",
+    "tag": "Recent",
     "docType": "",
     "topics": [],
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:17:21.569406+00:00",
+    "scrapedAt": "2026-12-10T01:22:54.885456+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -178,7 +200,7 @@
     "pdfItems": "a. Gravel Ordinance Discussion",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:13.144066+00:00",
+    "scrapedAt": "2026-12-10T01:22:48.166896+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
   },
   {
@@ -198,7 +220,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:27.132525+00:00",
+    "scrapedAt": "2026-12-10T01:22:59.677345+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -302,7 +324,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:46.900742+00:00",
+    "scrapedAt": "2026-12-10T01:23:22.992723+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -322,7 +344,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:47.499360+00:00",
+    "scrapedAt": "2026-12-10T01:23:24.369311+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -385,7 +407,7 @@
     "pdfItems": "5. Site Plan 89 10th Street\n6. Site Plan 1175 M-89 Qdoba",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:35.884418+00:00",
+    "scrapedAt": "2026-12-10T01:22:21.992306+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -407,7 +429,7 @@
     ],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-08T22:18:15.647668+00:00",
+    "scrapedAt": "2026-12-10T01:23:52.897339+00:00",
     "sourceId": "OTT-PORT-TWP-PC"
   },
   {
@@ -429,7 +451,7 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:18:06.413721+00:00",
+    "scrapedAt": "2026-12-10T01:23:46.756547+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -455,7 +477,7 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:18:06.294841+00:00",
+    "scrapedAt": "2026-12-10T01:23:46.706754+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -475,7 +497,7 @@
     "topics": [],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-08T22:16:32.642674+00:00",
+    "scrapedAt": "2026-12-10T01:22:18.266404+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -498,7 +520,7 @@
     ],
     "pdfItems": "• Battery Energy Storage Systems Ordinance- Public Hearing\n• Special Land Use Review- Wineries, breweries, distilleries\n• Data Center Ordinance Review\n• Zoning Board of Appeals report - PC Rep Jon Denhof\n• Zoning Report",
     "parcels": [],
-    "scrapedAt": "2026-12-08T22:17:33.784703+00:00",
+    "scrapedAt": "2026-12-10T01:23:09.387902+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
   },
   {
@@ -524,7 +546,7 @@
       "70-14-27-100-032"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:48.505958+00:00",
+    "scrapedAt": "2026-12-10T01:23:26.303572+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -548,7 +570,7 @@
     "pdfItems": "1. Public Hearing for Ordinance 198 Permitting Camping Trailers as\n2. Public Hearing for Ordinance 199 Setbacks for Energy Storage Systems\n4. Site Plan 1175 M-89 Qdoba\n5. Site Plan 89 10th Street\n1. Semi-Truck Ordinance\n3. Data Center Ordinance",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:35.957591+00:00",
+    "scrapedAt": "2026-12-10T01:22:22.104184+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -568,7 +590,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:49.115352+00:00",
+    "scrapedAt": "2026-12-10T01:23:28.131434+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -672,7 +694,7 @@
     "pdfItems": "5. Approval of October 5, 2026 Planning Commission minutes by Joe Jacquot, Seconded by Bruce Zeinstra,\n6. Approval of November 2, 2026 Planning Commission minutes by Joe Jacquot, Seconded by Bruce Zeinstra,\nA. Deanna Hunter mentioned the current mining locations and their violations that Jay Knoper had\n9. Site Plan Review: None\n• Special Use Application - Great Lakes Excavating Service – 11907 40th Avenue &",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:27.547915+00:00",
+    "scrapedAt": "2026-12-10T01:22:59.981960+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -695,7 +717,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:23.504810+00:00",
+    "scrapedAt": "2026-12-10T01:22:56.136810+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -738,7 +760,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:23.751420+00:00",
+    "scrapedAt": "2026-12-10T01:22:56.390173+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -780,7 +802,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:56.946559+00:00",
+    "scrapedAt": "2026-12-10T01:22:34.620527+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -800,7 +822,7 @@
     "topics": [],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-08T22:17:07.115153+00:00",
+    "scrapedAt": "2026-12-10T01:22:42.114043+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
   },
   {
@@ -824,7 +846,7 @@
     "pdfItems": "a) Extension Request – Blazing Solar – Request for 1-Year Extension of Site Plan\nb) Selkirk Lake Cell Tower-Special Use Permit/Site Plan Review – PPN 03-24-021-017-\na) Discussion – Gun Lake Storage Status Update – 2870 10th Street\nb) Discussion – Kay Herp Temporary Dwelling SUP Status Update – 1060 129th Avenue\nc) Discussion – Data Center Ordinance – Example ordinances for review",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:22.827864+00:00",
+    "scrapedAt": "2026-12-10T01:22:55.709711+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -844,7 +866,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:16:57.639120+00:00",
+    "scrapedAt": "2026-12-10T01:22:35.184958+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -864,7 +886,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:16:57.587523+00:00",
+    "scrapedAt": "2026-12-10T01:22:35.094554+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -971,7 +993,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the proposed\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board has\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:50.199720+00:00",
+    "scrapedAt": "2026-12-10T01:23:29.838776+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1079,7 +1101,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:51.191471+00:00",
+    "scrapedAt": "2026-12-10T01:23:31.611627+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1125,7 +1147,7 @@
     "pdfItems": "• Special Use Application - Great Lakes Excavating Service – 11907 40th Avenue &\n8. Site Plan Review: None",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:27.840266+00:00",
+    "scrapedAt": "2026-12-10T01:23:00.488163+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -1230,7 +1252,7 @@
     "pdfItems": "1. Zoning Text Amendment Ordlnance\n1. Motion - Deleeuw made a motion to table the ordinance untit next\n5. Adutt day care, assisted llving",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:18:16.477940+00:00",
+    "scrapedAt": "2026-12-10T01:23:53.857409+00:00",
     "sourceId": "OTT-PORT-TWP-PC"
   },
   {
@@ -1270,7 +1292,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:52.492668+00:00",
+    "scrapedAt": "2026-12-10T01:23:33.266375+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1294,7 +1316,7 @@
     "pdfItems": "1. Ordinance 199 Setbacks for Energy Storage Systems\n1. Semi-Truck Ordinance\n3. Data Center Ordinance\n4. Ordinance 198 Permitting Camping Trailers as Emergency Temporary\n9. Zoning Administrator Comments",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:36.172867+00:00",
+    "scrapedAt": "2026-12-10T01:22:22.361089+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -1314,7 +1336,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:51.842166+00:00",
+    "scrapedAt": "2026-12-10T01:23:32.286840+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1357,7 +1379,7 @@
     "pdfItems": "• 2026 Master Plan Map-The Planning Commissioners discussed two versions of the updated\n• Data Centers Text Amendment-The Planning Commissioners decided to postpone further",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:18:06.644394+00:00",
+    "scrapedAt": "2026-12-10T01:23:46.895601+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -1380,7 +1402,7 @@
     "pdfItems": "• 2026 Master Plan Map\n• Data Centers Text Amendment",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:18:06.823844+00:00",
+    "scrapedAt": "2026-12-10T01:23:46.978525+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -1423,7 +1445,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:27.996329+00:00",
+    "scrapedAt": "2026-12-10T01:23:00.884525+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -1472,7 +1494,7 @@
       "70-12-22-200-022",
       "70-12-06-200-004"
     ],
-    "scrapedAt": "2026-12-08T22:18:10.603915+00:00",
+    "scrapedAt": "2026-12-10T01:23:48.931708+00:00",
     "sourceId": "OTT-OLIV-TWP-PC"
   },
   {
@@ -1495,7 +1517,7 @@
     "pdfItems": "a. High Grade Materials - Utility Scale Solar Array - Special Land Use and Site Plan\na. Data Centers draft amendment\nb. Battery Energy Storage Systems draft amendment",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:57.711470+00:00",
+    "scrapedAt": "2026-12-10T01:22:35.293176+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -1518,7 +1540,7 @@
     "pdfItems": "6. Public Comment #1: Collin Kummerfeldt, representative of Apex Energy/Blazing Star Solar, stated\na. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also\nb. Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870 10th St, (Parcel\ni. The applicant had provided an updated site plan that was reviewed by Rebecca Harvey\nv. Brenner made a motion with support from Standish to table the Site Plan Review\nc. Data Center Ordinance: Chairman Brenner let the planning commission members know that",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:22.383494+00:00",
+    "scrapedAt": "2026-12-10T01:22:55.297260+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -1564,7 +1586,7 @@
     ],
     "pdfItems": "• Special Land Use Review- Wineries\n• Battery Energy Storage Systems Ordinance Review\n• Data Center Ordinance Review\n• Zoning Board of Appeals report - PC Rep Jon Denhof\n• Zoning Report",
     "parcels": [],
-    "scrapedAt": "2026-12-08T22:17:33.784796+00:00",
+    "scrapedAt": "2026-12-10T01:23:09.387996+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
   },
   {
@@ -1586,7 +1608,7 @@
     "pdfItems": "G. Zoning Board of Appeals: n/a",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:57.174864+00:00",
+    "scrapedAt": "2026-12-10T01:22:34.901954+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -1609,7 +1631,7 @@
     "pdfItems": "E. Any regulatory modification from traditional district requirements shall be approved through a\nF. A table shall be provided on the final site plan which specifically details all deviations from the\na. The objectives of the PUD and how it relates to the Intent of the PUD District, as\nd. Proposed deed restrictions, covenants, or similar legal instruments to be used within\nD. The proposed project is consistent with the spirit and intent of the PUD District, as described in\nE. The proposed PUD meets all the site plan requirements of this Chapter, respective of being either a\nF. Any proposed modification or deviation from any zoning district or other zoning requirement",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:53.582475+00:00",
+    "scrapedAt": "2026-12-10T01:23:34.690685+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1752,7 +1774,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:54.246660+00:00",
+    "scrapedAt": "2026-12-10T01:23:36.120641+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1912,7 +1934,7 @@
     "pdfItems": "a. Gravel Ordinance Discussion:\n• Webb: §10.46.B and C: Restructure these subsections to clarify the differences\n• Ade, Zuiderveen: §10.46.D.1: Replace term “gravel roads” with “public” or\n• Webb: §10.46.F.5: Typo: “mining of” should be changed to “mining or.”",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:14.330353+00:00",
+    "scrapedAt": "2026-12-10T01:22:48.638931+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
   },
   {
@@ -1935,7 +1957,7 @@
     "pdfItems": "A. Zoning Map Amendment Application\n• Gary Zeinstra – 8783 Lake Michigan Drive\n8. Site Plan Review: None\nA. Special Use Application",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:29.032158+00:00",
+    "scrapedAt": "2026-12-10T01:23:04.038419+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -2001,7 +2023,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:17:28.683544+00:00",
+    "scrapedAt": "2026-12-10T01:23:03.479991+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -2021,7 +2043,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:16:35.549840+00:00",
+    "scrapedAt": "2026-12-10T01:22:21.538437+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -2044,7 +2066,7 @@
     "pdfItems": "5. Site Plan for 596 10th Street",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:36.229324+00:00",
+    "scrapedAt": "2026-12-10T01:22:22.460203+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -2109,7 +2131,7 @@
     ],
     "pdfItems": "• Battery Energy Storage Systems Review\n• Data Center Review (Tabled at previous meeting after discussion)\n• Zoning Board of Appeals report - PC Rep Jon Denhof\n• Zoning Report",
     "parcels": [],
-    "scrapedAt": "2026-12-08T22:17:33.784845+00:00",
+    "scrapedAt": "2026-12-10T01:23:09.388048+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
   },
   {
@@ -2129,7 +2151,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:29.171966+00:00",
+    "scrapedAt": "2026-12-10T01:23:04.472437+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -2168,7 +2190,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:17:24.237652+00:00",
+    "scrapedAt": "2026-12-10T01:22:56.754075+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -2234,7 +2256,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:23.934524+00:00",
+    "scrapedAt": "2026-12-10T01:22:56.529525+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -2296,7 +2318,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-08T22:16:35.639642+00:00",
+    "scrapedAt": "2026-12-10T01:22:21.626181+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -2320,7 +2342,7 @@
     "pdfItems": "1. Site Plan for 995 106th Ave.\n2. Semi-Truck Ordinance\n2. Data Center Ordinance\n3. Ordinance 198 Permitting Camping Trailers as Emergency Temporary\n9. Zoning Administrator Comments",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:36.296228+00:00",
+    "scrapedAt": "2026-12-10T01:22:22.568795+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -2359,7 +2381,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:55.420814+00:00",
+    "scrapedAt": "2026-12-10T01:23:38.156850+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2398,7 +2420,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:54.831140+00:00",
+    "scrapedAt": "2026-12-10T01:23:37.145343+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2418,7 +2440,7 @@
     "topics": [],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-08T22:16:32.642820+00:00",
+    "scrapedAt": "2026-12-10T01:22:18.266545+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -2483,7 +2505,7 @@
       "70-18-15-300-022"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:18:07.987927+00:00",
+    "scrapedAt": "2026-12-10T01:23:48.076757+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -2505,7 +2527,7 @@
     "pdfItems": "• Seeking a pole barn in front of the dwelling\n• Seeking an Event Barn in the Agricultural and Rural Residential District",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:18:08.166224+00:00",
+    "scrapedAt": "2026-12-10T01:23:48.162405+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -2554,7 +2576,7 @@
       "70-12-31-300-006",
       "70-12-31-300-008"
     ],
-    "scrapedAt": "2026-12-08T22:18:10.603982+00:00",
+    "scrapedAt": "2026-12-10T01:23:48.931770+00:00",
     "sourceId": "OTT-OLIV-TWP-PC"
   },
   {
@@ -2575,226 +2597,5 @@
     "parcels": [],
     "scrapedAt": "2026-09-14T16:55:58.674274+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
-  },
-  {
-    "id": "dde58564848575ef",
-    "county": "Allegan",
-    "source": "Leighton Township Planning Commission",
-    "title": "Minutes",
-    "date": "2026-09-10",
-    "dateDisplay": "Thu, Sep 10",
-    "time": "",
-    "summary": "F. Planning Commission Report: Trustee Hooker reported that there was a rezone request approved AG to\nG. Zoning Board of Appeals: n/a",
-    "details": "",
-    "link": "https://leightontownship.org/wp-content/uploads/2026/11/09.10.26.pdf",
-    "tag": "Recent",
-    "docType": "Minutes",
-    "topics": [
-      "Zoning"
-    ],
-    "pdfItems": "F. Planning Commission Report: Trustee Hooker reported that there was a rezone request approved AG to\nG. Zoning Board of Appeals: n/a",
-    "parcels": [],
-    "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:57.469946+00:00",
-    "sourceId": "ALG-LEIG-TWP-PC"
-  },
-  {
-    "id": "e28f90a09f0c20c1",
-    "county": "Allegan",
-    "source": "Otsego Township Planning Commission",
-    "title": "September 9, 2026",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "• Concerns regarding language when ordinances are being reviewed to identify sources as\na. Public Hearing for Special Use: Harmoni Towers: Case Number 26-03\nc. The proposed use will generate virtually no traffic after construction, only occasional",
-    "details": "",
-    "link": "https://www.otsegotownship.org/wp-content/uploads/2026/10/09.09.2026-APPROVED-PC-Meeting-Minutes.pdf",
-    "tag": "Recent",
-    "docType": "Minutes",
-    "topics": [
-      "Zoning",
-      "Housing"
-    ],
-    "pdfItems": "• Concerns regarding language when ordinances are being reviewed to identify sources as\na. Public Hearing for Special Use: Harmoni Towers: Case Number 26-03\nc. The proposed use will generate virtually no traffic after construction, only occasional",
-    "parcels": [],
-    "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:13.856790+00:00",
-    "sourceId": "ALG-OTSE-TWP-PC"
-  },
-  {
-    "id": "db5fb3bac6c5902b",
-    "county": "Allegan",
-    "source": "Saugatuck Township Planning Commission",
-    "title": "Administrative Assistant Position Opening",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "Saugatuck Township is seeking an Administrative Assistant to support the Offices of Building, Zoning, and Treasury. Role Summary: As Administrative Assistant, you will be the welcoming face and vital operational [&#8230;] The post Administrative Assistant Position Opening appeared first on Saugatuck Township .",
-    "details": "",
-    "link": "https://saugatucktownshipmi.gov/administrative-assistant-position-opening/",
-    "tag": "Recent",
-    "docType": "",
-    "topics": [
-      "Zoning",
-      "Housing"
-    ],
-    "pdfItems": "• Collect, monitor, and issue (when approved) Building, Zoning, and Rental permits. This requires the\n• Collect deposits and fees associated with Building, Zoning, Rental and Assessing Departments.",
-    "parcels": [],
-    "scrapedAt": "2026-09-10T14:58:42.031391+00:00",
-    "sourceId": "ALG-SAUG-TWP-PC"
-  },
-  {
-    "id": "cebe2b4f323c84a4",
-    "county": "Allegan",
-    "source": "Leighton Township Planning Commission",
-    "title": "Agenda",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "a. Rezoning Request - Doug Helmholdt - 1064142nd Avenue\na. Data Centers draft amendment\nb. Battery Energy Storage Systems draft amendment",
-    "details": "",
-    "link": "https://leightontownship.org/wp-content/uploads/2026/09/PC-Agenda-9-9-26.pdf",
-    "tag": "Recent",
-    "docType": "Agenda",
-    "topics": [
-      "Zoning",
-      "Industrial"
-    ],
-    "pdfItems": "a. Rezoning Request - Doug Helmholdt - 1064142nd Avenue\na. Data Centers draft amendment\nb. Battery Energy Storage Systems draft amendment",
-    "parcels": [],
-    "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:58.072029+00:00",
-    "sourceId": "ALG-LEIG-TWP-PC"
-  },
-  {
-    "id": "ba24e1edbe1dc402",
-    "county": "Allegan",
-    "source": "Laketown Township Planning Commission",
-    "title": "Minutes",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "",
-    "details": "",
-    "link": "http://laketowntwp.org/wp-content/uploads/2026/09/090926BdMinutes.pdf",
-    "tag": "Recent",
-    "docType": "Minutes",
-    "topics": [],
-    "pdfItems": "",
-    "parcels": [],
-    "scrapedAt": "2026-09-18T14:54:13.150617+00:00",
-    "sourceId": "ALG-LAKE-TWP-PC"
-  },
-  {
-    "id": "a4aec368c21a0622",
-    "county": "Allegan",
-    "source": "Wayland Township Planning Commission",
-    "title": "9-9-26 draft",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "a. Public Hearing: An application for Special Use from Jack and Kay Herp, property owners at 3207\nb. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also known\na. Preliminary Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870\nb. Data Center Ordinance: Miner gave an update from the Data Center Seminar hosted by PCI on",
-    "details": "",
-    "link": "http://waytwp.org/wp-content/uploads/2026/09/9-9-26-draft.pdf",
-    "tag": "Recent",
-    "docType": "Minutes",
-    "topics": [
-      "Zoning",
-      "Industrial"
-    ],
-    "pdfItems": "a. Public Hearing: An application for Special Use from Jack and Kay Herp, property owners at 3207\nb. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also known\na. Preliminary Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870\nb. Data Center Ordinance: Miner gave an update from the Data Center Seminar hosted by PCI on",
-    "parcels": [],
-    "pdfStatus": "parsed",
-    "scrapedAt": "2026-10-20T15:37:45.145152+00:00",
-    "sourceId": "ALG-WAYL-TWP-PC"
-  },
-  {
-    "id": "a2aca7c9aaf6aab5",
-    "county": "Allegan",
-    "source": "Otsego Township Planning Commission",
-    "title": "September 9, 2026",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "a. Gravel Ordinance Discussion\nb. Battery Storage Ordinance Discussion\nc. Data Center Ordinance Discussion\na. Harmoni Towers – Special User Permit\nb. Jim Szilagyi of Lakeshore Golf Properties, LLC - Text amendment\ni. Text amendment to the Otsego Township Zoning Ordinance to\nc. Master Plan - Comment and take action on recommending or not",
-    "details": "",
-    "link": "https://www.otsegotownship.org/wp-content/uploads/2026/08/090926-PC-Agenda.pdf",
-    "tag": "Recent",
-    "docType": "Agenda",
-    "topics": [
-      "Zoning",
-      "Industrial"
-    ],
-    "pdfItems": "a. Gravel Ordinance Discussion\nb. Battery Storage Ordinance Discussion\nc. Data Center Ordinance Discussion\na. Harmoni Towers – Special User Permit\nb. Jim Szilagyi of Lakeshore Golf Properties, LLC - Text amendment\ni. Text amendment to the Otsego Township Zoning Ordinance to\nc. Master Plan - Comment and take action on recommending or not",
-    "parcels": [],
-    "pdfStatus": "parsed",
-    "scrapedAt": "2026-09-29T16:52:06.285403+00:00",
-    "sourceId": "ALG-OTSE-TWP-PC"
-  },
-  {
-    "id": "3529ab80577c14c9",
-    "county": "Allegan",
-    "source": "Leighton Township Planning Commission",
-    "title": "Minutes",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "a. Rezoning Request – Doug Helmholdt – 1064 142nd Ave (AG to C-2). This was originally\na. Data Centers draft amendment. Kotrba reviewed a draft data center ordinance that included\nb. Battery Energy Storage Systems draft amendment. Kotrba reviewed a draft BESS ordinance\nc. Short-Term Rental Ordinance. Kortba provided an updated draft of the short-term rental zoning",
-    "details": "",
-    "link": "https://leightontownship.org/wp-content/uploads/2026/09/PC-Minutes-09-09-26.pdf",
-    "tag": "Recent",
-    "docType": "Minutes",
-    "topics": [
-      "Zoning",
-      "Housing",
-      "Industrial"
-    ],
-    "pdfItems": "a. Rezoning Request – Doug Helmholdt – 1064 142nd Ave (AG to C-2). This was originally\na. Data Centers draft amendment. Kotrba reviewed a draft data center ordinance that included\nb. Battery Energy Storage Systems draft amendment. Kotrba reviewed a draft BESS ordinance\nc. Short-Term Rental Ordinance. Kortba provided an updated draft of the short-term rental zoning",
-    "parcels": [],
-    "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:16:57.999968+00:00",
-    "sourceId": "ALG-LEIG-TWP-PC"
-  },
-  {
-    "id": "25cba0b8a3a81225",
-    "county": "Allegan",
-    "source": "Laketown Township Planning Commission",
-    "title": "Agenda",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "",
-    "details": "",
-    "link": "https://laketowntwp.org/wp-content/uploads/2026/09/090926BdAgendaV2.pdf",
-    "tag": "Recent",
-    "docType": "Minutes",
-    "topics": [],
-    "pdfItems": "",
-    "parcels": [],
-    "scrapedAt": "2026-09-05T13:49:34.487349+00:00",
-    "sourceId": "ALG-LAKE-TWP-PC"
-  },
-  {
-    "id": "06225cbb54caccd4",
-    "county": "Allegan",
-    "source": "Wayland Township Planning Commission",
-    "title": "9-9-26",
-    "date": "2026-09-09",
-    "dateDisplay": "Wed, Sep 9",
-    "time": "",
-    "summary": "a. Public Hearing: An application for Special Use from Jack and Kay Herp, property owners at 3207\nb. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also known\na. Preliminary Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870\nb. Data Center Ordinance: Miner gave an update from the Data Center Seminar hosted by PCI on",
-    "details": "",
-    "link": "http://waytwp.org/wp-content/uploads/2026/10/9-9-26.pdf",
-    "tag": "Recent",
-    "docType": "Minutes",
-    "topics": [
-      "Zoning",
-      "Industrial"
-    ],
-    "pdfItems": "a. Public Hearing: An application for Special Use from Jack and Kay Herp, property owners at 3207\nb. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also known\na. Preliminary Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870\nb. Data Center Ordinance: Miner gave an update from the Data Center Seminar hosted by PCI on",
-    "parcels": [],
-    "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-08T22:17:21.974823+00:00",
-    "sourceId": "ALG-WAYL-TWP-PC"
   }
 ]
