@@ -31,3 +31,5 @@ __pycache__/
 .venv/
 !config/pulsefeed_master_sources.xlsx
 ~$*.xlsx
+
+.pulse-cache/
