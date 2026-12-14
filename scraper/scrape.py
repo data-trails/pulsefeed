@@ -16,6 +16,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin, urlparse, unquote
 from pathlib import Path
+from pdf_cache import PdfCache
 from source_workbook import WORKBOOK, REGISTRY, compile_registry, read_tables, atomic_json
 from collection import (parse_date, link_date, document_link, planning_link, request_bytes,
                         begin_source, source_diagnostics, record_issue)
@@ -112,6 +113,7 @@ def detect_doc_type(url: str, title: str, pdf_text: str = "") -> str:
 # ---------------------------------------------------------------------------
 
 MAX_PDF_BYTES = 10 * 1024 * 1024  # 10 MB
+PDF_CACHE = PdfCache(None)
 
 # ---------------------------------------------------------------------------
 # Regex
@@ -249,16 +251,20 @@ def extract_agenda_items(text: str) -> str:
     return "\n".join(items[:15])
 
 
+def _extract_pdf_text(raw: bytes) -> str:
+    with pdfplumber.open(io.BytesIO(raw)) as pdf:
+        return "\n".join(page.extract_text() or "" for page in pdf.pages[:6])
+
+
 def _fetch_pdf_text(pdf_url: str) -> str:
     raw = fetch_pdf_bytes(pdf_url)
     if not raw:
         return ""
     try:
-        with pdfplumber.open(io.BytesIO(raw)) as pdf:
-            text = "\n".join(page.extract_text() or "" for page in pdf.pages[:6])
-            if not text.strip():
-                record_issue(f"PDF has no extractable text in the first six pages; OCR may be needed: {pdf_url}")
-            return text
+        text = PDF_CACHE.extract(raw, _extract_pdf_text)
+        if not text.strip():
+            record_issue(f"PDF has no extractable text in the first six pages; OCR may be needed: {pdf_url}")
+        return text
     except Exception as exc:
         record_issue(f"PDF parse error {pdf_url}: {exc}")
         return ""
@@ -694,6 +700,8 @@ def main():
         global parse_pdf_full
         parse_pdf_full = lambda url: {"items": "", "parcels": [], "doc_type": ""}
     feed_path = args.output_dir / "feed.json"
+    global PDF_CACHE
+    PDF_CACHE = PdfCache(None if isolated else Path(__file__).resolve().parent.parent / '.pulse-cache')
     existing = load_existing(feed_path)
     collected, reports, trials = [], [], []
     for source in sources:
