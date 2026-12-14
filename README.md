@@ -1,7 +1,7 @@
 # PulseFeed
 
 Planning Commission updates for Allegan and Ottawa counties. A Python collector
-writes a static JSON feed; the React/Vite app displays it on Azure Static Web Apps.
+writes a static JSON feed; the React/Vite app displays it on Netlify.
 
 ## Source management
 
@@ -101,16 +101,11 @@ Pull requests run configuration checks, Python regression tests, lint and build.
 The original 39-source fixture protects names, operational endpoints and ID parity;
 update it deliberately when approving a production expansion.
 
-The existing scheduled workflow is unchanged in this draft. It collects and
-commits `public/feed.json`; it does not commit `public/source-status.json` or
-deploy the refreshed data. Publishing source results and adding automatic daily
-Azure deployment remain unfinished. Changes to scheduled publishing were blocked
-by automatic approval review and need separate authorization.
+The daily GitHub Actions workflow commits both public JSON files. Production builds read the latest public data directly from the main branch on raw.githubusercontent.com; local development reads local files. Set VITE_FEED_BASE_URL to override the data origin when building a preview or using a different host.
 
-For a reviewed manual release, run the collector, include both generated public
-JSON files in the release, and deploy Vite's `dist/` output. The Azure push/PR
-workflow now points to `dist/`. Commits made with `GITHUB_TOKEN` do not trigger
-another push workflow, so daily collection alone does not ensure a website refresh.
+Netlify builds with npm run build and publishes dist. The ignore command in netlify.toml skips builds when only feed.json and source-status.json change. Verify the connected Netlify repository, production branch and ignore settings before switching plans. GitHub raw delivery may have caching or availability limits; the UI reports fetch failures rather than pretending to have fresh data.
+
+Successful PDF text extraction is cached by SHA-256 content hash in .pulse-cache and restored by GitHub Actions between runs. Documents are still downloaded to verify content changes; unchanged PDFs skip text extraction. Isolated trials do not write to this cache. Unreadable documents are not cached. The cache is best-effort and versioned; bump its version when extraction semantics change.
 
 The Sources tab shows all in-scope sources and their latest collection outcome.
 An unavailable feed shows an error; it never substitutes fictional sample updates.
