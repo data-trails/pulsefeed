@@ -89,6 +89,21 @@ coverage before adding production endpoints and promoting a candidate. A 200
 response, or zero matches, does not prove complete coverage. HTTP 202 verification
 pages, access blocks, timeouts and PDF errors are reported explicitly.
 
+### Optional browser-assisted candidate trial
+
+```bash
+pip install -r scraper/requirements-browser.txt
+python -m playwright install chromium
+python scraper/scrape.py --include-candidates --browser-trial --discovery-only --output-dir /tmp/pulsefeed-browser
+```
+
+Add repeatable --source SOURCE-ID flags to restrict the trial. Browser rendering
+runs only for ready-for-testing candidates when the standard HTML collector
+returns no records. It does not bypass access restrictions, authenticate, click
+arbitrary controls, or promote candidates. Review candidate-feed.json and
+source-status.json before approving any source. Repeat without --discovery-only
+to verify PDF extraction. A zero-record result does not establish completeness.
+
 ## Checks and deployment
 
 ```bash
