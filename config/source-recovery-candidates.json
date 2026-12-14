@@ -4,6 +4,7 @@
     "handler": "joomla",
     "endpoints": {
       "pages": [
+        "https://hct.holland.mi.us/planning-commission-agendas/",
         "https://hct.holland.mi.us/planning-commission-minutes/"
       ]
     },
@@ -26,5 +27,23 @@
       "rss": ""
     },
     "note": "Official planning page; document coverage and runner connectivity require testing."
+  },
+  {
+    "sourceId": "OTT-OLIV-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://olivetownship-mi.gov/planning-commission/",
+      "rss": ""
+    },
+    "note": "New government domain verified; public notices also at https://olivetownship-mi.gov/announcements/."
+  },
+  {
+    "sourceId": "OTT-COOP-CITY-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://cityofcoopersville.com/government/agendas-minutes/",
+      "rss": ""
+    },
+    "note": "Recent official documents present despite no_matches. Investigate meeting context and date parsing."
   }
 ]
