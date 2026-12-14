@@ -16,6 +16,8 @@ import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin, urlparse, unquote
 from pathlib import Path
+from pdf_cache import PdfCache
+from browser_collection import render_public_page
 from source_workbook import WORKBOOK, REGISTRY, compile_registry, read_tables, atomic_json
 from collection import (parse_date, link_date, document_link, planning_link, request_bytes,
                         begin_source, source_diagnostics, record_issue)
@@ -112,6 +114,7 @@ def detect_doc_type(url: str, title: str, pdf_text: str = "") -> str:
 # ---------------------------------------------------------------------------
 
 MAX_PDF_BYTES = 10 * 1024 * 1024  # 10 MB
+PDF_CACHE = PdfCache(None)
 
 # ---------------------------------------------------------------------------
 # Regex
@@ -249,16 +252,20 @@ def extract_agenda_items(text: str) -> str:
     return "\n".join(items[:15])
 
 
+def _extract_pdf_text(raw: bytes) -> str:
+    with pdfplumber.open(io.BytesIO(raw)) as pdf:
+        return "\n".join(page.extract_text() or "" for page in pdf.pages[:6])
+
+
 def _fetch_pdf_text(pdf_url: str) -> str:
     raw = fetch_pdf_bytes(pdf_url)
     if not raw:
         return ""
     try:
-        with pdfplumber.open(io.BytesIO(raw)) as pdf:
-            text = "\n".join(page.extract_text() or "" for page in pdf.pages[:6])
-            if not text.strip():
-                record_issue(f"PDF has no extractable text in the first six pages; OCR may be needed: {pdf_url}")
-            return text
+        text = PDF_CACHE.extract(raw, _extract_pdf_text)
+        if not text.strip():
+            record_issue(f"PDF has no extractable text in the first six pages; OCR may be needed: {pdf_url}")
+        return text
     except Exception as exc:
         record_issue(f"PDF parse error {pdf_url}: {exc}")
         return ""
@@ -386,9 +393,9 @@ def enrich_with_pdf(item: dict) -> dict:
 # HTML source scraper — finds PDFs not surfaced by RSS
 # ---------------------------------------------------------------------------
 
-def scrape_html_source(source: dict, existing_ids: set[str]) -> list[dict]:
+def scrape_html_source(source: dict, existing_ids: set[str], *, browser=False) -> list[dict]:
     """Collect dated PC downloads, including one-level document landing pages."""
-    soup = fetch_html(source["url"])
+    soup = render_public_page(source["url"]) if browser else fetch_html(source["url"])
     if soup is None:
         return []
     page_url = soup._source_url or source["url"]
@@ -631,7 +638,7 @@ def load_existing(path=FEED_PATH) -> list[dict]:
     return data
 
 
-def collect_source(source):
+def collect_source(source, *, browser_trial=False):
     runtime = {**source, **source["endpoints"]}
     handler = source["handler"]
     ids = set()
@@ -641,7 +648,10 @@ def collect_source(source):
             if item["id"] not in ids:
                 ids.add(item["id"])
                 items.append(enrich_with_pdf(item))
-        items.extend(scrape_html_source(runtime, ids))
+        html_items = scrape_html_source(runtime, ids)
+        if browser_trial and not html_items:
+            html_items = scrape_html_source(runtime, ids, browser=True)
+        items.extend(html_items)
         return items
     if handler == "joomla":
         return scrape_joomla_docs(runtime, ids)
@@ -681,8 +691,11 @@ def main():
     parser.add_argument("--source", action="append", help="Source ID to inspect (repeatable; requires separate output directory)")
     parser.add_argument("--include-candidates", action="store_true", help="Trial pending sources; never activates them")
     parser.add_argument("--discovery-only", action="store_true", help="Skip PDF enrichment for an isolated collection audit")
+    parser.add_argument("--browser-trial", action="store_true", help="Render public candidate pages when HTML discovery finds no records; isolated output only")
     args = parser.parse_args()
     isolated = args.output_dir.resolve() != Path(FEED_PATH).parent.resolve()
+    if args.browser_trial and not (args.include_candidates and isolated):
+        parser.error("--browser-trial requires --include-candidates and isolated output")
     if (args.source or args.include_candidates or args.discovery_only) and not isolated:
         parser.error("Trial/partial runs require --output-dir outside public/ to protect the live feed")
     sources = compile_registry(read_tables(WORKBOOK))
@@ -694,6 +707,8 @@ def main():
         global parse_pdf_full
         parse_pdf_full = lambda url: {"items": "", "parcels": [], "doc_type": ""}
     feed_path = args.output_dir / "feed.json"
+    global PDF_CACHE
+    PDF_CACHE = PdfCache(None if isolated else Path(__file__).resolve().parent.parent / '.pulse-cache')
     existing = load_existing(feed_path)
     collected, reports, trials = [], [], []
     for source in sources:
@@ -713,7 +728,7 @@ def main():
             print(f"Checking {source['id']}: {source['name']}", flush=True)
             report["checkedAt"] = datetime.now(timezone.utc).isoformat()
             try:
-                items = collect_source(source)
+                items = collect_source(source, browser_trial=args.browser_trial and pending)
             except Exception as exc:
                 record_issue(f"Collector failed: {type(exc).__name__}: {exc}")
                 items = []
@@ -730,7 +745,7 @@ def main():
     atomic_json(feed_path, output)
     atomic_json(args.output_dir / "source-status.json", {
         "checkedAt": datetime.now(timezone.utc).isoformat(),
-        "discoveryOnly": args.discovery_only, "sources": reports,
+        "discoveryOnly": args.discovery_only, "browserTrial": args.browser_trial, "sources": reports,
     })
     if args.include_candidates:
         atomic_json(args.output_dir / "candidate-feed.json", trials)

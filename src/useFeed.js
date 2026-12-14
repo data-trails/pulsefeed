@@ -1,7 +1,9 @@
 import { useState, useEffect, useCallback } from 'react';
 
+const DATA_BASE = import.meta.env.VITE_FEED_BASE_URL || (import.meta.env.PROD ? 'https://raw.githubusercontent.com/data-trails/pulsefeed/main/public/' : import.meta.env.BASE_URL);
+
 async function readJson(name, signal) {
-  const response = await fetch(`${import.meta.env.BASE_URL}${name}`, { signal, cache: 'no-store' });
+  const response = await fetch(`${DATA_BASE.replace(/\/$/, '')}/${name}`, { signal, cache: 'no-store' });
   if (!response.ok) throw new Error(`${name} unavailable`);
   return response.json();
 }
