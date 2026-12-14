@@ -125,3 +125,22 @@ Successful PDF text extraction is cached by SHA-256 content hash in .pulse-cache
 The Sources tab shows all in-scope sources and their latest collection outcome.
 An unavailable feed shows an error; it never substitutes fictional sample updates.
 Refresh fetches the published files; it does not run the Python scraper in the browser.
+
+## Source recovery and maintenance
+
+Review source health after each collection. A successful HTTP response or zero
+matches does not establish complete coverage. Store investigated replacement
+endpoints in config/source-recovery-candidates.json, separate from the governed
+workbook. Run an isolated audit:
+
+```bash
+python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery --queue-only
+python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery --browser
+```
+
+Browser mode requires the optional browser dependencies and Chromium installation.
+The Audit municipal source recovery workflow can also run the trials manually
+and upload a JSON report as an artifact. Review document titles, meeting dates,
+links, extraction status and issues. Only then edit the governed workbook and
+regenerate sources.json; update legacy fixture expectations explicitly for
+approved changes. Recovery never publishes the feed or promotes sources.
