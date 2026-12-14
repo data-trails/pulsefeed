@@ -1,0 +1,37 @@
+name: Audit municipal source recovery
+
+on:
+  workflow_dispatch:
+    inputs:
+      browser:
+        description: Enable browser fallback
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.12'
+      - run: pip install -r scraper/requirements-browser.txt
+      - if: inputs.browser
+        run: python -m playwright install --with-deps chromium
+      - name: Run isolated source recovery
+        env:
+          BROWSER_ENABLED: ${{ inputs.browser }}
+        run: |
+          flags=()
+          if [ "$BROWSER_ENABLED" = true ]; then flags+=(--browser); fi
+          python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery "${flags[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: municipal-recovery-report
+          path: /tmp/pulsefeed-recovery/recovery-report.json
+          retention-days: 14
