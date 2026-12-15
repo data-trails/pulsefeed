@@ -11,7 +11,7 @@ maintain a second list in JavaScript or Python.
 
 The imported workbook contains 52 active-scope sources: 41 production entries
 (36 automated, five manual), and 11 pending entries. Coopersville and Hudsonville
-were enabled after live archive/PDF checks; the original 39 endpoints are preserved. Its 28 `Hold - Future Scope`
+were enabled after live archive/PDF checks; the original 39 source identities are preserved. Its 28 `Hold - Future Scope`
 rows are retained in the workbook but excluded from the app and collection.
 Production means configured, not verified healthy.
 
@@ -125,3 +125,22 @@ Successful PDF text extraction is cached by SHA-256 content hash in .pulse-cache
 The Sources tab shows all in-scope sources and their latest collection outcome.
 An unavailable feed shows an error; it never substitutes fictional sample updates.
 Refresh fetches the published files; it does not run the Python scraper in the browser.
+
+## Source recovery and maintenance
+
+Review source health after each collection. A successful HTTP response or zero
+matches does not establish complete coverage. Store investigated replacement
+endpoints in config/source-recovery-candidates.json, separate from the governed
+workbook. Run an isolated audit:
+
+```bash
+python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery --queue-only
+python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery --browser
+```
+
+Browser mode requires the optional browser dependencies and Chromium installation.
+The Audit municipal source recovery workflow can also run the trials manually
+and upload a JSON report as an artifact. Review document titles, meeting dates,
+links, extraction status and issues. Only then edit the governed workbook and
+regenerate sources.json; update legacy fixture expectations explicitly for
+approved changes. Recovery never publishes the feed or promotes sources.

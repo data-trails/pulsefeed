@@ -18,9 +18,9 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5.6.0
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
@@ -30,7 +30,7 @@ jobs:
         run: pip install -r scraper/requirements.txt
 
       - name: Restore PDF extraction cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .pulse-cache
           key: pulse-pdf-v1-${{ github.run_id }}

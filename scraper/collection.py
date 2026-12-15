@@ -105,7 +105,8 @@ def document_link(url):
     return (path.endswith('.pdf') or '/pdf/' in path or
             '/agendacenter/viewfile/' in path or
             bool(re.search(r'(?:^|&)(?:ddownload|download)=', parsed.query, re.I)) or
-            path.rstrip('/').endswith('/file'))
+            path.rstrip('/').endswith('/file') or
+            bool(re.search(r'(?:^|&)layout=file(?:&|$)', parsed.query, re.I)))
 
 
 PC = re.compile(r'planning[\s_/-]*(?:commission|board)|(?:^|[\W_])pc(?:[\W_]|$)', re.I)

@@ -134,12 +134,6 @@
     },
     {
       "county": "Ottawa",
-      "name": "Spring Lake Township Planning Commission",
-      "rss": "https://springlaketwp.org/feed/",
-      "url": "https://springlaketwp.org/board/planning-commission/"
-    },
-    {
-      "county": "Ottawa",
       "name": "Tallmadge Charter Township Planning Commission",
       "rss": "https://tallmadge.com/feed/",
       "url": "https://tallmadge.com/minutes-agendas/"
@@ -225,8 +219,8 @@
       "county": "Ottawa",
       "name": "Holland Charter Township Planning Commission",
       "pages": [
-        "https://www.hct.holland.mi.us/agendas-minutes/planning-commission/agendas",
-        "https://www.hct.holland.mi.us/agendas-minutes/planning-commission/minutes"
+        "https://hct.holland.mi.us/planning-commission-agendas/",
+        "https://hct.holland.mi.us/planning-commission-minutes/"
       ]
     }
   ],
@@ -236,6 +230,12 @@
       "name": "Georgetown Charter Township Planning Commission",
       "agenda_center_url": "https://www.gtwp.com/AgendaCenter/Planning-Commission-5",
       "base_url": "https://www.gtwp.com"
+    },
+    {
+      "county": "Ottawa",
+      "name": "Spring Lake Township Planning Commission",
+      "agenda_center_url": "https://www.springlaketwp.org/AgendaCenter/Township-Planning-Commission-10",
+      "base_url": "https://www.springlaketwp.org"
     }
   ]
 }
