@@ -471,60 +471,63 @@ def scrape_joomla_docs(source: dict, existing_ids: set[str]) -> list[dict]:
         if not soup:
             continue
 
-        seen_urls: set[str] = set()
+        candidates = {}
+        for anchor in soup.select('a.docman_track_download[type="application/pdf"][href]'):
+            if document_link(urljoin(page_url, anchor["href"])) and planning_link(anchor, page_url):
+                dt = link_date(anchor)
+                if dt:
+                    candidates[urljoin(page_url, anchor["href"])] = (dt, clean(anchor.get_text(" ", strip=True)))
+
         for tag in soup.find_all(True):
-            for attr, val in tag.attrs.items():
-                if not attr.startswith("data-"):
-                    continue
-                if not isinstance(val, str):
-                    continue
-                # Joomla /file download links
-                if not (val.startswith("http") and val.rstrip("/").endswith("/file")):
-                    continue
-                if val in seen_urls or not is_pdf_relevant(val):
-                    continue
-                seen_urls.add(val)
+            for attr, value in tag.attrs.items():
+                if (attr.startswith("data-") and isinstance(value, str)
+                        and value.startswith(("http://", "https://"))
+                        and value.rstrip("/").endswith("/file")):
+                    candidates.setdefault(value, (None, ""))
 
-                item_id = make_id(source, val)
-                if item_id in existing_ids:
-                    continue
+        for val, (document_date, document_title) in candidates.items():
+            if document_date is None and not is_pdf_relevant(val):
+                continue
+            item_id = make_id(source, val)
+            if item_id in existing_ids:
+                continue
 
-                dt = date_from_url_slug(val)
-                if not dt or not is_within_window(dt):
-                    continue
+            dt = document_date or date_from_url_slug(val)
+            if not dt or not is_within_window(dt):
+                continue
 
-                # Build title from the slug segment before /file
-                slug = urlparse(val).path.rstrip("/").removesuffix("/file")
-                slug = slug.rsplit("/", 1)[-1]        # last path segment
-                slug = re.sub(r"^\d+-", "", slug)     # strip leading numeric ID
-                title = slug.replace("-", " ").title()
+            # Build title from the slug segment before /file
+            slug = urlparse(val).path.rstrip("/").removesuffix("/file")
+            slug = slug.rsplit("/", 1)[-1]        # last path segment
+            slug = re.sub(r"^\d+-", "", slug)     # strip leading numeric ID
+            title = document_title or slug.replace("-", " ").title()
 
-                print(f"    Parsing PDF: {val}")
-                result = parse_pdf_full(val)
-                pdf_items = filter_pdf_by_topic(result["items"])
-                topics = classify_topics(f"{title} {pdf_items}")
-                doc_type = detect_doc_type(val, title, result["items"])
-                time.sleep(0.5)
+            print(f"    Parsing PDF: {val}")
+            result = parse_pdf_full(val)
+            pdf_items = filter_pdf_by_topic(result["items"])
+            topics = classify_topics(f"{title} {pdf_items}")
+            doc_type = detect_doc_type(val, title, result["items"])
+            time.sleep(0.5)
 
-                existing_ids.add(item_id)
-                items.append({
-                    "id": item_id,
-                    "county": source["county"],
-                    "source": source["name"],
-                    "title": title,
-                    "date": dt.strftime("%Y-%m-%d"),
-                    "dateDisplay": format_display_date(dt),
-                    "time": "",
-                    "summary": pdf_items[:400] if pdf_items else "",
-                    "details": "",
-                    "link": val,
-                    "tag": classify_tag(dt),
-                    "docType": doc_type,
-                    "topics": topics,
-                    "pdfItems": pdf_items,
-                    "parcels": result["parcels"], "pdfStatus": result.get("status", "unchecked"),
-                    "scrapedAt": datetime.now(timezone.utc).isoformat(),
-                })
+            existing_ids.add(item_id)
+            items.append({
+                "id": item_id,
+                "county": source["county"],
+                "source": source["name"],
+                "title": title,
+                "date": dt.strftime("%Y-%m-%d"),
+                "dateDisplay": format_display_date(dt),
+                "time": "",
+                "summary": pdf_items[:400] if pdf_items else "",
+                "details": "",
+                "link": val,
+                "tag": classify_tag(dt),
+                "docType": doc_type,
+                "topics": topics,
+                "pdfItems": pdf_items,
+                "parcels": result["parcels"], "pdfStatus": result.get("status", "unchecked"),
+                "scrapedAt": datetime.now(timezone.utc).isoformat(),
+            })
 
     return items
 

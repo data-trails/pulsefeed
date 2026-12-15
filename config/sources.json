@@ -426,14 +426,14 @@
     "county": "Ottawa",
     "name": "Holland Charter Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://www.hct.holland.mi.us/agendas-minutes/planning-commission",
+    "url": "https://hct.holland.mi.us/agendas-minutes/",
     "deploymentStatus": "Production",
     "handler": "joomla",
-    "notes": "Merged duplicate minutes-specific row; discarded misspelling and shifted feed.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nBoth ordered agendas and minutes endpoints remain deployed; public parent URL is not a replacement.\nPrevious Scraper Type: html.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
+    "notes": "Merged duplicate minutes-specific row; discarded misspelling and shifted feed.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nBoth ordered agendas and minutes endpoints remain deployed; public parent URL is not a replacement.\nPrevious Scraper Type: html.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.\n2026-12-15: Replaced both relocated archive URLs. Live test recovered 6 agenda/minutes PDFs via DOCman layout=file links. HTML packets remain separately scoped.",
     "endpoints": {
       "pages": [
-        "https://www.hct.holland.mi.us/agendas-minutes/planning-commission/agendas",
-        "https://www.hct.holland.mi.us/agendas-minutes/planning-commission/minutes"
+        "https://hct.holland.mi.us/planning-commission-agendas/",
+        "https://hct.holland.mi.us/planning-commission-minutes/"
       ]
     }
   },
@@ -525,13 +525,13 @@
     "county": "Ottawa",
     "name": "Spring Lake Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://springlaketwp.org/board/planning-commission/",
+    "url": "https://www.springlaketwp.org/AgendaCenter/Township-Planning-Commission-10",
     "deploymentStatus": "Production",
-    "handler": "rss_html",
-    "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious workbook RSS Feed: https://springlaketwp.org/feed. Production RSS URL is copied verbatim from JSON.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
+    "handler": "civicplus",
+    "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious workbook RSS Feed: https://springlaketwp.org/feed. Production RSS URL is copied verbatim from JSON.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.\n2026-12-15: Replaced former RSS and planning page with the official township-only CivicPlus Agenda Center category; live trial returned 6 parsed PDFs. Shared township/village portal root is excluded.",
     "endpoints": {
-      "rss": "https://springlaketwp.org/feed/",
-      "url": "https://springlaketwp.org/board/planning-commission/"
+      "agenda_center_url": "https://www.springlaketwp.org/AgendaCenter/Township-Planning-Commission-10",
+      "base_url": "https://www.springlaketwp.org"
     }
   },
   {

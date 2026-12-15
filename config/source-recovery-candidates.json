@@ -1,0 +1,49 @@
+[
+  {
+    "sourceId": "OTT-HOLL-TWP-PC",
+    "handler": "joomla",
+    "endpoints": {
+      "pages": [
+        "https://hct.holland.mi.us/planning-commission-agendas/",
+        "https://hct.holland.mi.us/planning-commission-minutes/"
+      ]
+    },
+    "note": "New archive verified; inspect new layout=file links before promotion. Packets HTML also available at https://hct.holland.mi.us/planning-commission-packets/."
+  },
+  {
+    "sourceId": "OTT-SPRL-TWP-PC",
+    "handler": "civicplus",
+    "endpoints": {
+      "agenda_center_url": "https://www.springlaketwp.org/AgendaCenter/Township-Planning-Commission-10",
+      "base_url": "https://www.springlaketwp.org"
+    },
+    "note": "Official township-specific category; shared portal also contains village records."
+  },
+  {
+    "sourceId": "ALG-HOPK-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://www.hopkinstownship.org/planning-and-zoning/",
+      "rss": ""
+    },
+    "note": "Official planning page; document coverage and runner connectivity require testing."
+  },
+  {
+    "sourceId": "OTT-OLIV-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://olivetownship-mi.gov/planning-commission/",
+      "rss": ""
+    },
+    "note": "New government domain verified; public notices also at https://olivetownship-mi.gov/announcements/."
+  },
+  {
+    "sourceId": "OTT-COOP-CITY-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://cityofcoopersville.com/government/agendas-minutes/",
+      "rss": ""
+    },
+    "note": "Recent official documents present despite no_matches. Investigate meeting context and date parsing."
+  }
+]
