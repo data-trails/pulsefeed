@@ -14,6 +14,7 @@ from collection import parse_date
 from source_workbook import REGISTRY, ROOT, atomic_json
 
 CANDIDATE = re.compile(r'planning[\s_-]*(?:commission|board)|\bpc\b|\bjoint[\s_-]+meeting', re.I)
+PLANNING_BODY = re.compile(r"planning[\s_-]+(?:commission|board)", re.I)
 DOCUMENT = re.compile(r'\bagenda\b|\bminutes\b|\bpacket\b|\bnotice\b', re.I)
 MONTHS = 'January February March April May June July August September October November December'.split()
 
@@ -23,7 +24,7 @@ def compare_document(header, current, start, end):
     heading = '\n'.join(line for line in header.splitlines() if line.strip())
     heading = re.split(r'(?m)^\s*1[.)]\s|\bcalled the meeting to order\b', heading, maxsplit=1, flags=re.I)[0][:650]
     meeting_date = parse_date(heading)
-    body = CANDIDATE.search(heading)
+    body = PLANNING_BODY.search(heading)
     kind = DOCUMENT.search(heading)
     if not heading:
         return {'status': 'needs_ocr'}

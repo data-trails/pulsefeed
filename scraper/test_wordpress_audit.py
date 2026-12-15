@@ -34,3 +34,7 @@ class WordpressAuditTest(unittest.TestCase):
     def test_previous_meeting_in_agenda_body_is_ignored(self):
         heading = 'AGENDA\nPLANNING COMMISSION\n1. Approval of minutes of September 2, 2026'
         self.assertEqual(self.check(heading)['status'], 'manual_review')
+
+    def test_other_joint_meeting_requires_review(self):
+        heading = 'AGENDA\nJOINT MEETING OF CITY COUNCIL AND DDA\nDecember 14, 2026'
+        self.assertEqual(self.check(heading)['status'], 'manual_review')
