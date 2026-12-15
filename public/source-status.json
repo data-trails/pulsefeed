@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T20:43:12.746700+00:00",
+  "checkedAt": "2026-12-15T08:27:47.479252+00:00",
   "discoveryOnly": false,
   "browserTrial": false,
   "sources": [
     {
       "sourceId": "ALG-ALLE-TWP-PC",
       "name": "Allegan Township Planning Commission",
-      "checkedAt": "2026-12-14T20:40:50.342337+00:00",
+      "checkedAt": "2026-12-15T08:26:34.349732+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -24,7 +24,7 @@
     {
       "sourceId": "ALG-CHES-TWP-PC",
       "name": "Cheshire Township Planning Commission",
-      "checkedAt": "2026-12-14T20:40:52.775460+00:00",
+      "checkedAt": "2026-12-15T08:26:36.840350+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -50,27 +50,32 @@
     {
       "sourceId": "ALG-FILL-TWP-PC",
       "name": "Fillmore Township Planning Commission",
-      "checkedAt": "2026-12-14T20:40:53.122794+00:00",
+      "checkedAt": "2026-12-15T08:26:36.994315+00:00",
       "itemsFound": 0,
-      "status": "no_matches",
-      "issues": [],
+      "status": "error",
+      "issues": [
+        "https://fillmoretownship.org/feed/: HTTP 202: document content not available",
+        "https://fillmoretownship.org/board-minutes/: HTTP 202: document content not available"
+      ],
       "requests": 2,
-      "successfulRequests": 2
+      "successfulRequests": 0
     },
     {
       "sourceId": "ALG-GANG-TWP-PC",
       "name": "Ganges Township Planning Commission",
-      "checkedAt": "2026-12-14T20:40:53.831032+00:00",
+      "checkedAt": "2026-12-15T08:26:37.157352+00:00",
       "itemsFound": 0,
-      "status": "no_matches",
-      "issues": [],
+      "status": "error",
+      "issues": [
+        "https://www.gangestownship.org/Planning-Commission-Meetings-Archive.html: HTTP 202: document content not available"
+      ],
       "requests": 1,
-      "successfulRequests": 1
+      "successfulRequests": 0
     },
     {
       "sourceId": "ALG-GUNP-TWP-PC",
       "name": "Gun Plain Township Planning Commission",
-      "checkedAt": "2026-12-14T20:40:54.470255+00:00",
+      "checkedAt": "2026-12-15T08:26:37.251773+00:00",
       "itemsFound": 10,
       "status": "partial",
       "issues": [
@@ -83,7 +88,7 @@
     {
       "sourceId": "ALG-HEAT-TWP-PC",
       "name": "Heath Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:00.009916+00:00",
+      "checkedAt": "2026-12-15T08:26:40.746926+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -93,32 +98,33 @@
     {
       "sourceId": "ALG-HOPK-TWP-PC",
       "name": "Hopkins Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:03.438011+00:00",
+      "checkedAt": "2026-12-15T08:26:43.634313+00:00",
       "itemsFound": 0,
       "status": "error",
       "issues": [
-        "https://www.hopkinstownship.org/feed: HTTPSConnectionPool(host='www.hopkinstownship.org', port=443): Read timed out. (read timeout=20)",
-        "https://www.hopkinstownship.org/board-minutes/: HTTPSConnectionPool(host='www.hopkinstownship.org', port=443): Read timed out. (read timeout=20)"
+        "Conflicting document dates: https://www.hopkinstownship.org/wp-content/uploads/2026/01/11-26-24-Hopkins-Township-Planning-Commission-minutes.pdf",
+        "Conflicting document dates: https://www.hopkinstownship.org/wp-content/uploads/2022/10/1-28-20-Hopkins-Township-Planning-Commission-minutes.pdf"
+      ],
+      "requests": 2,
+      "successfulRequests": 2
+    },
+    {
+      "sourceId": "ALG-LAKE-TWP-PC",
+      "name": "Laketown Township Planning Commission",
+      "checkedAt": "2026-12-15T08:26:48.419000+00:00",
+      "itemsFound": 0,
+      "status": "error",
+      "issues": [
+        "https://laketowntwp.org/feed: HTTP 202: document content not available",
+        "https://laketowntwp.org/boards-commissions/: HTTP 202: document content not available"
       ],
       "requests": 2,
       "successfulRequests": 0
     },
     {
-      "sourceId": "ALG-LAKE-TWP-PC",
-      "name": "Laketown Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:44.665292+00:00",
-      "itemsFound": 1,
-      "status": "partial",
-      "issues": [
-        "PDF has no extractable text in the first six pages; OCR may be needed: https://laketowntwp.org/wp-content/uploads/2023/07/BoardApptForm.pdf"
-      ],
-      "requests": 4,
-      "successfulRequests": 4
-    },
-    {
       "sourceId": "ALG-LEE-TWP-PC",
       "name": "Lee Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:47.205723+00:00",
+      "checkedAt": "2026-12-15T08:26:48.656651+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -128,7 +134,7 @@
     {
       "sourceId": "ALG-LEIG-TWP-PC",
       "name": "Leighton Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:47.685927+00:00",
+      "checkedAt": "2026-12-15T08:26:48.941975+00:00",
       "itemsFound": 5,
       "status": "partial",
       "issues": [
@@ -150,7 +156,7 @@
     {
       "sourceId": "ALG-MART-TWP-PC",
       "name": "Martin Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:51.202911+00:00",
+      "checkedAt": "2026-12-15T08:26:51.651887+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -160,7 +166,7 @@
     {
       "sourceId": "ALG-MONT-TWP-PC",
       "name": "Monterey Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:53.867746+00:00",
+      "checkedAt": "2026-12-15T08:26:54.370534+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -170,7 +176,7 @@
     {
       "sourceId": "ALG-OTSE-TWP-PC",
       "name": "Otsego Township Planning Commission",
-      "checkedAt": "2026-12-14T20:41:54.279353+00:00",
+      "checkedAt": "2026-12-15T08:26:54.643603+00:00",
       "itemsFound": 4,
       "status": "partial",
       "issues": [
@@ -182,7 +188,7 @@
     {
       "sourceId": "ALG-OVER-TWP-PC",
       "name": "Overisel Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:05.228505+00:00",
+      "checkedAt": "2026-12-15T08:27:03.031661+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -200,7 +206,7 @@
     {
       "sourceId": "ALG-SAUG-TWP-PC",
       "name": "Saugatuck Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:07.769871+00:00",
+      "checkedAt": "2026-12-15T08:27:05.053776+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -218,7 +224,7 @@
     {
       "sourceId": "ALG-VALL-TWP-PC",
       "name": "Valley Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:09.914655+00:00",
+      "checkedAt": "2026-12-15T08:27:07.842032+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -228,7 +234,7 @@
     {
       "sourceId": "ALG-WATS-TWP-PC",
       "name": "Watson Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:10.272162+00:00",
+      "checkedAt": "2026-12-15T08:27:07.973763+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -238,7 +244,7 @@
     {
       "sourceId": "ALG-WAYL-TWP-PC",
       "name": "Wayland Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:10.624061+00:00",
+      "checkedAt": "2026-12-15T08:27:08.069508+00:00",
       "itemsFound": 3,
       "status": "partial",
       "issues": [
@@ -251,7 +257,7 @@
     {
       "sourceId": "ALG-ALLE-CITY-PC",
       "name": "City of Allegan Planning Commission",
-      "checkedAt": "2026-12-14T20:42:12.129187+00:00",
+      "checkedAt": "2026-12-15T08:27:09.120854+00:00",
       "itemsFound": 4,
       "status": "partial",
       "issues": [
@@ -263,7 +269,7 @@
     {
       "sourceId": "OTT-ALLE-TWP-PC",
       "name": "Allendale Charter Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:13.147704+00:00",
+      "checkedAt": "2026-12-15T08:27:10.108576+00:00",
       "itemsFound": 7,
       "status": "partial",
       "issues": [
@@ -275,7 +281,7 @@
     {
       "sourceId": "OTT-BLEN-TWP-PC",
       "name": "Blendon Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:23.051693+00:00",
+      "checkedAt": "2026-12-15T08:27:12.794983+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -285,7 +291,7 @@
     {
       "sourceId": "OTT-CHES-TWP-PC",
       "name": "Chester Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:25.862172+00:00",
+      "checkedAt": "2026-12-15T08:27:15.171259+00:00",
       "itemsFound": 3,
       "status": "collected",
       "issues": [],
@@ -295,20 +301,19 @@
     {
       "sourceId": "OTT-CROC-TWP-PC",
       "name": "Crockery Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:38.295876+00:00",
-      "itemsFound": 5,
-      "status": "partial",
+      "checkedAt": "2026-12-15T08:27:22.733326+00:00",
+      "itemsFound": 0,
+      "status": "error",
       "issues": [
-        "PDF has no extractable text in the first six pages; OCR may be needed: https://crockerytownship.gov/wp-content/uploads/2026/11/PC-Agenda-11-17-26.pdf",
-        "PDF has no extractable text in the first six pages; OCR may be needed: https://crockerytownship.gov/wp-content/uploads/2026/12/PC-Agenda-12-15-26.pdf"
+        "https://crockerytownship.gov/planning-commission/: HTTP 202: document content not available"
       ],
-      "requests": 6,
-      "successfulRequests": 6
+      "requests": 1,
+      "successfulRequests": 0
     },
     {
       "sourceId": "OTT-GEOR-TWP-PC",
       "name": "Georgetown Charter Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:39.680545+00:00",
+      "checkedAt": "2026-12-15T08:27:22.823715+00:00",
       "itemsFound": 13,
       "status": "collected",
       "issues": [],
@@ -318,7 +323,7 @@
     {
       "sourceId": "OTT-GRHV-TWP-PC",
       "name": "Grand Haven Charter Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:50.520889+00:00",
+      "checkedAt": "2026-12-15T08:27:31.125577+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -328,7 +333,7 @@
     {
       "sourceId": "OTT-HOLL-TWP-PC",
       "name": "Holland Charter Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:52.047798+00:00",
+      "checkedAt": "2026-12-15T08:27:32.216497+00:00",
       "itemsFound": 0,
       "status": "error",
       "issues": [
@@ -341,8 +346,8 @@
     {
       "sourceId": "OTT-JAME-TWP-PC",
       "name": "Jamestown Charter Township Planning Commission",
-      "checkedAt": "2026-12-14T20:42:59.494144+00:00",
-      "itemsFound": 7,
+      "checkedAt": "2026-12-15T08:27:37.111104+00:00",
+      "itemsFound": 5,
       "status": "partial",
       "issues": [
         "Conflicting document dates: https://twp.jamestown.mi.us/wp-content/uploads/2026/06/Planning-Commission-Agenda-2026-06-19.pdf",
@@ -358,13 +363,13 @@
         "Conflicting document dates: https://twp.jamestown.mi.us/wp-content/uploads/2023/03/Planning-Commission-Minutes-2022-01-17.pdf",
         "Conflicting document dates: https://twp.jamestown.mi.us/wp-content/uploads/2019/01/Planning-Commission-Minutes-2018-01-15.pdf"
       ],
-      "requests": 9,
-      "successfulRequests": 9
+      "requests": 7,
+      "successfulRequests": 7
     },
     {
       "sourceId": "OTT-OLIV-TWP-PC",
       "name": "Olive Township Planning Commission",
-      "checkedAt": "2026-12-14T20:43:01.459942+00:00",
+      "checkedAt": "2026-12-15T08:27:38.135469+00:00",
       "itemsFound": 2,
       "status": "partial",
       "issues": [
@@ -384,17 +389,20 @@
     {
       "sourceId": "OTT-POLK-TWP-PC",
       "name": "Polkton Charter Township Planning Commission",
-      "checkedAt": "2026-12-14T20:43:05.193826+00:00",
+      "checkedAt": "2026-12-15T08:27:40.782655+00:00",
       "itemsFound": 0,
-      "status": "no_matches",
-      "issues": [],
+      "status": "error",
+      "issues": [
+        "https://polktontownship.com/feed/: HTTP 202: document content not available",
+        "https://polktontownship.com/planning-commission/: HTTP 202: document content not available"
+      ],
       "requests": 2,
-      "successfulRequests": 2
+      "successfulRequests": 0
     },
     {
       "sourceId": "OTT-PORT-TWP-PC",
       "name": "Port Sheldon Township Planning Commission",
-      "checkedAt": "2026-12-14T20:43:05.878883+00:00",
+      "checkedAt": "2026-12-15T08:27:41.135132+00:00",
       "itemsFound": 2,
       "status": "collected",
       "issues": [],
@@ -404,7 +412,7 @@
     {
       "sourceId": "OTT-ROBI-TWP-PC",
       "name": "Robinson Township Planning Commission",
-      "checkedAt": "2026-12-14T20:43:07.441210+00:00",
+      "checkedAt": "2026-12-15T08:27:42.299845+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -414,7 +422,7 @@
     {
       "sourceId": "OTT-SPRL-TWP-PC",
       "name": "Spring Lake Township Planning Commission",
-      "checkedAt": "2026-12-14T20:43:08.654313+00:00",
+      "checkedAt": "2026-12-15T08:27:43.213031+00:00",
       "itemsFound": 0,
       "status": "error",
       "issues": [
@@ -427,7 +435,7 @@
     {
       "sourceId": "OTT-TALL-TWP-PC",
       "name": "Tallmadge Charter Township Planning Commission",
-      "checkedAt": "2026-12-14T20:43:09.504900+00:00",
+      "checkedAt": "2026-12-15T08:27:43.674669+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -437,7 +445,7 @@
     {
       "sourceId": "OTT-WRIG-TWP-PC",
       "name": "Wright Township Planning Commission",
-      "checkedAt": "2026-12-14T20:43:10.351084+00:00",
+      "checkedAt": "2026-12-15T08:27:45.505476+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -455,7 +463,7 @@
     {
       "sourceId": "OTT-COOP-CITY-PC",
       "name": "City of Coopersville Planning Commission",
-      "checkedAt": "2026-12-14T20:43:12.205626+00:00",
+      "checkedAt": "2026-12-15T08:27:46.946215+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -481,7 +489,7 @@
     {
       "sourceId": "OTT-HUDS-CITY-PC",
       "name": "City of Hudsonville Planning Commission",
-      "checkedAt": "2026-12-14T20:43:12.397647+00:00",
+      "checkedAt": "2026-12-15T08:27:47.075045+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
