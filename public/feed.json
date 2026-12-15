@@ -115,6 +115,28 @@
     "sourceId": "OTT-CROC-TWP-PC"
   },
   {
+    "id": "8ba52f364e589beb",
+    "sourceId": "OTT-COOP-CITY-PC",
+    "source": "City of Coopersville Planning Commission",
+    "county": "Ottawa",
+    "title": "December 14 Joint City Council, DDA and Planning Commission Agenda",
+    "date": "2026-12-14",
+    "dateDisplay": "Mon, Dec 14",
+    "time": "",
+    "summary": "c. Kate Terpstra, Coopersville/Polkton Senior Recreation",
+    "details": "",
+    "link": "https://cityofcoopersville.com/wp-content/uploads/2026/12/Joint-Meeting-Agenda-2026.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Housing"
+    ],
+    "pdfItems": "c. Kate Terpstra, Coopersville/Polkton Senior Recreation",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-15T14:38:46.777151+00:00"
+  },
+  {
     "id": "df48ead106297b5a",
     "county": "Ottawa",
     "source": "Olive Township Planning Commission",
@@ -902,6 +924,28 @@
     "pdfStatus": "parsed",
     "scrapedAt": "2026-12-15T13:10:10.245184+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
+  },
+  {
+    "id": "61d7a0d0e6d58d02",
+    "sourceId": "OTT-COOP-CITY-PC",
+    "source": "City of Coopersville Planning Commission",
+    "county": "Ottawa",
+    "title": "November 16 Planning Commission Agenda",
+    "date": "2026-11-16",
+    "dateDisplay": "Mon, Nov 16",
+    "time": "",
+    "summary": "a. Public Hearing – High-Rise Signs; Ordinance Sections 1282.11 & 1282.13\na. Discussion/Action – High-Rise Signs; Ordinance Sections 1282.11 & 1282.13\nb. Discussion/Action – Site Plan Review for Coopersville Cares at 49 S 64th Ave\nc. Discussion – Zoning Ordinance Discussion",
+    "details": "",
+    "link": "https://cityofcoopersville.com/wp-content/uploads/2026/11/20261116-PC-Agenda.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "a. Public Hearing – High-Rise Signs; Ordinance Sections 1282.11 & 1282.13\na. Discussion/Action – High-Rise Signs; Ordinance Sections 1282.11 & 1282.13\nb. Discussion/Action – Site Plan Review for Coopersville Cares at 49 S 64th Ave\nc. Discussion – Zoning Ordinance Discussion",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-15T14:38:46.610646+00:00"
   },
   {
     "id": "330a167d7eeaeefc",
@@ -1762,7 +1806,7 @@
     "id": "3cdac5a6c7218aa6",
     "county": "Ottawa",
     "source": "City of Coopersville Planning Commission",
-    "title": "November Planning Commission Agenda",
+    "title": "October 19 Planning Commission Agenda",
     "date": "2026-10-19",
     "dateDisplay": "Mon, Oct 19",
     "time": "",
@@ -2732,6 +2776,26 @@
     "pdfStatus": "parsed",
     "scrapedAt": "2026-12-15T13:08:58.133310+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
+  },
+  {
+    "id": "dcb972eb7f0a92b6",
+    "sourceId": "ALG-WATS-TWP-PC",
+    "source": "Watson Township Planning Commission",
+    "county": "Allegan",
+    "title": "September 16 Draft Planning Commission Minutes",
+    "date": "2026-09-16",
+    "dateDisplay": "Wed, Sep 16",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://watsontownshipmi.gov/wp-content/uploads/2026/10/Watson-Township-Planning-Commission-Meeting-Minutes-DRAFT-09.16.2026.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-15T14:38:47.963689+00:00"
   },
   {
     "id": "a80bc62481284140",
