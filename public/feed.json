@@ -25,21 +25,21 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:26.106424+00:00",
+    "scrapedAt": "2026-12-17T17:10:21.868318+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
     "id": "f4b65851234f69b5",
     "county": "Ottawa",
     "source": "Georgetown Charter Township Planning Commission",
-    "title": "HTML PDF Packet",
+    "title": "HTML PDF Packet Previous Versions",
     "date": "2026-12-16",
     "dateDisplay": "Wed, Dec 16",
     "time": "",
     "summary": "",
     "details": "",
     "link": "https://www.gtwp.com/AgendaCenter/ViewFile/Agenda/_12162026-1731",
-    "tag": "Upcoming",
+    "tag": "Recent",
     "docType": "Agenda",
     "topics": [],
     "pdfItems": "",
@@ -54,7 +54,7 @@
       "70-14-05-400-022"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:09.847538+00:00",
+    "scrapedAt": "2026-12-17T17:10:08.704042+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -68,7 +68,7 @@
     "summary": "1. Public Hearing for Special Land Use for 559 10th Street\n2. Site Plan for 559 10th Street\n3. Public Hearing for Ordinance 198 Permitting Camping Trailers as\n4. Public Hearing for Ordinance 199 Setbacks for Energy Storage Systems\n1. Semi-Truck Ordinance\n3. Data Center Ordinance",
     "details": "",
     "link": "https://www.gunplain.org/wp-content/uploads/December-16-2026-Planning-Commission-Agenda.pdf",
-    "tag": "Upcoming",
+    "tag": "Recent",
     "docType": "Agenda",
     "topics": [
       "Zoning",
@@ -120,7 +120,7 @@
     "pdfItems": "• Renewables Language Draft",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:43.762999+00:00",
+    "scrapedAt": "2026-12-17T17:10:43.033539+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -270,6 +270,26 @@
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
+    "id": "45d52bc04401a4fc",
+    "county": "Allegan",
+    "source": "Wayland Township Planning Commission",
+    "title": "12-9-26 draft",
+    "date": "2026-12-09",
+    "dateDisplay": "Wed, Dec 9",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "http://waytwp.org/wp-content/uploads/2026/12/12-9-26-draft-2.pdf",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "unavailable",
+    "scrapedAt": "2026-12-17T17:10:03.700251+00:00",
+    "sourceId": "ALG-WAYL-TWP-PC"
+  },
+  {
     "id": "41233172cc695086",
     "county": "Allegan",
     "source": "Wayland Township Planning Commission",
@@ -286,7 +306,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-16T20:13:48.514182+00:00",
+    "scrapedAt": "2026-12-17T17:10:03.137759+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -479,7 +499,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:10.580308+00:00",
+    "scrapedAt": "2026-12-17T17:10:09.294297+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -499,7 +519,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:11.309705+00:00",
+    "scrapedAt": "2026-12-17T17:10:09.919633+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -564,7 +584,7 @@
       "70-16-16-300-042"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:38.252775+00:00",
+    "scrapedAt": "2026-12-17T17:10:34.944674+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -616,7 +636,7 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:28.541099+00:00",
+    "scrapedAt": "2026-12-17T17:10:24.473841+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -660,7 +680,7 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:43.980897+00:00",
+    "scrapedAt": "2026-12-17T17:10:43.342519+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -686,7 +706,7 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:43.893388+00:00",
+    "scrapedAt": "2026-12-17T17:10:43.220923+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -751,7 +771,7 @@
     "pdfItems": "2. Zoning Board of Appeals 5. Corridor Imp. Auth.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:51.258385+00:00",
+    "scrapedAt": "2026-12-17T17:11:06.222048+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -777,7 +797,7 @@
       "70-14-27-100-032"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:12.078322+00:00",
+    "scrapedAt": "2026-12-17T17:10:10.614132+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -821,7 +841,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:12.828428+00:00",
+    "scrapedAt": "2026-12-17T17:10:11.335723+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -844,7 +864,7 @@
     "pdfItems": "E. Miller Knoll: Site Plan Review for an Addition at 18511 171st Avenue\n1. All new lighting shall be dark sky compliant and administratively approved prior to\n1. Township Board: The mobile home ordinance was approved by the Township Board.\n2. ZBA: The ZBA approved a waterfront setback determination with conditions for the",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:51.859437+00:00",
+    "scrapedAt": "2026-12-17T17:11:06.900335+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -995,7 +1015,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:13:49.423607+00:00",
+    "scrapedAt": "2026-12-17T17:10:04.184854+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1060,7 +1080,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:13:49.501224+00:00",
+    "scrapedAt": "2026-12-17T17:10:04.261532+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1083,7 +1103,7 @@
     "pdfItems": "1. Obtain a Building Permit and Flat Work Permit before beginning construction.\n3. Obtain a Sign Permit from the Zoning Administrator prior to the placement of any sign.\n10. The drive on 64th Avenue and the joint drive from DG Market shall be constructed with concrete curb",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:57.715471+00:00",
+    "scrapedAt": "2026-12-17T17:11:11.679615+00:00",
     "sourceId": "OTT-COOP-CITY-PC"
   },
   {
@@ -1147,6 +1167,26 @@
     "parcels": [],
     "scrapedAt": "2026-12-16T20:13:36.262775+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
+  },
+  {
+    "id": "b1670da56ef965eb",
+    "county": "Allegan",
+    "source": "Wayland Township Planning Commission",
+    "title": "11-11-26",
+    "date": "2026-11-11",
+    "dateDisplay": "Wed, Nov 11",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "http://waytwp.org/wp-content/uploads/2026/12/11-11-26.pdf",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "unavailable",
+    "scrapedAt": "2026-12-17T17:10:03.630712+00:00",
+    "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
     "id": "6ae217a1e488172c",
@@ -1235,7 +1275,7 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:40.691652+00:00",
+    "scrapedAt": "2026-12-17T17:10:37.425050+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -1264,7 +1304,7 @@
       "70-16-09-200-037"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:31.098166+00:00",
+    "scrapedAt": "2026-12-17T17:10:27.175805+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -1395,7 +1435,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the proposed\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board has\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:13.606010+00:00",
+    "scrapedAt": "2026-12-17T17:10:12.249327+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1527,7 +1567,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:14.344252+00:00",
+    "scrapedAt": "2026-12-17T17:10:12.972116+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1718,7 +1758,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:15.847487+00:00",
+    "scrapedAt": "2026-12-17T17:10:14.208092+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1741,7 +1781,7 @@
     "pdfItems": "F. Zoning Ordinance Text Amendment: Accessory Structures and Fences in the\n2. Zoning Board of Appeals 6. CDD",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:52.522115+00:00",
+    "scrapedAt": "2026-12-17T17:11:07.615963+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -1785,7 +1825,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:15.090112+00:00",
+    "scrapedAt": "2026-12-17T17:10:13.626904+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1810,7 +1850,7 @@
       "70-03-01-200-034"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:53.118638+00:00",
+    "scrapedAt": "2026-12-17T17:11:08.300249+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -1853,7 +1893,7 @@
     "pdfItems": "• 2026 Master Plan Map-The Planning Commissioners discussed two versions of the updated\n• Data Centers Text Amendment-The Planning Commissioners decided to postpone further",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:44.077159+00:00",
+    "scrapedAt": "2026-12-17T17:10:43.464404+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -1876,7 +1916,7 @@
     "pdfItems": "• 2026 Master Plan Map\n• Data Centers Text Amendment",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:44.165846+00:00",
+    "scrapedAt": "2026-12-17T17:10:43.586052+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -2037,7 +2077,7 @@
     "pdfItems": "6. Public Comment #1: Collin Kummerfeldt, representative of Apex Energy/Blazing Star Solar, stated\na. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also\nb. Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870 10th St, (Parcel\ni. The applicant had provided an updated site plan that was reviewed by Rebecca Harvey\nv. Brenner made a motion with support from Standish to table the Site Plan Review\nc. Data Center Ordinance: Chairman Brenner let the planning commission members know that",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:13:48.742017+00:00",
+    "scrapedAt": "2026-12-17T17:10:03.502157+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -2128,7 +2168,7 @@
     "pdfItems": "E. Any regulatory modification from traditional district requirements shall be approved through a\nF. A table shall be provided on the final site plan which specifically details all deviations from the\na. The objectives of the PUD and how it relates to the Intent of the PUD District, as\nd. Proposed deed restrictions, covenants, or similar legal instruments to be used within\nD. The proposed project is consistent with the spirit and intent of the PUD District, as described in\nE. The proposed PUD meets all the site plan requirements of this Chapter, respective of being either a\nF. Any proposed modification or deviation from any zoning district or other zoning requirement",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:16.585559+00:00",
+    "scrapedAt": "2026-12-17T17:10:14.825102+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2271,7 +2311,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:17.322294+00:00",
+    "scrapedAt": "2026-12-17T17:10:15.730629+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2407,7 +2447,7 @@
       "70-16-21-238-001"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:33.469087+00:00",
+    "scrapedAt": "2026-12-17T17:10:29.718116+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -2462,7 +2502,7 @@
       "70-16-20-476-030"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:14:43.177752+00:00",
+    "scrapedAt": "2026-12-17T17:10:39.987984+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -2742,7 +2782,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-16T20:13:49.858313+00:00",
+    "scrapedAt": "2026-12-17T17:10:04.747269+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -2808,7 +2848,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-16T20:13:49.565604+00:00",
+    "scrapedAt": "2026-12-17T17:10:04.334794+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
