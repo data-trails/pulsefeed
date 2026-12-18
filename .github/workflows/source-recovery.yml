@@ -7,6 +7,10 @@ on:
         description: Enable browser fallback
         type: boolean
         default: true
+      all_uncollected:
+        description: Audit all sources with zero records, including manual/pending public pages
+        type: boolean
+        default: false
       firecrawl:
         description: Enable optional metered Firecrawl recovery (up to 5 requests)
         type: boolean
@@ -18,7 +22,7 @@ permissions:
 jobs:
   recovery:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -30,11 +34,13 @@ jobs:
       - name: Run isolated source recovery
         env:
           BROWSER_ENABLED: ${{ inputs.browser }}
+          ALL_UNCOLLECTED: ${{ inputs.all_uncollected }}
           FIRECRAWL_ENABLED: ${{ inputs.firecrawl }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: |
           flags=()
           if [ "$BROWSER_ENABLED" = true ]; then flags+=(--browser); fi
+          if [ "$ALL_UNCOLLECTED" = true ]; then flags+=(--all-uncollected); fi
           if [ "$FIRECRAWL_ENABLED" = true ]; then flags+=(--firecrawl); fi
           python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery "${flags[@]}"
       - uses: actions/upload-artifact@v7
