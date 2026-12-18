@@ -58,10 +58,11 @@
     "meetingBody": "Planning Commission",
     "url": "https://dorrtownshipmi.gov/-Minutes-Agendas/Planning-Commission",
     "deploymentStatus": "Production",
-    "handler": "manual",
-    "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: manual. Method changes require separate testing and approval.\nCurrently emits a manual placeholder only; no automated collection.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
+    "handler": "rss_html",
+    "notes": "2026-12-18: Official planning archive verified. 1 current document links; 1 text parsed. All links parsed successfully.",
     "endpoints": {
-      "url": "https://dorrtownshipmi.gov/-Minutes-Agendas/Planning-Commission"
+      "url": "https://dorrtownshipmi.gov/-Minutes-Agendas/Planning-Commission",
+      "rss": ""
     }
   },
   {
@@ -472,10 +473,11 @@
     "meetingBody": "Planning Commission",
     "url": "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/planning_commission.php",
     "deploymentStatus": "Production",
-    "handler": "manual",
-    "notes": "Retained official Ottawa County Park Township source; rejected Port Sheldon and unrelated Park Township candidates.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: manual. Method changes require separate testing and approval.\nCurrently emits a manual placeholder only; no automated collection.\nPrevious Scraper Type: folder.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
+    "handler": "rss_html",
+    "notes": "2026-12-18: Official planning archive verified. 8 current document links; 5 text parsed. Canceled Oct 15 joint meeting documents excluded; three packets exceed 10 MiB.",
     "endpoints": {
-      "url": "https://webgen1files1.revize.com/parktwpmi/Document_Center/Meeting%20Agenda_Minutes%20%26%20Packets/Planning%20Commission/"
+      "url": "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/planning_commission.php",
+      "rss": ""
     }
   },
   {
@@ -595,10 +597,13 @@
     "name": "City of Ferrysburg Planning Commission",
     "meetingBody": "Planning Commission",
     "url": "https://ferrysburg.org/boards/planning-commission/",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Replaced incorrect City Council minutes URL with verified Planning Commission page.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "2026-12-18: Official planning archive verified. 7 current document links; 7 text parsed. All links parsed successfully.",
+    "endpoints": {
+      "url": "https://ferrysburg.org/boards/planning-commission/",
+      "rss": ""
+    }
   },
   {
     "id": "OTT-GRHV-CITY-PC",
@@ -631,10 +636,13 @@
     "name": "City of Otsego Planning Commission",
     "meetingBody": "Planning Commission",
     "url": "https://www.cityofotsego.org/agenda-meeting-minutes/planning-commission/",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Dedicated archive verified.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "2026-12-18: Official planning archive verified. 1 current document links; 1 text parsed. All links parsed successfully.",
+    "endpoints": {
+      "url": "https://www.cityofotsego.org/agenda-meeting-minutes/planning-commission/",
+      "rss": ""
+    }
   },
   {
     "id": "ALG-SAUG-CITY-PC",
@@ -642,10 +650,13 @@
     "name": "City of Saugatuck Planning Commission",
     "meetingBody": "Planning Commission",
     "url": "https://www.saugatuckcity.com/planning-commission.html",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Dedicated Planning Commission page verified.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "2026-12-18: Official planning archive verified. 3 current document links; 2 text parsed. 1 oversized packet(s) linked, text unavailable.",
+    "endpoints": {
+      "url": "https://www.saugatuckcity.com/planning-commission.html",
+      "rss": ""
+    }
   },
   {
     "id": "ALG-WAYL-CITY-PC",
@@ -664,10 +675,13 @@
     "name": "City of Zeeland Planning Commission",
     "meetingBody": "Planning Commission",
     "url": "https://www.cityofzeeland.com/agendas-meetings/#planning-commission",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Central page contains current Planning Commission agendas and minutes.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "2026-12-18: Official planning archive verified. 7 current document links; 4 text parsed. 3 oversized packet(s) linked, text unavailable.",
+    "endpoints": {
+      "url": "https://www.cityofzeeland.com/agendas-meetings/#planning-commission",
+      "rss": ""
+    }
   },
   {
     "id": "ALG-HOPK-VILL-PC",
