@@ -1,0 +1,34 @@
+name: Trial scanned PDF recovery
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pulse-pdf-recovery-trial
+  cancel-in-progress: false
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install -r scraper/requirements.txt
+      - name: Trial OCR (isolated, maximum six pages)
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+        run: >
+          python scraper/scrape.py --output-dir pdf-recovery-report --firecrawl-pdf
+          --source ALG-GUNP-TWP-PC --source ALG-LEIG-TWP-PC --source OTT-CROC-TWP-PC
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: pdf-recovery-report
+          path: pdf-recovery-report/
+          retention-days: 14

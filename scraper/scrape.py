@@ -17,6 +17,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin, urlparse, unquote
 from pathlib import Path
 from pdf_cache import PdfCache
+from firecrawl_pdf import FirecrawlPdf
 from browser_collection import render_public_page
 from source_workbook import WORKBOOK, REGISTRY, compile_registry, read_tables, atomic_json
 from collection import (parse_date, link_date, document_link, planning_link, request_bytes,
@@ -115,6 +116,7 @@ def detect_doc_type(url: str, title: str, pdf_text: str = "") -> str:
 
 MAX_PDF_BYTES = 10 * 1024 * 1024  # 10 MB
 PDF_CACHE = PdfCache(None)
+PDF_OCR = FirecrawlPdf(None)
 
 # ---------------------------------------------------------------------------
 # Regex
@@ -263,6 +265,8 @@ def _fetch_pdf_text(pdf_url: str) -> str:
         return ""
     try:
         text = PDF_CACHE.extract(raw, _extract_pdf_text)
+        if not text.strip():
+            text = PDF_OCR.recover(raw, pdf_url)
         if not text.strip():
             record_issue(f"PDF has no extractable text in the first six pages; OCR may be needed: {pdf_url}")
         return text
@@ -705,6 +709,7 @@ def main():
     parser.add_argument("--include-candidates", action="store_true", help="Trial pending sources; never activates them")
     parser.add_argument("--discovery-only", action="store_true", help="Skip PDF enrichment for an isolated collection audit")
     parser.add_argument("--browser-trial", action="store_true", help="Render public candidate pages when HTML discovery finds no records; isolated output only")
+    parser.add_argument("--firecrawl-pdf", action="store_true", help="Enable bounded OCR for downloaded public PDFs with no local text")
     args = parser.parse_args()
     isolated = args.output_dir.resolve() != Path(FEED_PATH).parent.resolve()
     if args.browser_trial and not (args.include_candidates and isolated):
@@ -720,8 +725,12 @@ def main():
         global parse_pdf_full
         parse_pdf_full = lambda url: {"items": "", "parcels": [], "doc_type": ""}
     feed_path = args.output_dir / "feed.json"
-    global PDF_CACHE
-    PDF_CACHE = PdfCache(None if isolated else Path(__file__).resolve().parent.parent / '.pulse-cache')
+    global PDF_CACHE, PDF_OCR
+    cache_dir = None if isolated else Path(__file__).resolve().parent.parent / ".pulse-cache"
+    PDF_CACHE = PdfCache(cache_dir)
+    if args.firecrawl_pdf and not os.environ.get("FIRECRAWL_API_KEY", "").strip():
+        parser.error("--firecrawl-pdf requires FIRECRAWL_API_KEY")
+    PDF_OCR = FirecrawlPdf(os.environ.get("FIRECRAWL_API_KEY") if args.firecrawl_pdf else None, cache_dir)
     existing = load_existing(feed_path)
     collected, reports, trials = [], [], []
     for source in sources:
@@ -759,9 +768,11 @@ def main():
     atomic_json(args.output_dir / "source-status.json", {
         "checkedAt": datetime.now(timezone.utc).isoformat(),
         "discoveryOnly": args.discovery_only, "browserTrial": args.browser_trial, "sources": reports,
+        "pdfOcr": PDF_OCR.summary(),
     })
     if args.include_candidates:
         atomic_json(args.output_dir / "candidate-feed.json", trials)
+    print(f"PDF OCR: {json.dumps(PDF_OCR.summary())}", flush=True)
     print(f"{len(output)} feed items; {len(trials)} trial items; {len(reports)} source results.")
 
 
