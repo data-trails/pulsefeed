@@ -25,7 +25,7 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:13.170748+00:00",
+    "scrapedAt": "2026-12-18T23:00:59.461479+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -48,7 +48,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:57.474640+00:00",
+    "scrapedAt": "2026-12-18T23:00:36.476696+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -71,7 +71,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:57.397095+00:00",
+    "scrapedAt": "2026-12-18T23:00:36.344663+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -83,7 +83,7 @@
     "dateDisplay": "Thu, Dec 17",
     "time": "",
     "summary": "",
-    "details": "",
+    "details": "PDF extraction failed on the latest check; previously extracted content is retained.",
     "link": "https://www.saugatuckcity.com/uploads/1/3/3/9/133977444/pc_packet_12.17.26.pdf",
     "tag": "Recent",
     "docType": "Agenda",
@@ -91,7 +91,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:56:15.178306+00:00",
+    "scrapedAt": "2026-12-18T23:01:40.327101+00:00",
     "sourceId": "ALG-SAUG-CITY-PC"
   },
   {
@@ -103,7 +103,7 @@
     "dateDisplay": "Thu, Dec 17",
     "time": "",
     "summary": "",
-    "details": "",
+    "details": "PDF extraction failed on the latest check; previously extracted content is retained.",
     "link": "https://parktownship.org/Document_Center/Meeting Agenda_Minutes & Packets/Planning Commission/2026/Packet/AGENDA PACKET_REV - PC 12-17-2026.pdf?t=202612100858480",
     "tag": "Recent",
     "docType": "Agenda",
@@ -111,7 +111,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:55:31.888306+00:00",
+    "scrapedAt": "2026-12-18T23:01:22.933318+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -133,7 +133,7 @@
     "pdfItems": "6. Public Hearing: Tree and Landscape Ordinance – materials to come",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:31.496285+00:00",
+    "scrapedAt": "2026-12-18T23:01:22.637870+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -162,7 +162,7 @@
       "70-14-05-400-022"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:01.699347+00:00",
+    "scrapedAt": "2026-12-18T23:00:47.292030+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -186,7 +186,7 @@
     "pdfItems": "1. Public Hearing for Special Land Use for 559 10th Street\n2. Site Plan for 559 10th Street\n3. Public Hearing for Ordinance 198 Permitting Camping Trailers as\n4. Public Hearing for Ordinance 199 Setbacks for Energy Storage Systems\n1. Semi-Truck Ordinance\n3. Data Center Ordinance",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:13.728905+00:00",
+    "scrapedAt": "2026-12-18T22:59:49.244457+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -228,7 +228,7 @@
     "pdfItems": "• Renewables Language Draft",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:29.577993+00:00",
+    "scrapedAt": "2026-12-18T23:01:15.423202+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -248,7 +248,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:55:00.287044+00:00",
+    "scrapedAt": "2026-12-18T23:00:45.850191+00:00",
     "sourceId": "OTT-CROC-TWP-PC"
   },
   {
@@ -268,7 +268,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:00.213511+00:00",
+    "scrapedAt": "2026-12-18T23:00:45.776931+00:00",
     "sourceId": "OTT-CROC-TWP-PC"
   },
   {
@@ -294,6 +294,26 @@
     "scrapedAt": "2026-12-15T14:38:46.777151+00:00"
   },
   {
+    "id": "1f3ee5022116a7e2",
+    "county": "Ottawa",
+    "source": "City of Zeeland Planning Commission",
+    "title": "Joint Council & Planning Commission Packet",
+    "date": "2026-12-14",
+    "dateDisplay": "Mon, Dec 14",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://www.cityofzeeland.com/wp-content/uploads/2026/12/12-14-26-CC-PC-SARB-Special-Meeting-Packet.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "unavailable",
+    "scrapedAt": "2026-12-18T23:01:41.047577+00:00",
+    "sourceId": "OTT-ZEEL-CITY-PC"
+  },
+  {
     "id": "df48ead106297b5a",
     "county": "Ottawa",
     "source": "Olive Township Planning Commission",
@@ -312,7 +332,7 @@
     ],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-18T16:41:35.469047+00:00",
+    "scrapedAt": "2026-12-18T23:01:16.245830+00:00",
     "sourceId": "OTT-OLIV-TWP-PC"
   },
   {
@@ -332,7 +352,7 @@
     "topics": [],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-18T22:54:29.322155+00:00",
+    "scrapedAt": "2026-12-18T23:00:00.448343+00:00",
     "sourceId": "ALG-LAKE-TWP-PC"
   },
   {
@@ -352,7 +372,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T16:40:31.730204+00:00",
+    "scrapedAt": "2026-12-18T23:00:09.883303+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -374,7 +394,7 @@
     "pdfItems": "a. R&R Heritage Rezoning – 4066 Division and 4060 Division. Paul Richard of R&R Heritage LLC\n2. Patrick Wesley - 1133 140th. He is west of the requested rezoning. Opposed out of fears of\nb. Public Hearing: Oetman Excavating Special Land Use – 4122 Division Ave. Steve Oetman",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:31.654664+00:00",
+    "scrapedAt": "2026-12-18T23:00:09.852149+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -394,7 +414,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:54:56.883671+00:00",
+    "scrapedAt": "2026-12-18T23:00:35.805600+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -414,7 +434,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:54:56.500107+00:00",
+    "scrapedAt": "2026-12-18T23:00:35.298201+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -483,7 +503,7 @@
     "pdfItems": "a. Gravel Ordinance Discussion",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:39.890631+00:00",
+    "scrapedAt": "2026-12-18T23:00:22.515051+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
   },
   {
@@ -503,8 +523,96 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:50.266572+00:00",
+    "scrapedAt": "2026-12-18T23:00:38.403216+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
+  },
+  {
+    "id": "bf848f6484ae0b77",
+    "county": "Ottawa",
+    "source": "City of Zeeland Planning Commission",
+    "title": "Minutes",
+    "date": "2026-12-03",
+    "dateDisplay": "Thu, Dec 3",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://www.cityofzeeland.com/wp-content/uploads/2026/12/12-03-2026-PC-Meeting-Minutes-Final.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:41.845462+00:00",
+    "sourceId": "OTT-ZEEL-CITY-PC"
+  },
+  {
+    "id": "beebb978347f1ef7",
+    "county": "Ottawa",
+    "source": "City of Zeeland Planning Commission",
+    "title": "Planning Commission Meeting Packet",
+    "date": "2026-12-03",
+    "dateDisplay": "Thu, Dec 3",
+    "time": "",
+    "summary": "4. Staff Memo – Site Plan Review and Special Land Use Application for 134 E Main Ave – Frank’s\n5. Site Plan Review and Special Land Use Application – 134 E Main Ave – Frank’s Restaurant\n6. Narrative - Site Plan Review and Special Land Use Application - 134 E Main Ave – Frank’s\n7. Plan - Site Plan Review and Special Land Use Application for 134 E Main Ave – Frank’s Restaurant\n8. Consultant Memo – M",
+    "details": "",
+    "link": "https://www.cityofzeeland.com/wp-content/uploads/2026/11/12-03-26-PC-Meeting-Packet.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "4. Staff Memo – Site Plan Review and Special Land Use Application for 134 E Main Ave – Frank’s\n5. Site Plan Review and Special Land Use Application – 134 E Main Ave – Frank’s Restaurant\n6. Narrative - Site Plan Review and Special Land Use Application - 134 E Main Ave – Frank’s\n7. Plan - Site Plan Review and Special Land Use Application for 134 E Main Ave – Frank’s Restaurant\n8. Consultant Memo – Master Plan revised survey questions and community engagement activities\n9. Revised Master Plan Survey Questions\n• 5:45pm – 134 E Main Ave – Frank’s Restaurant - Site plan review and special land use application",
+    "parcels": [
+      "70-17-19-102-036"
+    ],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:41.549891+00:00",
+    "sourceId": "OTT-ZEEL-CITY-PC"
+  },
+  {
+    "id": "6e0e1e996db76e29",
+    "county": "Ottawa",
+    "source": "City of Ferrysburg Planning Commission",
+    "title": "December 3, 2026",
+    "date": "2026-12-03",
+    "dateDisplay": "Thu, Dec 3",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://ferrysburg.org/?ddownload=14710",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:36.292082+00:00",
+    "sourceId": "OTT-FERR-CITY-PC"
+  },
+  {
+    "id": "5ea2ff622fd0734b",
+    "county": "Ottawa",
+    "source": "City of Ferrysburg Planning Commission",
+    "title": "December 3, 2026",
+    "date": "2026-12-03",
+    "dateDisplay": "Thu, Dec 3",
+    "time": "",
+    "summary": "9. Lynee Wells, Aligned Planning, reviewed her November 23, 2026 memo regarding Solar\n12. Zoning Administrator’s Report: None.",
+    "details": "",
+    "link": "https://ferrysburg.org/?ddownload=14736",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [
+      "Zoning",
+      "Housing",
+      "Industrial"
+    ],
+    "pdfItems": "9. Lynee Wells, Aligned Planning, reviewed her November 23, 2026 memo regarding Solar\n12. Zoning Administrator’s Report: None.",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:37.786435+00:00",
+    "sourceId": "OTT-FERR-CITY-PC"
   },
   {
     "id": "fdce059535c37e9d",
@@ -607,7 +715,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:02.272869+00:00",
+    "scrapedAt": "2026-12-18T23:00:47.864632+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -627,7 +735,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:02.851979+00:00",
+    "scrapedAt": "2026-12-18T23:00:48.454888+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -692,7 +800,7 @@
       "70-16-16-300-042"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:24.589765+00:00",
+    "scrapedAt": "2026-12-18T23:01:10.200048+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -715,7 +823,7 @@
     "pdfItems": "5. Site Plan 89 10th Street\n6. Site Plan 1175 M-89 Qdoba",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:13.796325+00:00",
+    "scrapedAt": "2026-12-18T22:59:49.278619+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -744,8 +852,33 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:15.456518+00:00",
+    "scrapedAt": "2026-12-18T23:01:01.632835+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
+  },
+  {
+    "id": "62d6063fa18f0114",
+    "county": "Ottawa",
+    "source": "Olive Township Planning Commission",
+    "title": "Minutes",
+    "date": "2026-12-01",
+    "dateDisplay": "Tue, Dec 1",
+    "time": "",
+    "summary": "a) Present: Chair Dreyer, Dan Raak, Jerry Geertman, Brian Raak, Adrian Meekhof, Zoning",
+    "details": "",
+    "link": "https://olivetownship-mi.gov/wp-content/uploads/2026/12/2026-12-01-DRAFT-PC-minutes.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "a) Present: Chair Dreyer, Dan Raak, Jerry Geertman, Brian Raak, Adrian Meekhof, Zoning",
+    "parcels": [
+      "70-12-24-200-009",
+      "70-12-34-400-005"
+    ],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:22.095659+00:00",
+    "sourceId": "OTT-OLIV-TWP-PC"
   },
   {
     "id": "e3504aef380858dd",
@@ -766,7 +899,7 @@
     ],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-18T16:41:39.170031+00:00",
+    "scrapedAt": "2026-12-18T23:01:24.452737+00:00",
     "sourceId": "OTT-PORT-TWP-PC"
   },
   {
@@ -788,7 +921,7 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:29.803417+00:00",
+    "scrapedAt": "2026-12-18T23:01:15.767980+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -814,7 +947,7 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:29.715153+00:00",
+    "scrapedAt": "2026-12-18T23:01:15.630372+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -834,7 +967,7 @@
     "topics": [],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-18T16:40:11.217272+00:00",
+    "scrapedAt": "2026-12-18T22:59:47.091619+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -854,7 +987,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:33.424733+00:00",
+    "scrapedAt": "2026-12-18T23:01:23.372698+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -877,7 +1010,7 @@
     "pdfItems": "5. Minor Site Plan Amendment: 2223 South Shore Dr.\n6. Public Hearing: 848 W. Lakewood Blvd. Rezoning Request\n7. Public Hearing: Amendments to C-1 Neighborhood Business District\n8. Tree Preservation Ordinance",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:32.215064+00:00",
+    "scrapedAt": "2026-12-18T23:01:23.076008+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -900,7 +1033,7 @@
     ],
     "pdfItems": "• Battery Energy Storage Systems Ordinance- Public Hearing\n• Special Land Use Review- Wineries, breweries, distilleries\n• Data Center Ordinance Review\n• Zoning Board of Appeals report - PC Rep Jon Denhof\n• Zoning Report",
     "parcels": [],
-    "scrapedAt": "2026-12-18T16:40:58.967638+00:00",
+    "scrapedAt": "2026-12-18T23:00:39.739413+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
   },
   {
@@ -912,7 +1045,7 @@
     "dateDisplay": "Thu, Nov 19",
     "time": "",
     "summary": "",
-    "details": "",
+    "details": "PDF extraction failed on the latest check; previously extracted content is retained.",
     "link": "https://parktownship.org/Document_Center/Meeting Agenda_Minutes & Packets/Planning Commission/2026/Packet/AGENDA PACKET - PC 11-19-2026.pdf?t=202611131050040",
     "tag": "Recent",
     "docType": "Agenda",
@@ -920,7 +1053,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:55:32.702237+00:00",
+    "scrapedAt": "2026-12-18T23:01:23.240155+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -942,7 +1075,7 @@
     "pdfItems": "2. Zoning Board of Appeals 5. Corridor Imp. Auth.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:58.257293+00:00",
+    "scrapedAt": "2026-12-18T23:01:27.547941+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -968,7 +1101,7 @@
       "70-14-27-100-032"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:03.467927+00:00",
+    "scrapedAt": "2026-12-18T23:00:49.030874+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -992,7 +1125,7 @@
     "pdfItems": "1. Public Hearing for Ordinance 198 Permitting Camping Trailers as\n2. Public Hearing for Ordinance 199 Setbacks for Energy Storage Systems\n4. Site Plan 1175 M-89 Qdoba\n5. Site Plan 89 10th Street\n1. Semi-Truck Ordinance\n3. Data Center Ordinance",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:13.866321+00:00",
+    "scrapedAt": "2026-12-18T22:59:49.312373+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -1012,7 +1145,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:04.061452+00:00",
+    "scrapedAt": "2026-12-18T23:00:49.610731+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1035,7 +1168,7 @@
     "pdfItems": "E. Miller Knoll: Site Plan Review for an Addition at 18511 171st Avenue\n1. All new lighting shall be dark sky compliant and administratively approved prior to\n1. Township Board: The mobile home ordinance was approved by the Township Board.\n2. ZBA: The ZBA approved a waterfront setback determination with conditions for the",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:59.019604+00:00",
+    "scrapedAt": "2026-12-18T23:01:28.235091+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -1059,7 +1192,7 @@
     "pdfItems": "A. Accessory Use Solar Ordinance Review\nB. Private Street and Driveways Ordinance Review",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:00.178324+00:00",
+    "scrapedAt": "2026-12-18T23:00:45.740226+00:00",
     "sourceId": "OTT-CROC-TWP-PC"
   },
   {
@@ -1079,7 +1212,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:55:00.250170+00:00",
+    "scrapedAt": "2026-12-18T23:00:45.813655+00:00",
     "sourceId": "OTT-CROC-TWP-PC"
   },
   {
@@ -1163,7 +1296,7 @@
     "pdfItems": "5. Approval of October 5, 2026 Planning Commission minutes by Joe Jacquot, Seconded by Bruce Zeinstra,\n6. Approval of November 2, 2026 Planning Commission minutes by Joe Jacquot, Seconded by Bruce Zeinstra,\nA. Deanna Hunter mentioned the current mining locations and their violations that Jay Knoper had\n9. Site Plan Review: None\n• Special Use Application - Great Lakes Excavating Service – 11907 40th Avenue &",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:50.353348+00:00",
+    "scrapedAt": "2026-12-18T23:00:38.446382+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -1186,7 +1319,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:57.531739+00:00",
+    "scrapedAt": "2026-12-18T23:00:36.548371+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1251,7 +1384,7 @@
     "pdfItems": "7) Reports from Zoning Administrator and City Officers",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:57.637730+00:00",
+    "scrapedAt": "2026-12-18T23:00:36.689676+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1274,7 +1407,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:57.583640+00:00",
+    "scrapedAt": "2026-12-18T23:00:36.619345+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1297,7 +1430,7 @@
     "pdfItems": "1. Obtain a Building Permit and Flat Work Permit before beginning construction.\n3. Obtain a Sign Permit from the Zoning Administrator prior to the placement of any sign.\n10. The drive on 64th Avenue and the joint drive from DG Market shall be constructed with concrete curb",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:56:02.671446+00:00",
+    "scrapedAt": "2026-12-18T23:01:31.945976+00:00",
     "sourceId": "OTT-COOP-CITY-PC"
   },
   {
@@ -1359,7 +1492,7 @@
     "topics": [],
     "pdfItems": "",
     "parcels": [],
-    "scrapedAt": "2026-12-18T16:40:38.348711+00:00",
+    "scrapedAt": "2026-12-18T23:00:20.118965+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
   },
   {
@@ -1379,7 +1512,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:54:56.829804+00:00",
+    "scrapedAt": "2026-12-18T23:00:35.736737+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -1423,7 +1556,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T16:40:31.882066+00:00",
+    "scrapedAt": "2026-12-18T23:00:09.947693+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -1443,7 +1576,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T16:40:31.807060+00:00",
+    "scrapedAt": "2026-12-18T23:00:09.917251+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -1469,7 +1602,7 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:26.775062+00:00",
+    "scrapedAt": "2026-12-18T23:01:12.325732+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -1498,7 +1631,7 @@
       "70-16-09-200-037"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:17.907893+00:00",
+    "scrapedAt": "2026-12-18T23:01:03.851878+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -1520,6 +1653,115 @@
     "parcels": [],
     "scrapedAt": "2026-12-05T19:10:45.093582+00:00",
     "sourceId": "ALG-LAKE-TWP-PC"
+  },
+  {
+    "id": "d7bb7764f407e171",
+    "county": "Ottawa",
+    "source": "City of Ferrysburg Planning Commission",
+    "title": "November 5, 2026",
+    "date": "2026-11-05",
+    "dateDisplay": "Thu, Nov 5",
+    "time": "",
+    "summary": "13. Zoning Administrator’s Report:",
+    "details": "",
+    "link": "https://ferrysburg.org/?ddownload=14634",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing"
+    ],
+    "pdfItems": "13. Zoning Administrator’s Report:",
+    "parcels": [
+      "70-03-09-300-059"
+    ],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:35.479973+00:00",
+    "sourceId": "OTT-FERR-CITY-PC"
+  },
+  {
+    "id": "bbbe933f355e9aed",
+    "county": "Ottawa",
+    "source": "City of Zeeland Planning Commission",
+    "title": "Minutes",
+    "date": "2026-11-05",
+    "dateDisplay": "Thu, Nov 5",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://www.cityofzeeland.com/wp-content/uploads/2026/12/11-05-2026-PC-Meeting-Minutes-Final.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:42.401952+00:00",
+    "sourceId": "OTT-ZEEL-CITY-PC"
+  },
+  {
+    "id": "b6fa31fad797a687",
+    "county": "Ottawa",
+    "source": "Olive Township Planning Commission",
+    "title": "Minutes",
+    "date": "2026-11-05",
+    "dateDisplay": "Thu, Nov 5",
+    "time": "",
+    "summary": "a) Present: Chair Dreyer, Dan Raak, Jerry Geertman, Brian Raak, Adrian Meekhof, Zoning\nb) Chair Dreyer recommended adding “reviewing the proposed BESS amended ordinance after",
+    "details": "",
+    "link": "https://olivetownship-mi.gov/wp-content/uploads/2026/12/2026-11-05-APPROVED-PC-minutes.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "a) Present: Chair Dreyer, Dan Raak, Jerry Geertman, Brian Raak, Adrian Meekhof, Zoning\nb) Chair Dreyer recommended adding “reviewing the proposed BESS amended ordinance after",
+    "parcels": [
+      "70-12-06-200-004"
+    ],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:21.745450+00:00",
+    "sourceId": "OTT-OLIV-TWP-PC"
+  },
+  {
+    "id": "abbfd407f033b366",
+    "county": "Ottawa",
+    "source": "City of Ferrysburg Planning Commission",
+    "title": "November 5, 2026",
+    "date": "2026-11-05",
+    "dateDisplay": "Thu, Nov 5",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://ferrysburg.org/?ddownload=14656",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:37.243379+00:00",
+    "sourceId": "OTT-FERR-CITY-PC"
+  },
+  {
+    "id": "4d125e74b033ccd6",
+    "county": "Ottawa",
+    "source": "City of Zeeland Planning Commission",
+    "title": "Planning Commission Meeting Packet",
+    "date": "2026-11-05",
+    "dateDisplay": "Thu, Nov 5",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://www.cityofzeeland.com/wp-content/uploads/2026/11/11-05-26-PC-Meeting-Packet.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "unavailable",
+    "scrapedAt": "2026-12-18T23:01:41.966396+00:00",
+    "sourceId": "OTT-ZEEL-CITY-PC"
   },
   {
     "id": "f06fb557e98bb324",
@@ -1565,7 +1807,7 @@
     "pdfItems": "a. Gravel Ordinance Discussion:\n• §18.10.t.2 and 3: Reorganize to read more intuitively. Current structure does not make\n• §18.10.t.5: Replace the term “residential property” with “residential use” to be more",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:40.046970+00:00",
+    "scrapedAt": "2026-12-18T23:00:22.583762+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
   },
   {
@@ -1629,7 +1871,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the proposed\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board has\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:04.732153+00:00",
+    "scrapedAt": "2026-12-18T23:00:50.855760+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1761,7 +2003,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:05.327455+00:00",
+    "scrapedAt": "2026-12-18T23:00:51.446032+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1807,7 +2049,7 @@
     "pdfItems": "• Special Use Application - Great Lakes Excavating Service – 11907 40th Avenue &\n8. Site Plan Review: None",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:50.822178+00:00",
+    "scrapedAt": "2026-12-18T23:00:38.487468+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -1912,7 +2154,7 @@
     "pdfItems": "1. Zoning Text Amendment Ordlnance\n1. Motion - Deleeuw made a motion to table the ordinance untit next\n5. Adutt day care, assisted llving",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:41:40.431194+00:00",
+    "scrapedAt": "2026-12-18T23:01:25.130241+00:00",
     "sourceId": "OTT-PORT-TWP-PC"
   },
   {
@@ -1936,6 +2178,28 @@
     "sourceId": "ALG-GANG-TWP-PC"
   },
   {
+    "id": "52272bf25692dee3",
+    "county": "Allegan",
+    "source": "City of Otsego Planning Commission",
+    "title": "October 26, 2026 Planning Commission Agenda",
+    "date": "2026-10-26",
+    "dateDisplay": "Mon, Oct 26",
+    "time": "",
+    "summary": "A. PROPOSED AMENDMENT TO THE OTSEGO ZONING ORDINANCE RELATING",
+    "details": "",
+    "link": "https://cdn-www-cityofotsego-org-g4w4.b-cdn.net/wp-content/uploads/2026/10/2.0-AGENDA-2.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "A. PROPOSED AMENDMENT TO THE OTSEGO ZONING ORDINANCE RELATING",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:39.095172+00:00",
+    "sourceId": "ALG-OTSE-CITY-PC"
+  },
+  {
     "id": "ad78b0e92778e910",
     "county": "Ottawa",
     "source": "Park Township Planning Commission",
@@ -1955,7 +2219,7 @@
     "pdfItems": "5. Site Plan Amendment: Ventura Baptist Parking Lot\n7. C-1 Ordinance Discussion - Amended\n8. Zoning Ordinance Discussion\nc. Minor Site Plan Administrative Approval: Camp Geneva (information)",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:33.739715+00:00",
+    "scrapedAt": "2026-12-18T23:01:23.486985+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -1967,7 +2231,7 @@
     "dateDisplay": "Thu, Oct 22",
     "time": "",
     "summary": "",
-    "details": "",
+    "details": "PDF extraction failed on the latest check; previously extracted content is retained.",
     "link": "https://parktownship.org/Document_Center/Meeting Agenda_Minutes & Packets/Planning Commission/2026/Agenda/AGENDA PACKET- Planning Commission - 10-22-2026 - AMENDED.pdf?t=202610221510470",
     "tag": "Recent",
     "docType": "Agenda",
@@ -1975,7 +2239,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:55:34.064202+00:00",
+    "scrapedAt": "2026-12-18T23:01:23.776775+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -1995,7 +2259,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:34.966431+00:00",
+    "scrapedAt": "2026-12-18T23:01:23.933572+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -2015,7 +2279,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:06.475019+00:00",
+    "scrapedAt": "2026-12-18T23:00:52.592690+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2038,7 +2302,7 @@
     "pdfItems": "F. Zoning Ordinance Text Amendment: Accessory Structures and Fences in the\n2. Zoning Board of Appeals 6. CDD",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:59.931004+00:00",
+    "scrapedAt": "2026-12-18T23:01:28.958026+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -2062,7 +2326,7 @@
     "pdfItems": "1. Ordinance 199 Setbacks for Energy Storage Systems\n1. Semi-Truck Ordinance\n3. Data Center Ordinance\n4. Ordinance 198 Permitting Camping Trailers as Emergency Temporary\n9. Zoning Administrator Comments",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:13.937236+00:00",
+    "scrapedAt": "2026-12-18T22:59:49.346331+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -2082,7 +2346,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:05.906169+00:00",
+    "scrapedAt": "2026-12-18T23:00:52.021261+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2107,8 +2371,30 @@
       "70-03-01-200-034"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:56:00.699394+00:00",
+    "scrapedAt": "2026-12-18T23:01:29.649551+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
+  },
+  {
+    "id": "6b506a7a50db363b",
+    "county": "Allegan",
+    "source": "Dorr Township Planning Commission",
+    "title": "Minutes",
+    "date": "2026-10-20",
+    "dateDisplay": "Tue, Oct 20",
+    "time": "",
+    "summary": "a) “The special land use shall be established, laid out and operated so as not to have a substantial\nb) “The special land use must not have an adverse effect on water and sewer services, storm\nc) “The special land use must not have an adverse effect on police and fire services and other\nd) “The special land use must not have an adverse effect on the need and demand for other\ne) “The special land u",
+    "details": "",
+    "link": "https://www.dorrtownshipmi.gov/wp-content/uploads/2026/11/10-20-2026-Planning-Commission-Approved-Minutes.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "a) “The special land use shall be established, laid out and operated so as not to have a substantial\nb) “The special land use must not have an adverse effect on water and sewer services, storm\nc) “The special land use must not have an adverse effect on police and fire services and other\nd) “The special land use must not have an adverse effect on the need and demand for other\ne) “The special land use must not have a significant adverse effect on the natural environment of",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T22:59:45.515116+00:00",
+    "sourceId": "ALG-DORR-TWP-PC"
   },
   {
     "id": "55e91a903fe70646",
@@ -2150,7 +2436,7 @@
     "pdfItems": "• 2026 Master Plan Map-The Planning Commissioners discussed two versions of the updated\n• Data Centers Text Amendment-The Planning Commissioners decided to postpone further",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:29.893527+00:00",
+    "scrapedAt": "2026-12-18T23:01:15.905775+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -2173,7 +2459,7 @@
     "pdfItems": "• 2026 Master Plan Map\n• Data Centers Text Amendment",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:29.981035+00:00",
+    "scrapedAt": "2026-12-18T23:01:16.043199+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -2196,7 +2482,7 @@
     "pdfItems": "A. Architectural Standards Ordinance - Public Hearing\nA. Accessory Use Solar Ordinance Review",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:00.110569+00:00",
+    "scrapedAt": "2026-12-18T23:00:45.704254+00:00",
     "sourceId": "OTT-CROC-TWP-PC"
   },
   {
@@ -2216,7 +2502,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:51.294539+00:00",
+    "scrapedAt": "2026-12-18T23:00:38.524872+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -2265,7 +2551,7 @@
       "70-12-22-200-022",
       "70-12-06-200-004"
     ],
-    "scrapedAt": "2026-12-18T16:41:35.469131+00:00",
+    "scrapedAt": "2026-12-18T23:01:16.245876+00:00",
     "sourceId": "OTT-OLIV-TWP-PC"
   },
   {
@@ -2288,7 +2574,7 @@
     "pdfItems": "B. Summary by the Zoning Administrator",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:56:14.780181+00:00",
+    "scrapedAt": "2026-12-18T23:01:39.840566+00:00",
     "sourceId": "ALG-SAUG-CITY-PC"
   },
   {
@@ -2308,7 +2594,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:56:15.616502+00:00",
+    "scrapedAt": "2026-12-18T23:01:40.670350+00:00",
     "sourceId": "ALG-SAUG-CITY-PC"
   },
   {
@@ -2331,7 +2617,7 @@
     "pdfItems": "a. High Grade Materials - Utility Scale Solar Array - Special Land Use and Site Plan\na. Data Centers draft amendment\nb. Battery Energy Storage Systems draft amendment",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:32.025230+00:00",
+    "scrapedAt": "2026-12-18T23:00:10.003577+00:00",
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
@@ -2377,7 +2663,7 @@
     "pdfItems": "6. Public Comment #1: Collin Kummerfeldt, representative of Apex Energy/Blazing Star Solar, stated\na. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also\nb. Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870 10th St, (Parcel\ni. The applicant had provided an updated site plan that was reviewed by Rebecca Harvey\nv. Brenner made a motion with support from Standish to table the Site Plan Review\nc. Data Center Ordinance: Chairman Brenner let the planning commission members know that",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:56.716768+00:00",
+    "scrapedAt": "2026-12-18T23:00:35.609488+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -2423,7 +2709,7 @@
     ],
     "pdfItems": "• Special Land Use Review- Wineries\n• Battery Energy Storage Systems Ordinance Review\n• Data Center Ordinance Review\n• Zoning Board of Appeals report - PC Rep Jon Denhof\n• Zoning Report",
     "parcels": [],
-    "scrapedAt": "2026-12-18T16:40:58.967761+00:00",
+    "scrapedAt": "2026-12-18T23:00:39.739469+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
   },
   {
@@ -2468,7 +2754,7 @@
     "pdfItems": "E. Any regulatory modification from traditional district requirements shall be approved through a\nF. A table shall be provided on the final site plan which specifically details all deviations from the\na. The objectives of the PUD and how it relates to the Intent of the PUD District, as\nd. Proposed deed restrictions, covenants, or similar legal instruments to be used within\nD. The proposed project is consistent with the spirit and intent of the PUD District, as described in\nE. The proposed PUD meets all the site plan requirements of this Chapter, respective of being either a\nF. Any proposed modification or deviation from any zoning district or other zoning requirement",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:07.080231+00:00",
+    "scrapedAt": "2026-12-18T23:00:53.175321+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2611,7 +2897,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:07.682784+00:00",
+    "scrapedAt": "2026-12-18T23:00:53.770322+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2747,7 +3033,7 @@
       "70-16-21-238-001"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:20.059991+00:00",
+    "scrapedAt": "2026-12-18T23:01:06.006054+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -2802,8 +3088,38 @@
       "70-16-20-476-030"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:55:28.936956+00:00",
+    "scrapedAt": "2026-12-18T23:01:14.585713+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
+  },
+  {
+    "id": "02fc8d959c442891",
+    "county": "Ottawa",
+    "source": "Olive Township Planning Commission",
+    "title": "Minutes",
+    "date": "2026-10-06",
+    "dateDisplay": "Tue, Oct 6",
+    "time": "",
+    "summary": "a) Present: Chair Dreyer, Dan Raak, Jerry Geertman, Brian Raak, Zoning Administrator: Lori",
+    "details": "",
+    "link": "https://olivetownship-mi.gov/wp-content/uploads/2026/11/2026-10-06-approved-PC-minutes.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing"
+    ],
+    "pdfItems": "a) Present: Chair Dreyer, Dan Raak, Jerry Geertman, Brian Raak, Zoning Administrator: Lori",
+    "parcels": [
+      "70-12-22-200-022",
+      "70-12-32-400-032",
+      "70-12-32-400-033",
+      "70-12-31-300-005",
+      "70-12-31-300-006",
+      "70-12-31-300-008"
+    ],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:21.246616+00:00",
+    "sourceId": "OTT-OLIV-TWP-PC"
   },
   {
     "id": "c95ee083c9dcc87f",
@@ -2826,7 +3142,7 @@
     "pdfItems": "a. Gravel Ordinance Discussion:\n• Webb: §10.46.B and C: Restructure these subsections to clarify the differences\n• Ade, Zuiderveen: §10.46.D.1: Replace term “gravel roads” with “public” or\n• Webb: §10.46.F.5: Typo: “mining of” should be changed to “mining or.”",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:39.967946+00:00",
+    "scrapedAt": "2026-12-18T23:00:22.548894+00:00",
     "sourceId": "ALG-OTSE-TWP-PC"
   },
   {
@@ -2849,7 +3165,7 @@
     "pdfItems": "A. Zoning Map Amendment Application\n• Gary Zeinstra – 8783 Lake Michigan Drive\n8. Site Plan Review: None\nA. Special Use Application",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:54.484899+00:00",
+    "scrapedAt": "2026-12-18T23:00:38.683418+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -2915,8 +3231,120 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T16:40:53.883738+00:00",
+    "scrapedAt": "2026-12-18T23:00:38.611587+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
+  },
+  {
+    "id": "f9ceaa215adeff9f",
+    "county": "Ottawa",
+    "source": "City of Ferrysburg Planning Commission",
+    "title": "October 1, 2026",
+    "date": "2026-10-01",
+    "dateDisplay": "Thu, Oct 1",
+    "time": "",
+    "summary": "10. Zoning Administrator’s Report: None.",
+    "details": "",
+    "link": "https://ferrysburg.org/?ddownload=14528",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [
+      "Zoning",
+      "Housing"
+    ],
+    "pdfItems": "10. Zoning Administrator’s Report: None.",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:36.705391+00:00",
+    "sourceId": "OTT-FERR-CITY-PC"
+  },
+  {
+    "id": "b892b7a4128aaa4e",
+    "county": "Ottawa",
+    "source": "City of Zeeland Planning Commission",
+    "title": "Planning Commission Meeting Packet",
+    "date": "2026-10-01",
+    "dateDisplay": "Thu, Oct 1",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://www.cityofzeeland.com/wp-content/uploads/2026/09/10-01-26-PC-Meeting-Packet.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "unavailable",
+    "scrapedAt": "2026-12-18T23:01:42.571549+00:00",
+    "sourceId": "OTT-ZEEL-CITY-PC"
+  },
+  {
+    "id": "790734fa11454808",
+    "county": "Ottawa",
+    "source": "City of Zeeland Planning Commission",
+    "title": "Minutes",
+    "date": "2026-10-01",
+    "dateDisplay": "Thu, Oct 1",
+    "time": "",
+    "summary": "2. Final site utility and fire access plans, including hydrant and FDC locations,\n1. A deed restriction meeting the requirements of Section 10.300 of the Zoning",
+    "details": "",
+    "link": "https://www.cityofzeeland.com/wp-content/uploads/2026/10/10-01-2026-PC-Meeting-Minutes-Draft.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing",
+      "Industrial"
+    ],
+    "pdfItems": "2. Final site utility and fire access plans, including hydrant and FDC locations,\n1. A deed restriction meeting the requirements of Section 10.300 of the Zoning",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:42.978690+00:00",
+    "sourceId": "OTT-ZEEL-CITY-PC"
+  },
+  {
+    "id": "6faf93beaa1fda5c",
+    "county": "Ottawa",
+    "source": "City of Ferrysburg Planning Commission",
+    "title": "October 1, 2026",
+    "date": "2026-10-01",
+    "dateDisplay": "Thu, Oct 1",
+    "time": "",
+    "summary": "10. Zoning Administrator’s Report:",
+    "details": "",
+    "link": "https://ferrysburg.org/?ddownload=14495",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [
+      "Zoning",
+      "Housing"
+    ],
+    "pdfItems": "10. Zoning Administrator’s Report:",
+    "parcels": [
+      "70-03-09-300-059"
+    ],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:34.325154+00:00",
+    "sourceId": "OTT-FERR-CITY-PC"
+  },
+  {
+    "id": "076625462efa8cf1",
+    "county": "Ottawa",
+    "source": "City of Ferrysburg Planning Commission",
+    "title": "October 1, 2026 Public Hearing",
+    "date": "2026-10-01",
+    "dateDisplay": "Thu, Oct 1",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://ferrysburg.org/?ddownload=14430",
+    "tag": "Recent",
+    "docType": "",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-18T23:01:33.417017+00:00",
+    "sourceId": "OTT-FERR-CITY-PC"
   },
   {
     "id": "ee3e7785824dc926",
@@ -2935,7 +3363,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T16:40:13.665488+00:00",
+    "scrapedAt": "2026-12-18T22:59:49.210483+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -2958,7 +3386,7 @@
     "pdfItems": "5. Site Plan for 596 10th Street",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:14.009020+00:00",
+    "scrapedAt": "2026-12-18T22:59:49.380302+00:00",
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
@@ -3023,7 +3451,7 @@
     ],
     "pdfItems": "• Battery Energy Storage Systems Review\n• Data Center Review (Tabled at previous meeting after discussion)\n• Zoning Board of Appeals report - PC Rep Jon Denhof\n• Zoning Report",
     "parcels": [],
-    "scrapedAt": "2026-12-18T16:40:58.967836+00:00",
+    "scrapedAt": "2026-12-18T23:00:39.739507+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
   },
   {
@@ -3043,7 +3471,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T16:40:55.078620+00:00",
+    "scrapedAt": "2026-12-18T23:00:38.735222+00:00",
     "sourceId": "OTT-ALLE-TWP-PC"
   },
   {
@@ -3082,7 +3510,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T22:54:58.046241+00:00",
+    "scrapedAt": "2026-12-18T23:00:37.127829+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -3148,7 +3576,7 @@
     "pdfItems": "7) Reports from Zoning Administrator and City Officers",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:58.311660+00:00",
+    "scrapedAt": "2026-12-18T23:00:37.483373+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -3171,7 +3599,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T22:54:57.689469+00:00",
+    "scrapedAt": "2026-12-18T23:00:36.765491+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   }
 ]

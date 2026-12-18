@@ -1,17 +1,15 @@
 {
-  "checkedAt": "2026-12-18T22:56:15.859933+00:00",
+  "checkedAt": "2026-12-18T23:01:42.982171+00:00",
   "discoveryOnly": false,
   "browserTrial": false,
   "sources": [
     {
       "sourceId": "ALG-ALLE-TWP-PC",
       "name": "Allegan Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:04.976386+00:00",
+      "checkedAt": "2026-12-18T22:59:37.372549+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: https://allegantownship.org/feed/"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
       "successfulRequests": 2
     },
@@ -26,7 +24,7 @@
     {
       "sourceId": "ALG-CHES-TWP-PC",
       "name": "Cheshire Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:05.465124+00:00",
+      "checkedAt": "2026-12-18T22:59:43.513663+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -44,17 +42,17 @@
     {
       "sourceId": "ALG-DORR-TWP-PC",
       "name": "Dorr Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:05.778646+00:00",
-      "itemsFound": 0,
-      "status": "no_matches",
+      "checkedAt": "2026-12-18T22:59:43.749215+00:00",
+      "itemsFound": 1,
+      "status": "collected",
       "issues": [],
-      "requests": 1,
-      "successfulRequests": 1
+      "requests": 2,
+      "successfulRequests": 2
     },
     {
       "sourceId": "ALG-FILL-TWP-PC",
       "name": "Fillmore Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:06.136460+00:00",
+      "checkedAt": "2026-12-18T22:59:45.515149+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -64,7 +62,7 @@
     {
       "sourceId": "ALG-GANG-TWP-PC",
       "name": "Ganges Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:06.405805+00:00",
+      "checkedAt": "2026-12-18T22:59:45.727512+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -74,36 +72,34 @@
     {
       "sourceId": "ALG-GUNP-TWP-PC",
       "name": "Gun Plain Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:06.977779+00:00",
-      "itemsFound": 0,
-      "status": "error",
+      "checkedAt": "2026-12-18T22:59:46.435139+00:00",
+      "itemsFound": 7,
+      "status": "partial",
       "issues": [
-        "https://www.gunplain.org/feed/: HTTPSConnectionPool(host='www.gunplain.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gunplain.org', port=443) at 0x7fd41aa113a0>, 'Connection to www.gunplain.org timed out. (connect timeout=10)'))",
-        "https://www.gunplain.org/meeting-minutes-and-agendas/: HTTPSConnectionPool(host='www.gunplain.org', port=443): Max retries exceeded with url: /meeting-minutes-and-agendas/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gunplain.org', port=443) at 0x7fd41aa11520>, 'Connection to www.gunplain.org timed out. (connect timeout=10)'))"
+        "PDF has no extractable text in the first six pages; OCR may be needed: https://www.gunplain.org/wp-content/uploads/September-30-2026-Planning-Commission-Minutes.pdf"
       ],
-      "requests": 2,
-      "successfulRequests": 0
+      "requests": 9,
+      "successfulRequests": 9
     },
     {
       "sourceId": "ALG-HEAT-TWP-PC",
       "name": "Heath Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:27.244871+00:00",
+      "checkedAt": "2026-12-18T22:59:49.380339+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: https://heathtownship.net/feed"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
       "successfulRequests": 2
     },
     {
       "sourceId": "ALG-HOPK-TWP-PC",
       "name": "Hopkins Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:27.888700+00:00",
+      "checkedAt": "2026-12-18T22:59:52.785935+00:00",
       "itemsFound": 0,
       "status": "error",
       "issues": [
-        "Response is not an RSS/Atom feed: https://www.hopkinstownship.org/feed"
+        "Conflicting document dates: https://www.hopkinstownship.org/wp-content/uploads/2026/01/11-26-24-Hopkins-Township-Planning-Commission-minutes.pdf",
+        "Conflicting document dates: https://www.hopkinstownship.org/wp-content/uploads/2022/10/1-28-20-Hopkins-Township-Planning-Commission-minutes.pdf"
       ],
       "requests": 2,
       "successfulRequests": 2
@@ -111,7 +107,7 @@
     {
       "sourceId": "ALG-LAKE-TWP-PC",
       "name": "Laketown Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:28.460717+00:00",
+      "checkedAt": "2026-12-18T22:59:59.628245+00:00",
       "itemsFound": 1,
       "status": "partial",
       "issues": [
@@ -123,7 +119,7 @@
     {
       "sourceId": "ALG-LEE-TWP-PC",
       "name": "Lee Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:30.706533+00:00",
+      "checkedAt": "2026-12-18T23:00:01.659236+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -133,14 +129,16 @@
     {
       "sourceId": "ALG-LEIG-TWP-PC",
       "name": "Leighton Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:31.182651+00:00",
-      "itemsFound": 0,
-      "status": "error",
+      "checkedAt": "2026-12-18T23:00:01.894024+00:00",
+      "itemsFound": 5,
+      "status": "partial",
       "issues": [
-        "Response is not an RSS/Atom feed: https://leightontownship.org/feed/"
+        "PDF has no extractable text in the first six pages; OCR may be needed: https://leightontownship.org/wp-content/uploads/2026/12/PC-Agenda-12-9-26.pdf",
+        "PDF has no extractable text in the first six pages; OCR may be needed: https://leightontownship.org/wp-content/uploads/2026/12/PC-Minutes-11-11-2026.pdf",
+        "PDF has no extractable text in the first six pages; OCR may be needed: https://leightontownship.org/wp-content/uploads/2026/11/PC-Agenda-11-11-26.pdf"
       ],
-      "requests": 2,
-      "successfulRequests": 2
+      "requests": 7,
+      "successfulRequests": 7
     },
     {
       "sourceId": "ALG-MANL-TWP-PC",
@@ -153,20 +151,17 @@
     {
       "sourceId": "ALG-MART-TWP-PC",
       "name": "Martin Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:31.505103+00:00",
+      "checkedAt": "2026-12-18T23:00:10.003622+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "https://www.martintownship.org/feed: HTTPSConnectionPool(host='www.martintownship.org', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.martintownship.org', port=443) at 0x7fd41ade2420>, 'Connection to www.martintownship.org timed out. (connect timeout=10)'))",
-        "https://www.martintownship.org/: HTTPSConnectionPool(host='www.martintownship.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.martintownship.org', port=443) at 0x7fd41ac7c140>, 'Connection to www.martintownship.org timed out. (connect timeout=10)'))"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
-      "successfulRequests": 0
+      "successfulRequests": 2
     },
     {
       "sourceId": "ALG-MONT-TWP-PC",
       "name": "Monterey Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:51.799894+00:00",
+      "checkedAt": "2026-12-18T23:00:12.384046+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -176,24 +171,22 @@
     {
       "sourceId": "ALG-OTSE-TWP-PC",
       "name": "Otsego Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:52.145582+00:00",
-      "itemsFound": 0,
-      "status": "error",
+      "checkedAt": "2026-12-18T23:00:12.607138+00:00",
+      "itemsFound": 4,
+      "status": "partial",
       "issues": [
-        "Response is not an RSS/Atom feed: https://www.otsegotownship.org/feed"
+        "Conflicting document dates: https://www.otsegotownship.org/wp-content/uploads/2026/10/08.03.2026-APPROVED-PC-Meeting-Minutes.pdf"
       ],
-      "requests": 2,
-      "successfulRequests": 2
+      "requests": 8,
+      "successfulRequests": 8
     },
     {
       "sourceId": "ALG-OVER-TWP-PC",
       "name": "Overisel Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:52.408305+00:00",
+      "checkedAt": "2026-12-18T23:00:22.583791+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: https://overiseltownship.org/feed/"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
       "successfulRequests": 2
     },
@@ -208,7 +201,7 @@
     {
       "sourceId": "ALG-SAUG-TWP-PC",
       "name": "Saugatuck Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:52.782649+00:00",
+      "checkedAt": "2026-12-18T23:00:31.952067+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -226,7 +219,7 @@
     {
       "sourceId": "ALG-VALL-TWP-PC",
       "name": "Valley Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:55.082202+00:00",
+      "checkedAt": "2026-12-18T23:00:33.946691+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -236,19 +229,17 @@
     {
       "sourceId": "ALG-WATS-TWP-PC",
       "name": "Watson Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:55.394459+00:00",
+      "checkedAt": "2026-12-18T23:00:34.229517+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: https://watsontownshipmi.gov/feed"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
       "successfulRequests": 2
     },
     {
       "sourceId": "ALG-WAYL-TWP-PC",
       "name": "Wayland Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:55.638847+00:00",
+      "checkedAt": "2026-12-18T23:00:34.398144+00:00",
       "itemsFound": 4,
       "status": "partial",
       "issues": [
@@ -263,7 +254,7 @@
     {
       "sourceId": "ALG-ALLE-CITY-PC",
       "name": "City of Allegan Planning Commission",
-      "checkedAt": "2026-12-18T22:54:56.883709+00:00",
+      "checkedAt": "2026-12-18T23:00:35.805631+00:00",
       "itemsFound": 8,
       "status": "partial",
       "issues": [
@@ -275,43 +266,39 @@
     {
       "sourceId": "OTT-ALLE-TWP-PC",
       "name": "Allendale Charter Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:58.311706+00:00",
-      "itemsFound": 0,
-      "status": "error",
+      "checkedAt": "2026-12-18T23:00:37.483405+00:00",
+      "itemsFound": 7,
+      "status": "partial",
       "issues": [
-        "Response is not an RSS/Atom feed: https://allendalemi.gov/feed/"
+        "https://allendalemi.gov/wp-content/uploads/2026/10/10.05.2026-Packet.pdf: Response exceeds 10 MiB limit"
       ],
-      "requests": 2,
-      "successfulRequests": 2
+      "requests": 9,
+      "successfulRequests": 8
     },
     {
       "sourceId": "OTT-BLEN-TWP-PC",
       "name": "Blendon Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:58.722255+00:00",
+      "checkedAt": "2026-12-18T23:00:38.735252+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: https://www.blendontownship-mi.gov/feed/"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
       "successfulRequests": 2
     },
     {
       "sourceId": "OTT-CHES-TWP-PC",
       "name": "Chester Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:59.285789+00:00",
-      "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: https://www.chester-twp.org/feed"
-      ],
-      "requests": 2,
-      "successfulRequests": 2
+      "checkedAt": "2026-12-18T23:00:39.545765+00:00",
+      "itemsFound": 3,
+      "status": "collected",
+      "issues": [],
+      "requests": 10,
+      "successfulRequests": 10
     },
     {
       "sourceId": "OTT-CROC-TWP-PC",
       "name": "Crockery Township Planning Commission",
-      "checkedAt": "2026-12-18T22:54:59.699653+00:00",
+      "checkedAt": "2026-12-18T23:00:45.354596+00:00",
       "itemsFound": 5,
       "status": "partial",
       "issues": [
@@ -324,7 +311,7 @@
     {
       "sourceId": "OTT-GEOR-TWP-PC",
       "name": "Georgetown Charter Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:00.287086+00:00",
+      "checkedAt": "2026-12-18T23:00:45.850220+00:00",
       "itemsFound": 11,
       "status": "collected",
       "issues": [],
@@ -334,19 +321,17 @@
     {
       "sourceId": "OTT-GRHV-TWP-PC",
       "name": "Grand Haven Charter Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:07.683990+00:00",
+      "checkedAt": "2026-12-18T23:00:53.771050+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: https://ghtmi.gov/feed"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
       "successfulRequests": 2
     },
     {
       "sourceId": "OTT-HOLL-TWP-PC",
       "name": "Holland Charter Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:08.011577+00:00",
+      "checkedAt": "2026-12-18T23:00:54.739466+00:00",
       "itemsFound": 7,
       "status": "collected",
       "issues": [],
@@ -356,7 +341,7 @@
     {
       "sourceId": "OTT-JAME-TWP-PC",
       "name": "Jamestown Charter Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:28.937122+00:00",
+      "checkedAt": "2026-12-18T23:01:14.585851+00:00",
       "itemsFound": 5,
       "status": "partial",
       "issues": [
@@ -379,19 +364,19 @@
     {
       "sourceId": "OTT-OLIV-TWP-PC",
       "name": "Olive Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:29.981081+00:00",
-      "itemsFound": 0,
-      "status": "error",
+      "checkedAt": "2026-12-18T23:01:16.043232+00:00",
+      "itemsFound": 5,
+      "status": "partial",
       "issues": [
-        "Response is not an RSS/Atom feed: https://www.olivetownship.org/feed"
+        "PDF has no extractable text in the first six pages; OCR may be needed: https://olivetownship-mi.gov/wp-content/uploads/2026/12/Notice-of-Public-Hearing-January-05-2027.pdf"
       ],
-      "requests": 2,
-      "successfulRequests": 2
+      "requests": 9,
+      "successfulRequests": 9
     },
     {
       "sourceId": "OTT-PARK-TWP-PC",
       "name": "Park Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:30.681654+00:00",
+      "checkedAt": "2026-12-18T23:01:22.095695+00:00",
       "itemsFound": 8,
       "status": "partial",
       "issues": [
@@ -405,7 +390,7 @@
     {
       "sourceId": "OTT-POLK-TWP-PC",
       "name": "Polkton Charter Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:34.966472+00:00",
+      "checkedAt": "2026-12-18T23:01:23.933605+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -415,20 +400,17 @@
     {
       "sourceId": "OTT-PORT-TWP-PC",
       "name": "Port Sheldon Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:35.317167+00:00",
-      "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "https://www.portsheldontwp.org/feed: HTTPSConnectionPool(host='www.portsheldontwp.org', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.portsheldontwp.org', port=443) at 0x7fd419e74830>, 'Connection to www.portsheldontwp.org timed out. (connect timeout=10)'))",
-        "https://www.portsheldontwp.org/planning-commission/: HTTPSConnectionPool(host='www.portsheldontwp.org', port=443): Max retries exceeded with url: /planning-commission/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.portsheldontwp.org', port=443) at 0x7fd41a825370>, 'Connection to www.portsheldontwp.org timed out. (connect timeout=10)'))"
-      ],
-      "requests": 2,
-      "successfulRequests": 0
+      "checkedAt": "2026-12-18T23:01:24.034702+00:00",
+      "itemsFound": 2,
+      "status": "collected",
+      "issues": [],
+      "requests": 4,
+      "successfulRequests": 4
     },
     {
       "sourceId": "OTT-ROBI-TWP-PC",
       "name": "Robinson Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:55.530236+00:00",
+      "checkedAt": "2026-12-18T23:01:25.130268+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -438,7 +420,7 @@
     {
       "sourceId": "OTT-SPRL-TWP-PC",
       "name": "Spring Lake Township Planning Commission",
-      "checkedAt": "2026-12-18T22:55:56.539785+00:00",
+      "checkedAt": "2026-12-18T23:01:26.381582+00:00",
       "itemsFound": 4,
       "status": "collected",
       "issues": [],
@@ -448,7 +430,7 @@
     {
       "sourceId": "OTT-TALL-TWP-PC",
       "name": "Tallmadge Charter Township Planning Commission",
-      "checkedAt": "2026-12-18T22:56:00.700182+00:00",
+      "checkedAt": "2026-12-18T23:01:29.650022+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -458,12 +440,10 @@
     {
       "sourceId": "OTT-WRIG-TWP-PC",
       "name": "Wright Township Planning Commission",
-      "checkedAt": "2026-12-18T22:56:01.764125+00:00",
+      "checkedAt": "2026-12-18T23:01:30.581905+00:00",
       "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "Response is not an RSS/Atom feed: http://wrighttownshipottawami.gov/feed"
-      ],
+      "status": "no_matches",
+      "issues": [],
       "requests": 2,
       "successfulRequests": 2
     },
@@ -478,7 +458,7 @@
     {
       "sourceId": "OTT-COOP-CITY-PC",
       "name": "City of Coopersville Planning Commission",
-      "checkedAt": "2026-12-18T22:56:02.337587+00:00",
+      "checkedAt": "2026-12-18T23:01:31.796476+00:00",
       "itemsFound": 1,
       "status": "collected",
       "issues": [],
@@ -488,14 +468,12 @@
     {
       "sourceId": "OTT-FERR-CITY-PC",
       "name": "City of Ferrysburg Planning Commission",
-      "checkedAt": "2026-12-18T22:56:02.671484+00:00",
-      "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "https://ferrysburg.org/boards/planning-commission/: 403 Client Error: Forbidden for url: https://ferrysburg.org/boards/planning-commission/"
-      ],
-      "requests": 1,
-      "successfulRequests": 0
+      "checkedAt": "2026-12-18T23:01:31.946008+00:00",
+      "itemsFound": 7,
+      "status": "collected",
+      "issues": [],
+      "requests": 8,
+      "successfulRequests": 8
     },
     {
       "sourceId": "OTT-GRHV-CITY-PC",
@@ -508,7 +486,7 @@
     {
       "sourceId": "OTT-HUDS-CITY-PC",
       "name": "City of Hudsonville Planning Commission",
-      "checkedAt": "2026-12-18T22:56:03.034793+00:00",
+      "checkedAt": "2026-12-18T23:01:37.786473+00:00",
       "itemsFound": 0,
       "status": "no_matches",
       "issues": [],
@@ -518,19 +496,17 @@
     {
       "sourceId": "ALG-OTSE-CITY-PC",
       "name": "City of Otsego Planning Commission",
-      "checkedAt": "2026-12-18T22:56:03.581169+00:00",
-      "itemsFound": 0,
-      "status": "error",
-      "issues": [
-        "https://www.cityofotsego.org/agenda-meeting-minutes/planning-commission/: HTTPSConnectionPool(host='www.cityofotsego.org', port=443): Max retries exceeded with url: /agenda-meeting-minutes/planning-commission/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cityofotsego.org', port=443) at 0x7fd419afa660>, 'Connection to www.cityofotsego.org timed out. (connect timeout=10)'))"
-      ],
-      "requests": 1,
-      "successfulRequests": 0
+      "checkedAt": "2026-12-18T23:01:38.225588+00:00",
+      "itemsFound": 1,
+      "status": "collected",
+      "issues": [],
+      "requests": 3,
+      "successfulRequests": 3
     },
     {
       "sourceId": "ALG-SAUG-CITY-PC",
       "name": "City of Saugatuck Planning Commission",
-      "checkedAt": "2026-12-18T22:56:13.623504+00:00",
+      "checkedAt": "2026-12-18T23:01:39.095225+00:00",
       "itemsFound": 3,
       "status": "partial",
       "issues": [
@@ -552,12 +528,16 @@
     {
       "sourceId": "OTT-ZEEL-CITY-PC",
       "name": "City of Zeeland Planning Commission",
-      "checkedAt": "2026-12-18T22:56:15.616542+00:00",
-      "itemsFound": 0,
-      "status": "no_matches",
-      "issues": [],
-      "requests": 1,
-      "successfulRequests": 1
+      "checkedAt": "2026-12-18T23:01:40.670390+00:00",
+      "itemsFound": 7,
+      "status": "partial",
+      "issues": [
+        "https://www.cityofzeeland.com/wp-content/uploads/2026/12/12-14-26-CC-PC-SARB-Special-Meeting-Packet.pdf: Response exceeds 10 MiB limit",
+        "https://www.cityofzeeland.com/wp-content/uploads/2026/11/11-05-26-PC-Meeting-Packet.pdf: Response exceeds 10 MiB limit",
+        "https://www.cityofzeeland.com/wp-content/uploads/2026/09/10-01-26-PC-Meeting-Packet.pdf: Response exceeds 10 MiB limit"
+      ],
+      "requests": 8,
+      "successfulRequests": 5
     },
     {
       "sourceId": "ALG-HOPK-VILL-PC",
@@ -583,5 +563,6 @@
     "creditsReported": 0,
     "pageBudget": 6,
     "stopped": false
-  }
+  },
+  "productionBrowser": true
 }
