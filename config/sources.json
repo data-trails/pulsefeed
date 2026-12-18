@@ -456,13 +456,13 @@
     "county": "Ottawa",
     "name": "Olive Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://www.olivetownship.org/document-category/pcminutes/",
+    "url": "https://olivetownship-mi.gov/planning-commission/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
-    "notes": "Exact duplicate removed; document category retained because it contains current agenda and minutes.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: file.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
+    "notes": "Exact duplicate removed; document category retained because it contains current agenda and minutes.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: file.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.\n2026-12-18: Dedicated official Planning Commission archive verified through isolated audit; three current minutes PDFs parsed successfully. Existing RSS kept for notices.",
     "endpoints": {
       "rss": "https://www.olivetownship.org/feed",
-      "url": "https://www.olivetownship.org/document-category/pcminutes/"
+      "url": "https://olivetownship-mi.gov/planning-commission/"
     }
   },
   {

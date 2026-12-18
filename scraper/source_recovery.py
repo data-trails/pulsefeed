@@ -84,12 +84,32 @@ def health_queue(sources, health):
     return queue
 
 
+def expand_uncollected(proposals, sources, health):
+    """Trial zero-record sources in their known public scope; never alter registry."""
+    by_id = {p["sourceId"]: p for p in proposals}
+    statuses = {s["sourceId"]: s for s in health.get("sources", [])}
+    for source in sources.values():
+        sid = source["id"]
+        status = statuses.get(sid, {})
+        if sid in by_id or status.get("itemsFound", 0) > 0:
+            continue
+        handler = source["handler"]
+        endpoints = source.get("endpoints", {})
+        if handler not in HANDLERS:
+            handler = "rss_html"
+            endpoints = {"url": source["url"], "rss": ""}
+        by_id[sid] = {"sourceId": sid, "handler": handler, "endpoints": endpoints,
+                      "note": "Read-only zero-record audit of the governed public source; no automatic promotion."}
+    return list(by_id.values())
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--browser", action="store_true")
     parser.add_argument("--source", action="append")
     parser.add_argument("--queue-only", action="store_true")
+    parser.add_argument("--all-uncollected", action="store_true", help="Also trial every source with zero records in the last report")
     parser.add_argument("--firecrawl", action="store_true", help="Use bounded paid HTML retrieval only after a zero-record trial")
     parser.add_argument("--firecrawl-max-requests", type=int, default=5)
     args = parser.parse_args()
@@ -108,6 +128,8 @@ def main():
     health_path = ROOT / "public/source-status.json"
     health = json.loads(health_path.read_text()) if health_path.exists() else {}
     proposals = json.loads((ROOT / "config/source-recovery-candidates.json").read_text())
+    if args.all_uncollected:
+        proposals = expand_uncollected(proposals, sources, health)
     if args.source and set(args.source) - {p["sourceId"] for p in proposals}:
         parser.error("Unknown recovery proposal")
     reports = []
