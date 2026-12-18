@@ -393,9 +393,9 @@ def enrich_with_pdf(item: dict) -> dict:
 # HTML source scraper — finds PDFs not surfaced by RSS
 # ---------------------------------------------------------------------------
 
-def scrape_html_source(source: dict, existing_ids: set[str], *, browser=False) -> list[dict]:
+def scrape_html_source(source: dict, existing_ids: set[str], *, browser=False, fetch_page=None) -> list[dict]:
     """Collect dated PC downloads, including one-level document landing pages."""
-    soup = render_public_page(source["url"]) if browser else fetch_html(source["url"])
+    soup = (fetch_page or (render_public_page if browser else fetch_html))(source["url"])
     if soup is None:
         return []
     page_url = soup._source_url or source["url"]
@@ -462,12 +462,12 @@ def date_from_url_slug(url: str) -> datetime | None:
     return parse_flexible_date(m.group(0)) if m else None
 
 
-def scrape_joomla_docs(source: dict, existing_ids: set[str]) -> list[dict]:
+def scrape_joomla_docs(source: dict, existing_ids: set[str], *, fetch_page=None) -> list[dict]:
     """Scrape Joomla K2 document pages that store download URLs in data-* attributes."""
     items: list[dict] = []
 
     for page_url in source["pages"]:
-        soup = fetch_html(page_url)
+        soup = (fetch_page or fetch_html)(page_url)
         if not soup:
             continue
 
@@ -550,9 +550,9 @@ def date_from_civicplus_link(href: str) -> datetime | None:
         return None
 
 
-def scrape_civicplus(source: dict, existing_ids: set[str]) -> list[dict]:
+def scrape_civicplus(source: dict, existing_ids: set[str], *, fetch_page=None) -> list[dict]:
     """Scrape CivicPlus AgendaCenter pages for agenda and minutes PDFs."""
-    soup = fetch_html(source["agenda_center_url"])
+    soup = (fetch_page or fetch_html)(source["agenda_center_url"])
     if not soup:
         return []
 
@@ -641,10 +641,20 @@ def load_existing(path=FEED_PATH) -> list[dict]:
     return data
 
 
-def collect_source(source, *, browser_trial=False):
+def collect_source(source, *, browser_trial=False, html_fetcher=None):
     runtime = {**source, **source["endpoints"]}
     handler = source["handler"]
     ids = set()
+    if html_fetcher is not None:
+        # Recovery only: reuse the existing document validation and parsing.
+        # No repeated RSS requests or browser rendering.
+        if handler in {"rss_html", "candidate"}:
+            return scrape_html_source(runtime, ids, fetch_page=html_fetcher)
+        if handler == "joomla":
+            return scrape_joomla_docs(runtime, ids, fetch_page=html_fetcher)
+        if handler == "civicplus":
+            return scrape_civicplus(runtime, ids, fetch_page=html_fetcher)
+        return []
     if handler in {"rss_html", "candidate"}:
         items = []
         for item in scrape_rss(runtime):
