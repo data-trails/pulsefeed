@@ -6,6 +6,17 @@ import scrape
 class BrowserTrialTests(unittest.TestCase):
     source = {"handler": "candidate", "endpoints": {}, "url": "https://example.org/planning-commission"}
 
+    def setUp(self):
+        scrape.begin_source()
+
+    def test_denied_source_is_not_retried_in_browser(self):
+        def denied(*args, **kwargs):
+            scrape.record_issue("HTTP 403 Forbidden")
+            return []
+        with patch.object(scrape, "scrape_rss", return_value=[]), patch.object(scrape, "scrape_html_source", side_effect=denied) as collect:
+            self.assertEqual(scrape.collect_source(self.source, browser_trial=True), [])
+            collect.assert_called_once()
+
     def test_only_fallback_when_enabled_and_no_html_records(self):
         with patch.object(scrape, "scrape_rss", return_value=[]), patch.object(scrape, "scrape_html_source", side_effect=[[], [{"id": "browser"}]]) as collect:
             self.assertEqual(scrape.collect_source(self.source, browser_trial=True), [{"id": "browser"}])

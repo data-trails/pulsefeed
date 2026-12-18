@@ -650,6 +650,17 @@ def load_existing(path=FEED_PATH) -> list[dict]:
     return data
 
 
+# Public archives that yielded records in the browser-enabled isolated Dec 18 audit.
+# Ferrysburg is deliberately excluded following a production HTTP 403.
+PRODUCTION_BROWSER_SOURCES = {"ALG-DORR-TWP-PC", "OTT-OLIV-TWP-PC",
+                              "ALG-OTSE-CITY-PC", "OTT-ZEEL-CITY-PC"}
+
+
+def browser_recovery_allowed():
+    return not any(re.search(r"\b(?:401|403|429)\b|verification|captcha|access denied", issue, re.I)
+                   for issue in source_diagnostics()["issues"])
+
+
 def collect_source(source, *, browser_trial=False, html_fetcher=None):
     runtime = {**source, **source["endpoints"]}
     handler = source["handler"]
@@ -671,7 +682,7 @@ def collect_source(source, *, browser_trial=False, html_fetcher=None):
                 ids.add(item["id"])
                 items.append(enrich_with_pdf(item))
         html_items = scrape_html_source(runtime, ids)
-        if browser_trial and not html_items:
+        if browser_trial and not html_items and not items and browser_recovery_allowed():
             html_items = scrape_html_source(runtime, ids, browser=True)
         items.extend(html_items)
         return items
@@ -715,6 +726,7 @@ def main():
     parser.add_argument("--discovery-only", action="store_true", help="Skip PDF enrichment for an isolated collection audit")
     parser.add_argument("--browser-trial", action="store_true", help="Render public candidate pages when HTML discovery finds no records; isolated output only")
     parser.add_argument("--firecrawl-pdf", action="store_true", help="Enable bounded OCR for downloaded public PDFs with no local text")
+    parser.add_argument("--production-browser", action="store_true", help="Allow bounded rendering for the four verified production archives")
     args = parser.parse_args()
     isolated = args.output_dir.resolve() != Path(FEED_PATH).parent.resolve()
     if args.browser_trial and not (args.include_candidates and isolated):
@@ -755,7 +767,8 @@ def main():
             print(f"Checking {source['id']}: {source['name']}", flush=True)
             report["checkedAt"] = datetime.now(timezone.utc).isoformat()
             try:
-                items = collect_source(source, browser_trial=args.browser_trial and pending)
+                items = collect_source(source, browser_trial=(args.browser_trial and pending) or
+                                       (args.production_browser and not pending and source['id'] in PRODUCTION_BROWSER_SOURCES))
             except Exception as exc:
                 record_issue(f"Collector failed: {type(exc).__name__}: {exc}")
                 items = []
@@ -773,7 +786,7 @@ def main():
     atomic_json(args.output_dir / "source-status.json", {
         "checkedAt": datetime.now(timezone.utc).isoformat(),
         "discoveryOnly": args.discovery_only, "browserTrial": args.browser_trial, "sources": reports,
-        "pdfOcr": PDF_OCR.summary(),
+        "pdfOcr": PDF_OCR.summary(), "productionBrowser": args.production_browser,
     })
     if args.include_candidates:
         atomic_json(args.output_dir / "candidate-feed.json", trials)
