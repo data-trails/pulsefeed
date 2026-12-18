@@ -716,7 +716,7 @@ def collect_source(source, *, browser_trial=False, html_fetcher=None):
     runtime = {**source, **source["endpoints"]}
     handler = source["handler"]
     ids = set()
-    if source["id"] in REPAIRED:
+    if source.get("id") in REPAIRED:
         return scrape_scoped_archive(runtime, html_fetcher)
     if html_fetcher is not None:
         # Recovery only: reuse the existing document validation and parsing.

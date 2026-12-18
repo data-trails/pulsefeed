@@ -86,7 +86,7 @@ def archive_candidates(soup, url, sid, now=None):
 def validate_document(text, municipality):
     """Require identifiable planning body and actual meeting date in PDF heading."""
     head=' '.join(text[:900].split())
-    opening=' '.join(text.splitlines()[:6])
+    opening=' '.join([line for line in text.splitlines() if line.strip()][:8])
     if not re.search(r'planning\s+(?:commission|board)|\bP\s*\.?\s*C\.?\b',opening,re.I):return None
     if re.match(r'[^.]{0,100}(?:township board|board of trustees|zoning board of appeals)',head,re.I):return None
     if not re.search(r'planning\s+(?:commission|board)|\bP\s*\.?\s*C\.?\b',head,re.I):return None
