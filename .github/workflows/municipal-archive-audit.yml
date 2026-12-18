@@ -1,0 +1,45 @@
+name: Validate municipal archive repairs
+on:
+  pull_request:
+    paths:
+      - 'scraper/municipal_archives.py'
+      - 'scraper/scrape.py'
+      - 'config/pulsefeed_master_sources.xlsx'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: pip install -r scraper/requirements-browser.txt
+      - run: python scraper/source_workbook.py --check
+      - run: python -m unittest discover -s scraper -p 'test*.py'
+      - name: Collect and validate all 12 sources without publishing
+        run: |
+          python scraper/scrape.py --output-dir /tmp/archive-audit \
+            --source ALG-CHES-TWP-PC --source ALG-FILL-TWP-PC --source ALG-GANG-TWP-PC \
+            --source ALG-HEAT-TWP-PC --source ALG-MONT-TWP-PC --source ALG-SAUG-TWP-PC \
+            --source ALG-VALL-TWP-PC --source OTT-BLEN-TWP-PC --source OTT-GRHV-TWP-PC \
+            --source OTT-POLK-TWP-PC --source OTT-ROBI-TWP-PC --source OTT-TALL-TWP-PC
+          python - <<'PY'
+          import json
+          from collections import Counter
+          status=json.load(open('/tmp/archive-audit/source-status.json'))
+          feed=json.load(open('/tmp/archive-audit/feed.json'))
+          print(json.dumps(status,indent=2))
+          print('Validated records:', len(feed))
+          print('Sources represented:',len({i['sourceId'] for i in feed}))
+          print(Counter(i['pdfStatus'] for i in feed))
+          PY
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: municipal-archive-audit
+          path: /tmp/archive-audit
+          retention-days: 14

@@ -10,11 +10,13 @@ SESSION = requests.Session()
 _diagnostics = []
 _requests = 0
 _successes = 0
+_archive_dates = []
 
 
 def begin_source():
     global _requests, _successes
     _diagnostics.clear()
+    _archive_dates.clear()
     _requests = _successes = 0
 
 
@@ -22,9 +24,15 @@ def record_issue(message):
     _diagnostics.append(message)
 
 
+def record_archive_date(dt):
+    if dt.date() <= datetime.now(timezone.utc).date():
+        _archive_dates.append(dt.date().isoformat())
+
+
 def source_diagnostics():
     return {'requests': _requests, 'successfulRequests': _successes,
-            'issues': list(dict.fromkeys(_diagnostics))}
+            'issues': list(dict.fromkeys(_diagnostics)),
+            'latestArchivedDate': max(_archive_dates, default=None)}
 
 
 def request_bytes(url, max_bytes=5 * 1024 * 1024):

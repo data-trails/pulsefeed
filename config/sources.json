@@ -70,13 +70,13 @@
     "county": "Allegan",
     "name": "Fillmore Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://fillmoretownship.org/board-minutes/",
+    "url": "https://fillmoretownship.org/planning-zoning/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Shared minutes page.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious workbook RSS Feed: (blank). Production RSS URL is copied verbatim from JSON.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "https://fillmoretownship.org/feed/",
-      "url": "https://fillmoretownship.org/board-minutes/"
+      "url": "https://fillmoretownship.org/planning-zoning/"
     }
   },
   {
@@ -84,12 +84,12 @@
     "county": "Allegan",
     "name": "Ganges Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://www.gangestownship.org/Planning-Commission-Meetings-Archive.html",
+    "url": "https://gangestownship.gov/planning-commission-meeting-minutes/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Retained targeted meeting archive over general commission page.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
-      "url": "https://www.gangestownship.org/Planning-Commission-Meetings-Archive.html",
+      "url": "https://gangestownship.gov/planning-commission-meeting-minutes/",
       "rss": ""
     }
   },
@@ -118,7 +118,7 @@
     "notes": "Dedicated page includes Planning Commission minutes.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "https://heathtownship.net/feed",
-      "url": "https://heathtownship.net/"
+      "url": "https://heathtownship.net/planning-commission/"
     }
   },
   {
@@ -207,12 +207,12 @@
     "county": "Allegan",
     "name": "Monterey Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://www.montereytownship.org/",
+    "url": "https://www.montereytownship.org/board.html",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Intern row was column-shifted.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: html. Method changes require separate testing and approval.\nPrevious Workflow Status: Active - Manual Review. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
-      "url": "https://www.montereytownship.org/",
+      "url": "https://www.montereytownship.org/board.html",
       "rss": ""
     }
   },
@@ -260,13 +260,13 @@
     "county": "Allegan",
     "name": "Saugatuck Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://saugatucktownshipmi.gov/saugatuck-township-local-government/packets-agendas-minutes/agendas/",
+    "url": "https://saugatucktownshipmi.gov/saugatuck-township-local-government/packets-agendas-minutes/saugatuck-township-meeting-minutes/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Intern blank URL and /feed rejected.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "https://saugatucktownshipmi.gov/feed",
-      "url": "https://saugatucktownshipmi.gov/saugatuck-township-local-government/packets-agendas-minutes/agendas/"
+      "url": "https://saugatucktownshipmi.gov/saugatuck-township-local-government/packets-agendas-minutes/saugatuck-township-meeting-minutes/"
     }
   },
   {
@@ -287,7 +287,7 @@
     "county": "Allegan",
     "name": "Valley Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://valleytwp.org/plancommission.htm",
+    "url": "https://valleytwp.org/minutes.htm",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Dedicated Planning Commission page verified.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
@@ -307,7 +307,7 @@
     "notes": "Dedicated Planning Commission page verified.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "https://watsontownshipmi.gov/feed",
-      "url": "https://watsontownshipmi.gov/"
+      "url": "https://watsontownshipmi.gov/planning-commission"
     }
   },
   {
@@ -357,13 +357,13 @@
     "county": "Ottawa",
     "name": "Blendon Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://www.blendontownship-mi.gov/planning-commission/",
+    "url": "https://www.blendontownship-mi.gov/meeting-minutes/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious workbook RSS Feed: https://www.blendontownship-mi.gov/feed. Production RSS URL is copied verbatim from JSON.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "https://www.blendontownship-mi.gov/feed/",
-      "url": "https://www.blendontownship-mi.gov/planning-commission/"
+      "url": "https://www.blendontownship-mi.gov/meeting-minutes/"
     }
   },
   {
@@ -485,13 +485,13 @@
     "county": "Ottawa",
     "name": "Polkton Charter Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://polktontownship.com/planning-commission/",
+    "url": "https://polktontownship.com/meeting-minutes/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious workbook RSS Feed: https://polktontownship.com/feed. Production RSS URL is copied verbatim from JSON.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "https://polktontownship.com/feed/",
-      "url": "https://polktontownship.com/planning-commission/"
+      "url": "https://polktontownship.com/meeting-minutes/"
     }
   },
   {
@@ -513,13 +513,13 @@
     "county": "Ottawa",
     "name": "Robinson Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://robinsontwpmi.gov/",
+    "url": "https://robinsontwpmi.gov/government/minutes-agendas-2-2/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Official Ottawa County site verified; rejected townshipofrobinson.com candidate.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: rss_html. Method changes require separate testing and approval.\nPrevious Workflow Status: Active - Manual Review. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "https://robinsontwpmi.gov/feed",
-      "url": "https://robinsontwpmi.gov/"
+      "url": "https://robinsontwpmi.gov/government/minutes-agendas-2-2/"
     }
   },
   {
@@ -555,13 +555,13 @@
     "county": "Ottawa",
     "name": "Wright Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "http://wrighttownshipottawami.gov/",
+    "url": "https://wrighttownshipottawami.gov/meeting-minutes/",
     "deploymentStatus": "Production",
     "handler": "rss_html",
     "notes": "Intern dedicated page could not be independently verified; retain current production source.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: rss_html. Method changes require separate testing and approval.\nPrevious Workflow Status: Active - Manual Review. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
       "rss": "http://wrighttownshipottawami.gov/feed",
-      "url": "http://wrighttownshipottawami.gov/"
+      "url": "https://wrighttownshipottawami.gov/meeting-minutes/"
     }
   },
   {

@@ -20,8 +20,9 @@ from pdf_cache import PdfCache
 from firecrawl_pdf import FirecrawlPdf
 from browser_collection import render_public_page
 from source_workbook import WORKBOOK, REGISTRY, compile_registry, read_tables, atomic_json
+from municipal_archives import REPAIRED, archive_candidates, validate_document
 from collection import (parse_date, link_date, document_link, planning_link, request_bytes,
-                        begin_source, source_diagnostics, record_issue)
+                        begin_source, source_diagnostics, record_issue, record_archive_date)
 
 import feedparser
 import pdfplumber
@@ -397,6 +398,55 @@ def enrich_with_pdf(item: dict) -> dict:
 # HTML source scraper — finds PDFs not surfaced by RSS
 # ---------------------------------------------------------------------------
 
+def scrape_scoped_archive(source, fetch_page=None):
+    soup = (fetch_page or fetch_html)(source["url"])
+    if soup is None:
+        return []
+    candidates = archive_candidates(soup, soup._source_url or source["url"], source["id"])
+    extra_pages = {
+        "ALG-SAUG-TWP-PC": "https://saugatucktownshipmi.gov/saugatuck-township-local-government/packets-agendas-minutes/agendas/",
+        "ALG-GANG-TWP-PC": "https://gangestownship.gov/planning-commission/",
+    }
+    extra = extra_pages.get(source["id"])
+    if extra:
+        more = (fetch_page or fetch_html)(extra)
+        if more is not None:
+            candidates.update(archive_candidates(more, more._source_url or extra, source["id"]))
+    items = []
+    municipality = source["name"].split()[0] if not source["name"].startswith("Grand Haven") else "Grand Haven"
+    for url, (hint, label) in candidates.items():
+        text = _fetch_pdf_text(url)
+        dt = validate_document(text, municipality)
+        if not dt:
+            record_issue(f"Unverified commission identity or document date: {url}")
+            continue
+        if not is_within_window(dt):
+            continue
+        if dt.year != hint.year or dt.month != hint.month:
+            record_issue(f"Archive/document meeting date mismatch: {url}")
+            continue
+        kind = detect_doc_type(url, label, text)
+        if "agenda" not in (url+" "+label).lower() and re.search(r"\b(?:was called to order|called the meeting to order|meeting was called|meeting commenced|meeting was adjourned)\b", text[:1400], re.I):
+            kind = "Minutes"
+        if kind != "Agenda" and re.search(r"\b(?:called to order|called the meeting to order|meeting commenced|meeting was adjourned)\b", text[:1800], re.I):
+            kind = "Minutes"
+        if not kind:
+            # Some municipal minutes use generic names; infer only from heading.
+            if re.search(r"\bmins\b", text[:800], re.I): kind = "Minutes"
+        if not kind:
+            record_issue(f"Unverified document type: {url}")
+            continue
+        selected = filter_pdf_by_topic(extract_agenda_items(text))
+        title = f"{dt.strftime('%B %d, %Y')} Planning Commission {kind}"
+        items.append({"id":make_id(source,url),"county":source["county"],"source":source["name"],
+                      "title":title,"date":dt.strftime("%Y-%m-%d"),"dateDisplay":format_display_date(dt),
+                      "time":"","summary":selected[:400],"details":"","link":url,"tag":classify_tag(dt),
+                      "docType":kind,"topics":classify_topics(title+" "+selected),"pdfItems":selected,
+                      "parcels":extract_parcel_numbers(text),"pdfStatus":"parsed",
+                      "scrapedAt":datetime.now(timezone.utc).isoformat()})
+    return items
+
+
 def scrape_html_source(source: dict, existing_ids: set[str], *, browser=False, fetch_page=None) -> list[dict]:
     """Collect dated PC downloads, including one-level document landing pages."""
     soup = (fetch_page or (render_public_page if browser else fetch_html))(source["url"])
@@ -424,6 +474,7 @@ def scrape_html_source(source: dict, existing_ids: set[str], *, browser=False, f
         if not dt:
             continue
         if not is_within_window(dt):
+            record_archive_date(dt)
             continue
         title = clean(anchor.get_text(" ", strip=True))
         if document_link(href):
@@ -665,6 +716,8 @@ def collect_source(source, *, browser_trial=False, html_fetcher=None):
     runtime = {**source, **source["endpoints"]}
     handler = source["handler"]
     ids = set()
+    if source["id"] in REPAIRED:
+        return scrape_scoped_archive(runtime, html_fetcher)
     if html_fetcher is not None:
         # Recovery only: reuse the existing document validation and parsing.
         # No repeated RSS requests or browser rendering.
@@ -776,7 +829,8 @@ def main():
             report["itemsFound"] = len(items)
             report["status"] = ("partial" if report["issues"] and items else
                                 "error" if report["issues"] else
-                                "collected" if items else "no_matches")
+                                "collected" if items else
+                                "archive_outside_window" if report.get("latestArchivedDate") else "no_matches")
             for item in items:
                 item["sourceId"] = source["id"]
             (trials if pending else collected).extend(items)
