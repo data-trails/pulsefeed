@@ -30,8 +30,10 @@ jobs:
           flags=()
           if [ "$BROWSER_ENABLED" = true ]; then flags+=(--browser); fi
           python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery "${flags[@]}"
+      - name: Audit Coopersville and Watson WordPress media
+        run: python scraper/wordpress_audit.py --source OTT-COOP-CITY-PC --source ALG-WATS-TWP-PC --output-dir /tmp/pulsefeed-recovery
       - uses: actions/upload-artifact@v7
         with:
           name: municipal-recovery-report
-          path: /tmp/pulsefeed-recovery/recovery-report.json
+          path: /tmp/pulsefeed-recovery/*.json
           retention-days: 14

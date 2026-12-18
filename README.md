@@ -144,3 +144,16 @@ and upload a JSON report as an artifact. Review document titles, meeting dates,
 links, extraction status and issues. Only then edit the governed workbook and
 regenerate sources.json; update legacy fixture expectations explicitly for
 approved changes. Recovery never publishes the feed or promotes sources.
+
+### Audit public WordPress uploads
+
+The manual recovery workflow includes a Coopersville media audit. To trial another
+governed municipality, supply its source ID. The audit inventories recent PDF
+uploads, opens a shortlist by filename or title, and compares confirmed meeting
+headings with the current feed. It reports missing records, metadata mismatches,
+documents needing OCR, and request failures. Use the municipal archive to check
+documents published outside the media API and establish the coverage denominator.
+
+```bash
+python scraper/wordpress_audit.py --source OTT-COOP-CITY-PC --output-dir /tmp/pulsefeed-wp
+```
