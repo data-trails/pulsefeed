@@ -144,3 +144,27 @@ and upload a JSON report as an artifact. Review document titles, meeting dates,
 links, extraction status and issues. Only then edit the governed workbook and
 regenerate sources.json; update legacy fixture expectations explicitly for
 approved changes. Recovery never publishes the feed or promotes sources.
+
+### Optional Firecrawl recovery
+
+For hard-to-collect public archive pages, the isolated recovery workflow can
+try Firecrawl's v2 HTML scrape endpoint **only when the standard trial returns
+zero records**. It does not attempt to circumvent access restrictions. The
+normal daily collector, governed workbook, and published feed are unchanged.
+
+Set `FIRECRAWL_API_KEY` in your local environment (never commit it), or add a
+GitHub Actions repository secret with that name and enable the optional
+`firecrawl` input when manually dispatching **Audit municipal source recovery**.
+A ChatGPT Firecrawl connection does not authenticate GitHub Actions.
+
+```bash
+python scraper/source_recovery.py --source ALG-WATS-TWP-PC --firecrawl --firecrawl-max-requests 2 --output-dir /tmp/pulsefeed-recovery
+```
+
+The request cap is shared across the run (default 5, range 1–10); this is a
+request limit, not a guarantee of exact credit usage. Requests use the basic
+proxy, no automatic retries, and stop on authentication, payment, or rate-limit
+refusals. The report records attempts, provider-reported credits, baseline
+diagnostics, and candidate records. A successful page fetch is not proof of
+document coverage. Existing date/body checks and direct PDF extraction remain
+in place; review the report before changing any production endpoint.

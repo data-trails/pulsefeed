@@ -45,5 +45,14 @@
       "rss": ""
     },
     "note": "Recent official documents present despite no_matches. Investigate meeting context and date parsing."
+  },
+  {
+    "sourceId": "ALG-WATS-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://watsontownshipmi.gov/planning-commission",
+      "rss": ""
+    },
+    "note": "Dedicated official page retrieved through Firecrawl on 2026-12-18 (HTTP 200); most recent linked meeting minutes dated September 16, outside current 91-day window as of test. Review independently before promotion; no coverage claim."
   }
 ]
