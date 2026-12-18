@@ -185,6 +185,18 @@
       "name": "Crockery Township Planning Commission",
       "rss": "",
       "url": "https://crockerytownship.gov/planning-commission/"
+    },
+    {
+      "county": "Allegan",
+      "name": "Dorr Township Planning Commission",
+      "url": "https://dorrtownshipmi.gov/-Minutes-Agendas/Planning-Commission",
+      "rss": ""
+    },
+    {
+      "county": "Ottawa",
+      "name": "Park Township Planning Commission",
+      "url": "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/planning_commission.php",
+      "rss": ""
     }
   ],
   "MANUAL_SOURCES": [
@@ -195,18 +207,8 @@
     },
     {
       "county": "Allegan",
-      "name": "Dorr Township Planning Commission",
-      "url": "https://dorrtownshipmi.gov/-Minutes-Agendas/Planning-Commission"
-    },
-    {
-      "county": "Allegan",
       "name": "Trowbridge Township Planning Commission",
       "url": "https://trowbridgetownship.org/"
-    },
-    {
-      "county": "Ottawa",
-      "name": "Park Township Planning Commission",
-      "url": "https://webgen1files1.revize.com/parktwpmi/Document_Center/Meeting%20Agenda_Minutes%20%26%20Packets/Planning%20Commission/"
     },
     {
       "county": "Ottawa",

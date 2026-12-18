@@ -412,6 +412,11 @@ def scrape_html_source(source: dict, existing_ids: set[str], *, browser=False, f
             continue
         if not planning_link(anchor, page_url):
             continue
+        # Park township explicitly labels canceled meetings on the archive row.
+        # Do not publish their agenda/packet as an actual meeting or borrow a filename date.
+        row = anchor.find_parent("tr")
+        if source.get("id") == "OTT-PARK-TWP-PC" and row and re.search(r"\bcancell?ed\b", row.get_text(" ", strip=True), re.I):
+            continue
         href = urljoin(base_url, anchor["href"])
         if urlparse(href).scheme not in {"http", "https"}:
             continue
