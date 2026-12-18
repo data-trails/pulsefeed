@@ -7,6 +7,10 @@ on:
         description: Enable browser fallback
         type: boolean
         default: true
+      firecrawl:
+        description: Enable optional metered Firecrawl recovery (up to 5 requests)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -26,9 +30,12 @@ jobs:
       - name: Run isolated source recovery
         env:
           BROWSER_ENABLED: ${{ inputs.browser }}
+          FIRECRAWL_ENABLED: ${{ inputs.firecrawl }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: |
           flags=()
           if [ "$BROWSER_ENABLED" = true ]; then flags+=(--browser); fi
+          if [ "$FIRECRAWL_ENABLED" = true ]; then flags+=(--firecrawl); fi
           python scraper/source_recovery.py --output-dir /tmp/pulsefeed-recovery "${flags[@]}"
       - uses: actions/upload-artifact@v7
         with:
