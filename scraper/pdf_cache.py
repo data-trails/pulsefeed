@@ -11,7 +11,8 @@ MAX_AGE = 120 * 86400
 
 
 class PdfCache:
-    def __init__(self, directory):
+    def __init__(self, directory, version=VERSION):
+        self.version = version
         self.directory = Path(directory) if directory is not None else None
         if self.directory:
             try:
@@ -27,7 +28,7 @@ class PdfCache:
         if self.directory is None:
             return parser(raw)
         digest = hashlib.sha256(raw).hexdigest()
-        path = self.directory / f"{VERSION}-{digest}.txt"
+        path = self.directory / f"{self.version}-{digest}.txt"
         try:
             cached = path.read_text(encoding="utf-8")
             if cached.strip():
