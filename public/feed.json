@@ -25,7 +25,7 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:59.461479+00:00",
+    "scrapedAt": "2026-12-19T01:27:45.834945+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -48,7 +48,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:36.476696+00:00",
+    "scrapedAt": "2026-12-19T01:27:31.961231+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -71,7 +71,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:36.344663+00:00",
+    "scrapedAt": "2026-12-19T01:27:31.927803+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -91,7 +91,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:01:40.327101+00:00",
+    "scrapedAt": "2026-12-19T01:29:10.747902+00:00",
     "sourceId": "ALG-SAUG-CITY-PC"
   },
   {
@@ -111,7 +111,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:01:22.933318+00:00",
+    "scrapedAt": "2026-12-19T01:28:07.911974+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -133,7 +133,7 @@
     "pdfItems": "6. Public Hearing: Tree and Landscape Ordinance – materials to come",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:22.637870+00:00",
+    "scrapedAt": "2026-12-19T01:28:06.816480+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -162,7 +162,7 @@
       "70-14-05-400-022"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:47.292030+00:00",
+    "scrapedAt": "2026-12-19T01:27:34.684337+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -228,7 +228,7 @@
     "pdfItems": "• Renewables Language Draft",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:15.423202+00:00",
+    "scrapedAt": "2026-12-19T01:28:02.007138+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -414,7 +414,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:00:35.805600+00:00",
+    "scrapedAt": "2026-12-19T01:27:31.742643+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -434,7 +434,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:00:35.298201+00:00",
+    "scrapedAt": "2026-12-19T01:27:31.417652+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -715,7 +715,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:47.864632+00:00",
+    "scrapedAt": "2026-12-19T01:27:35.263968+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -735,7 +735,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:48.454888+00:00",
+    "scrapedAt": "2026-12-19T01:27:35.851131+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -800,7 +800,7 @@
       "70-16-16-300-042"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:10.200048+00:00",
+    "scrapedAt": "2026-12-19T01:27:56.479372+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -852,7 +852,7 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:01.632835+00:00",
+    "scrapedAt": "2026-12-19T01:27:47.985001+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -921,8 +921,54 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:15.767980+00:00",
+    "scrapedAt": "2026-12-19T01:28:02.152059+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
+  },
+  {
+    "id": "e6dd180fe11e13c3",
+    "county": "Ottawa",
+    "source": "Tallmadge Charter Township Planning Commission",
+    "title": "November 24, 2026 Planning Commission Minutes",
+    "date": "2026-11-24",
+    "dateDisplay": "Tue, Nov 24",
+    "time": "",
+    "summary": "• Special Use Application dated 9/29/2026 (1 page);\n• Zoning Application – Written Report, dated September 28, 2026 re: Special Use Approval",
+    "details": "",
+    "link": "https://tallmadge.com/wp-content/uploads/2026/12/11-24-26.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "• Special Use Application dated 9/29/2026 (1 page);\n• Zoning Application – Written Report, dated September 28, 2026 re: Special Use Approval",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:28:38.192871+00:00",
+    "sourceId": "OTT-TALL-TWP-PC"
+  },
+  {
+    "id": "3c5e8a64011227b2",
+    "county": "Allegan",
+    "source": "Valley Township Planning Commission",
+    "title": "November 24, 2026 Planning Commission Minutes",
+    "date": "2026-11-24",
+    "dateDisplay": "Tue, Nov 24",
+    "time": "",
+    "summary": "- The commission went through the draft and gave Lynee feedback, including dwelling and ADU sizes,\n- Solar, wind and data centers: the commission's directio\n- Master Plan: the commission discussed possibly amending the Master Plan to designate the propane",
+    "details": "",
+    "link": "https://valleytwp.org/PCMinutes/2026_11PC.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing",
+      "Industrial"
+    ],
+    "pdfItems": "- The commission went through the draft and gave Lynee feedback, including dwelling and ADU sizes,\n- Solar, wind and data centers: the commission's directio\n- Master Plan: the commission discussed possibly amending the Master Plan to designate the propane",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:30.572305+00:00",
+    "sourceId": "ALG-VALL-TWP-PC"
   },
   {
     "id": "2d7ee7cacf2c64d9",
@@ -947,7 +993,7 @@
       "70-18-08-232-002"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:15.630372+00:00",
+    "scrapedAt": "2026-12-19T01:28:02.093855+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -987,7 +1033,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:23.372698+00:00",
+    "scrapedAt": "2026-12-19T01:28:09.396532+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -1010,7 +1056,7 @@
     "pdfItems": "5. Minor Site Plan Amendment: 2223 South Shore Dr.\n6. Public Hearing: 848 W. Lakewood Blvd. Rezoning Request\n7. Public Hearing: Amendments to C-1 Neighborhood Business District\n8. Tree Preservation Ordinance",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:23.076008+00:00",
+    "scrapedAt": "2026-12-19T01:28:08.393430+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -1053,7 +1099,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:01:23.240155+00:00",
+    "scrapedAt": "2026-12-19T01:28:09.216674+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -1075,7 +1121,7 @@
     "pdfItems": "2. Zoning Board of Appeals 5. Corridor Imp. Auth.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:27.547941+00:00",
+    "scrapedAt": "2026-12-19T01:28:33.978449+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -1101,7 +1147,7 @@
       "70-14-27-100-032"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:49.030874+00:00",
+    "scrapedAt": "2026-12-19T01:27:36.493604+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1145,7 +1191,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:49.610731+00:00",
+    "scrapedAt": "2026-12-19T01:27:37.091695+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -1168,7 +1214,7 @@
     "pdfItems": "E. Miller Knoll: Site Plan Review for an Addition at 18511 171st Avenue\n1. All new lighting shall be dark sky compliant and administratively approved prior to\n1. Township Board: The mobile home ordinance was approved by the Township Board.\n2. ZBA: The ZBA approved a waterfront setback determination with conditions for the",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:28.235091+00:00",
+    "scrapedAt": "2026-12-19T01:28:34.857212+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -1194,6 +1240,28 @@
     "pdfStatus": "parsed",
     "scrapedAt": "2026-12-18T23:00:45.740226+00:00",
     "sourceId": "OTT-CROC-TWP-PC"
+  },
+  {
+    "id": "c2c00fa5257815d1",
+    "county": "Allegan",
+    "source": "Saugatuck Township Planning Commission",
+    "title": "November 17, 2026 Planning Commission Agenda",
+    "date": "2026-11-17",
+    "dateDisplay": "Tue, Nov 17",
+    "time": "",
+    "summary": "A. Public hearing and consideration of a PUD to allow for 9 single family residential",
+    "details": "",
+    "link": "https://saugatucktownshipmi.gov/wp-content/uploads/2026/11/1.-Agenda-11.17.26.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Housing"
+    ],
+    "pdfItems": "A. Public hearing and consideration of a PUD to allow for 9 single family residential",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:29.452063+00:00",
+    "sourceId": "ALG-SAUG-TWP-PC"
   },
   {
     "id": "a80feb30aacaa186",
@@ -1276,6 +1344,28 @@
     "sourceId": "ALG-LAKE-TWP-PC"
   },
   {
+    "id": "0e41ee67431ed8b1",
+    "county": "Allegan",
+    "source": "Saugatuck Township Planning Commission",
+    "title": "November 17, 2026 Planning Commission Minutes",
+    "date": "2026-11-17",
+    "dateDisplay": "Tue, Nov 17",
+    "time": "",
+    "summary": "• Jim Hansen, 2907 63rd Street – The Township needs more short-term rental regulations\n• The PUD will be subject to deed restrictions.\n• No residential dwelling is proposed on Lot 11. The existing dining hall is a pre-existing\n• The existing church building will remain and be converted to a single-family dwelling.\n• Ground wants public access to remain and supports the tree buffer along 66th Stree",
+    "details": "",
+    "link": "https://saugatucktownshipmi.gov/wp-content/uploads/2026/12/11172026-PC-Minutes-APPROVED.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Housing"
+    ],
+    "pdfItems": "• Jim Hansen, 2907 63rd Street – The Township needs more short-term rental regulations\n• The PUD will be subject to deed restrictions.\n• No residential dwelling is proposed on Lot 11. The existing dining hall is a pre-existing\n• The existing church building will remain and be converted to a single-family dwelling.\n• Ground wants public access to remain and supports the tree buffer along 66th Street",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:28.994763+00:00",
+    "sourceId": "ALG-SAUG-TWP-PC"
+  },
+  {
     "id": "cafed5c0e3b887e6",
     "county": "Ottawa",
     "source": "Allendale Charter Township Planning Commission",
@@ -1319,7 +1409,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:36.548371+00:00",
+    "scrapedAt": "2026-12-19T01:27:31.982913+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1384,7 +1474,7 @@
     "pdfItems": "7) Reports from Zoning Administrator and City Officers",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:36.689676+00:00",
+    "scrapedAt": "2026-12-19T01:27:32.021111+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1407,7 +1497,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:36.619345+00:00",
+    "scrapedAt": "2026-12-19T01:27:32.005568+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -1430,7 +1520,7 @@
     "pdfItems": "1. Obtain a Building Permit and Flat Work Permit before beginning construction.\n3. Obtain a Sign Permit from the Zoning Administrator prior to the placement of any sign.\n10. The drive on 64th Avenue and the joint drive from DG Market shall be constructed with concrete curb",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:31.945976+00:00",
+    "scrapedAt": "2026-12-19T01:28:38.923538+00:00",
     "sourceId": "OTT-COOP-CITY-PC"
   },
   {
@@ -1512,7 +1602,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:00:35.736737+00:00",
+    "scrapedAt": "2026-12-19T01:27:31.699629+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -1602,7 +1692,7 @@
       "70-16-36-100-007"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:12.325732+00:00",
+    "scrapedAt": "2026-12-19T01:27:58.579662+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -1631,8 +1721,28 @@
       "70-16-09-200-037"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:03.851878+00:00",
+    "scrapedAt": "2026-12-19T01:27:50.105574+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
+  },
+  {
+    "id": "678babe40c080196",
+    "county": "Allegan",
+    "source": "Cheshire Township Planning Commission",
+    "title": "November 09, 2026 Planning Commission Minutes",
+    "date": "2026-11-09",
+    "dateDisplay": "Mon, Nov 9",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://cheshiretownshipmi.gov/minutes/PC2026-1109.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:26:37.592263+00:00",
+    "sourceId": "ALG-CHES-TWP-PC"
   },
   {
     "id": "7c1abe57c732ff07",
@@ -1871,7 +1981,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the proposed\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board has\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:50.855760+00:00",
+    "scrapedAt": "2026-12-19T01:27:37.784850+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2003,7 +2113,7 @@
     "pdfItems": "1. Approval of Proposed Master Plan. The Planning Commission approves the\n2. Distribution to Township Board. Pursuant to MCL 125.3843, the Township Board\n4. Effective Date. The Master Plan will be effective upon adoption on today’s date.",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:51.446032+00:00",
+    "scrapedAt": "2026-12-19T01:27:38.385886+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2158,6 +2268,73 @@
     "sourceId": "OTT-PORT-TWP-PC"
   },
   {
+    "id": "b0149bfa99be54a3",
+    "county": "Allegan",
+    "source": "Valley Township Planning Commission",
+    "title": "October 27, 2026 Planning Commission Minutes",
+    "date": "2026-10-27",
+    "dateDisplay": "Tue, Oct 27",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://valleytwp.org/PCMinutes/2026_10PC.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:30.373434+00:00",
+    "sourceId": "ALG-VALL-TWP-PC"
+  },
+  {
+    "id": "8ddc0f5ba321cdf3",
+    "county": "Ottawa",
+    "source": "Tallmadge Charter Township Planning Commission",
+    "title": "October 27, 2026 Planning Commission Minutes",
+    "date": "2026-10-27",
+    "dateDisplay": "Tue, Oct 27",
+    "time": "",
+    "summary": "• Text Amendment Application – Matt LaRue and Dewey Bultsma\n• Data Center Model Ordinance\nJoel Terpstra motions for adjournment, seconded by Marv Bennink, motion carries.",
+    "details": "",
+    "link": "https://tallmadge.com/wp-content/uploads/2026/12/10-27-26.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing",
+      "Industrial"
+    ],
+    "pdfItems": "• Text Amendment Application – Matt LaRue and Dewey Bultsma\n• Data Center Model Ordinance\nJoel Terpstra motions for adjournment, seconded by Marv Bennink, motion carries.",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:28:37.858183+00:00",
+    "sourceId": "OTT-TALL-TWP-PC"
+  },
+  {
+    "id": "7cc39bd2716a847c",
+    "county": "Ottawa",
+    "source": "Robinson Township Planning Commission",
+    "title": "October 27, 2026 Planning Commission Minutes",
+    "date": "2026-10-27",
+    "dateDisplay": "Tue, Oct 27",
+    "time": "",
+    "summary": "4. Should a condition be included regarding no dwelling units in compliance with the applicant’s\n5. Section 31.7(AA) – No statement regarding the flood plain relative to the Site Plan.",
+    "details": "",
+    "link": "https://robinsontwpmi.gov/wp-content/uploads/2026/11/Oct.-27-2026-PC-App.-Mins.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing"
+    ],
+    "pdfItems": "4. Should a condition be included regarding no dwelling units in compliance with the applicant’s\n5. Section 31.7(AA) – No statement regarding the flood plain relative to the Site Plan.",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:28:32.611175+00:00",
+    "sourceId": "OTT-ROBI-TWP-PC"
+  },
+  {
     "id": "42e6b95b663e0f2b",
     "county": "Allegan",
     "source": "Ganges Township Planning Commission",
@@ -2219,7 +2396,7 @@
     "pdfItems": "5. Site Plan Amendment: Ventura Baptist Parking Lot\n7. C-1 Ordinance Discussion - Amended\n8. Zoning Ordinance Discussion\nc. Minor Site Plan Administrative Approval: Camp Geneva (information)",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:23.486985+00:00",
+    "scrapedAt": "2026-12-19T01:28:09.556463+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -2239,7 +2416,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:01:23.776775+00:00",
+    "scrapedAt": "2026-12-19T01:28:10.044119+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -2259,7 +2436,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:23.933572+00:00",
+    "scrapedAt": "2026-12-19T01:28:10.548164+00:00",
     "sourceId": "OTT-PARK-TWP-PC"
   },
   {
@@ -2279,7 +2456,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:52.592690+00:00",
+    "scrapedAt": "2026-12-19T01:27:39.698720+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2302,7 +2479,7 @@
     "pdfItems": "F. Zoning Ordinance Text Amendment: Accessory Structures and Fences in the\n2. Zoning Board of Appeals 6. CDD",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:28.958026+00:00",
+    "scrapedAt": "2026-12-19T01:28:35.741313+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -2346,7 +2523,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:52.021261+00:00",
+    "scrapedAt": "2026-12-19T01:27:39.117827+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2371,7 +2548,7 @@
       "70-03-01-200-034"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:29.649551+00:00",
+    "scrapedAt": "2026-12-19T01:28:36.392188+00:00",
     "sourceId": "OTT-SPRL-TWP-PC"
   },
   {
@@ -2417,6 +2594,28 @@
     "sourceId": "OTT-CROC-TWP-PC"
   },
   {
+    "id": "4d93fe9b41621eae",
+    "county": "Allegan",
+    "source": "Saugatuck Township Planning Commission",
+    "title": "October 20, 2026 Planning Commission Agenda",
+    "date": "2026-10-20",
+    "dateDisplay": "Tue, Oct 20",
+    "time": "",
+    "summary": "A. Discuss Request for Proposals for Community Master Plan",
+    "details": "",
+    "link": "https://saugatucktownshipmi.gov/wp-content/uploads/2026/10/1.-Agenda-10.20.26.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "A. Discuss Request for Proposals for Community Master Plan",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:29.308749+00:00",
+    "sourceId": "ALG-SAUG-TWP-PC"
+  },
+  {
     "id": "44aec7cc4bb07aeb",
     "county": "Ottawa",
     "source": "Jamestown Charter Township Planning Commission",
@@ -2436,8 +2635,31 @@
     "pdfItems": "• 2026 Master Plan Map-The Planning Commissioners discussed two versions of the updated\n• Data Centers Text Amendment-The Planning Commissioners decided to postpone further",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:15.905775+00:00",
+    "scrapedAt": "2026-12-19T01:28:02.208759+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
+  },
+  {
+    "id": "3f303e8d11124d05",
+    "county": "Allegan",
+    "source": "Saugatuck Township Planning Commission",
+    "title": "October 20, 2026 Planning Commission Minutes",
+    "date": "2026-10-20",
+    "dateDisplay": "Tue, Oct 20",
+    "time": "",
+    "summary": "A. Discuss Request for Proposals for Community Master Plan\n• Commissioners expressed a desire for safe pedestrian areas.\n• It was noted that the Tri-Community Master Plan approach will likely not continue, and\nC. Planning Commissioner Comments – Mc Fadden said the site plan for the Enclave is different\nD. Township Board Report – The Township Board adopted the zoning ordinance amendment",
+    "details": "",
+    "link": "https://saugatucktownshipmi.gov/wp-content/uploads/2026/11/10202026-PC-Minutes-APPROVED.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing"
+    ],
+    "pdfItems": "A. Discuss Request for Proposals for Community Master Plan\n• Commissioners expressed a desire for safe pedestrian areas.\n• It was noted that the Tri-Community Master Plan approach will likely not continue, and\nC. Planning Commissioner Comments – Mc Fadden said the site plan for the Enclave is different\nD. Township Board Report – The Township Board adopted the zoning ordinance amendment",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:28.764233+00:00",
+    "sourceId": "ALG-SAUG-TWP-PC"
   },
   {
     "id": "0d3bc4d4316b43f5",
@@ -2459,7 +2681,7 @@
     "pdfItems": "• 2026 Master Plan Map\n• Data Centers Text Amendment",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:16.043199+00:00",
+    "scrapedAt": "2026-12-19T01:28:02.265158+00:00",
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
@@ -2574,7 +2796,7 @@
     "pdfItems": "B. Summary by the Zoning Administrator",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:39.840566+00:00",
+    "scrapedAt": "2026-12-19T01:29:10.384354+00:00",
     "sourceId": "ALG-SAUG-CITY-PC"
   },
   {
@@ -2594,7 +2816,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:40.670350+00:00",
+    "scrapedAt": "2026-12-19T01:29:11.020108+00:00",
     "sourceId": "ALG-SAUG-CITY-PC"
   },
   {
@@ -2663,7 +2885,7 @@
     "pdfItems": "6. Public Comment #1: Collin Kummerfeldt, representative of Apex Energy/Blazing Star Solar, stated\na. Special Use Permit Application: Jack and Kay Herp, property owners at 3207 5th St., also\nb. Site Plan Review: Application for Gun Lake Storage by Zachary Wilson at 2870 10th St, (Parcel\ni. The applicant had provided an updated site plan that was reviewed by Rebecca Harvey\nv. Brenner made a motion with support from Standish to table the Site Plan Review\nc. Data Center Ordinance: Chairman Brenner let the planning commission members know that",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:35.609488+00:00",
+    "scrapedAt": "2026-12-19T01:27:31.625926+00:00",
     "sourceId": "ALG-WAYL-TWP-PC"
   },
   {
@@ -2735,6 +2957,30 @@
     "sourceId": "ALG-LEIG-TWP-PC"
   },
   {
+    "id": "0edb67a7c123b917",
+    "county": "Ottawa",
+    "source": "Robinson Township Planning Commission",
+    "title": "October 08, 2026 Planning Commission Minutes",
+    "date": "2026-10-08",
+    "dateDisplay": "Thu, Oct 8",
+    "time": "",
+    "summary": "1. Double check the sub-area dimensions from the Robinson Township Zoning Ordinance to the\n10. Issues regarding utility requirements for the MDR District in the Master Land Use Plan\nA. Section 10.5 of the draft Zoning Ordinance – Delete “and sanitary sewer.”\nB. Master Land Use Plan, Chapter 3, MDR, Recommendations, Bullet 9, page 12 – Delete\nC. Master Land Use Plan, Chapter 3, MDR, Recommendations",
+    "details": "",
+    "link": "https://robinsontwpmi.gov/wp-content/uploads/2026/11/Oct.-8-2026-App.-Mins.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing",
+      "Industrial"
+    ],
+    "pdfItems": "1. Double check the sub-area dimensions from the Robinson Township Zoning Ordinance to the\n10. Issues regarding utility requirements for the MDR District in the Master Land Use Plan\nA. Section 10.5 of the draft Zoning Ordinance – Delete “and sanitary sewer.”\nB. Master Land Use Plan, Chapter 3, MDR, Recommendations, Bullet 9, page 12 – Delete\nC. Master Land Use Plan, Chapter 3, MDR, Recommendations, Bullet 9, pages 12 and 13 –\nD. Master Land Use Plan, Chapter 3, MDR, Strategies, Bullet 5, Page 13 – Delete “and\nE. Master Land Use Plan, Chapter 3, MDR, Strategies, Bullet 6, Page 13 – Delete “and",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:28:32.195680+00:00",
+    "sourceId": "OTT-ROBI-TWP-PC"
+  },
+  {
     "id": "f487b088b599353c",
     "county": "Ottawa",
     "source": "Georgetown Charter Township Planning Commission",
@@ -2754,7 +3000,7 @@
     "pdfItems": "E. Any regulatory modification from traditional district requirements shall be approved through a\nF. A table shall be provided on the final site plan which specifically details all deviations from the\na. The objectives of the PUD and how it relates to the Intent of the PUD District, as\nd. Proposed deed restrictions, covenants, or similar legal instruments to be used within\nD. The proposed project is consistent with the spirit and intent of the PUD District, as described in\nE. The proposed PUD meets all the site plan requirements of this Chapter, respective of being either a\nF. Any proposed modification or deviation from any zoning district or other zoning requirement",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:53.175321+00:00",
+    "scrapedAt": "2026-12-19T01:27:40.283736+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -2897,7 +3143,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:53.770322+00:00",
+    "scrapedAt": "2026-12-19T01:27:40.874288+00:00",
     "sourceId": "OTT-GEOR-TWP-PC"
   },
   {
@@ -3033,7 +3279,7 @@
       "70-16-21-238-001"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:06.006054+00:00",
+    "scrapedAt": "2026-12-19T01:27:52.250999+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -3088,7 +3334,7 @@
       "70-16-20-476-030"
     ],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:01:14.585713+00:00",
+    "scrapedAt": "2026-12-19T01:28:00.772333+00:00",
     "sourceId": "OTT-HOLL-TWP-PC"
   },
   {
@@ -3390,6 +3636,30 @@
     "sourceId": "ALG-GUNP-TWP-PC"
   },
   {
+    "id": "fc453c39e0febfea",
+    "county": "Allegan",
+    "source": "Saugatuck Township Planning Commission",
+    "title": "September 29, 2026 Planning Commission Minutes",
+    "date": "2026-09-29",
+    "dateDisplay": "Tue, Sep 29",
+    "time": "",
+    "summary": "A. Public hearing and consideration of a proposed Planned Unit Development rezoning, The\n• The applicant has provided a mix of house types with single, two unit and townhouse (3-\n• Note- There are proposed buildings and structures within the fifty’ wetland setback and\n• Proposed buildings are energy efficient per the applicant’s narrative.\n• The applicant has proposed a variety of cottage-style dw",
+    "details": "",
+    "link": "https://saugatucktownshipmi.gov/wp-content/uploads/2026/10/09292026-PC-Minutes-APPROVED.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing",
+      "Industrial"
+    ],
+    "pdfItems": "A. Public hearing and consideration of a proposed Planned Unit Development rezoning, The\n• The applicant has provided a mix of house types with single, two unit and townhouse (3-\n• Note- There are proposed buildings and structures within the fifty’ wetland setback and\n• Proposed buildings are energy efficient per the applicant’s narrative.\n• The applicant has proposed a variety of cottage-style dwellings, there will be significant\n• Joeseph Novkoski – The plan is inconsistent with the master plan, all seven points can\n• Jen Novakoski – Frustrated, stop wasting our time by dragging this out, stop dangling",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:28.549738+00:00",
+    "sourceId": "ALG-SAUG-TWP-PC"
+  },
+  {
     "id": "82b91f33a9ed7844",
     "county": "Ottawa",
     "source": "Grand Haven Charter Township Planning Commission",
@@ -3408,6 +3678,28 @@
     "parcels": [],
     "scrapedAt": "2026-11-01T17:05:38.532414+00:00",
     "sourceId": "OTT-GRHV-TWP-PC"
+  },
+  {
+    "id": "23ea6f4f194e5511",
+    "county": "Allegan",
+    "source": "Saugatuck Township Planning Commission",
+    "title": "September 29, 2026 Planning Commission Agenda",
+    "date": "2026-09-29",
+    "dateDisplay": "Tue, Sep 29",
+    "time": "",
+    "summary": "A. Public hearing and consideration of a proposed Planned Unit Development rezoning,",
+    "details": "",
+    "link": "https://saugatucktownshipmi.gov/wp-content/uploads/2026/09/1.-Agenda-9.29.26.pdf",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "A. Public hearing and consideration of a proposed Planned Unit Development rezoning,",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:27:29.139075+00:00",
+    "sourceId": "ALG-SAUG-TWP-PC"
   },
   {
     "id": "e676fb74c63b1a68",
@@ -3453,6 +3745,75 @@
     "parcels": [],
     "scrapedAt": "2026-12-18T23:00:39.739507+00:00",
     "sourceId": "OTT-CHES-TWP-PC"
+  },
+  {
+    "id": "c3aa7d037bf8c64f",
+    "county": "Ottawa",
+    "source": "Tallmadge Charter Township Planning Commission",
+    "title": "September 22, 2026 Planning Commission Minutes",
+    "date": "2026-09-22",
+    "dateDisplay": "Tue, Sep 22",
+    "time": "",
+    "summary": "• Ironwood Manufacturing\n• Site Plan Review Application dated 8/4/2026 (1 page);\n• Site Plan set including:\n1. All “existing wooded area and green space” identified in the first site plan approval shall",
+    "details": "",
+    "link": "https://tallmadge.com/wp-content/uploads/2026/12/9-22-26.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Industrial"
+    ],
+    "pdfItems": "• Ironwood Manufacturing\n• Site Plan Review Application dated 8/4/2026 (1 page);\n• Site Plan set including:\n1. All “existing wooded area and green space” identified in the first site plan approval shall",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:28:37.650240+00:00",
+    "sourceId": "OTT-TALL-TWP-PC"
+  },
+  {
+    "id": "25e10cfc27a92106",
+    "county": "Ottawa",
+    "source": "Robinson Township Planning Commission",
+    "title": "September 22, 2026 Planning Commission Minutes",
+    "date": "2026-09-22",
+    "dateDisplay": "Tue, Sep 22",
+    "time": "",
+    "summary": "2. Will a sign be included on the Site Plan?\n1. Section 4.34(C) --The Zoning Ordinance does not allow the parking lot to be lit by fixtures on\n2. It is believed that the Commercial Building Codes require a light by every entrance.\n4. Sheet C-201 of the Site Plan states excess soil will be removed from the site. Reference\n1. Section 4.56 Bicycle and Pedestrian Pathways and Section 31.8(B) Connectiv",
+    "details": "",
+    "link": "https://robinsontwpmi.gov/wp-content/uploads/2026/10/Sept.-22-2026-App.-Mins.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [
+      "Zoning",
+      "Housing",
+      "Industrial"
+    ],
+    "pdfItems": "2. Will a sign be included on the Site Plan?\n1. Section 4.34(C) --The Zoning Ordinance does not allow the parking lot to be lit by fixtures on\n2. It is believed that the Commercial Building Codes require a light by every entrance.\n4. Sheet C-201 of the Site Plan states excess soil will be removed from the site. Reference\n1. Section 4.56 Bicycle and Pedestrian Pathways and Section 31.8(B) Connectivity.\n5. Soil removal per Sheet C-201 of the Site Plan indicates the removal of excess soil and",
+    "parcels": [
+      "70-08-26-200-018"
+    ],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:28:31.923922+00:00",
+    "sourceId": "OTT-ROBI-TWP-PC"
+  },
+  {
+    "id": "ec9b54b0778a8c27",
+    "county": "Allegan",
+    "source": "Cheshire Township Planning Commission",
+    "title": "September 21, 2026 Planning Commission Minutes",
+    "date": "2026-09-21",
+    "dateDisplay": "Mon, Sep 21",
+    "time": "",
+    "summary": "",
+    "details": "",
+    "link": "https://cheshiretownshipmi.gov/minutes/PC2026-0921.pdf",
+    "tag": "Recent",
+    "docType": "Minutes",
+    "topics": [],
+    "pdfItems": "",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-19T01:26:37.096292+00:00",
+    "sourceId": "ALG-CHES-TWP-PC"
   },
   {
     "id": "c842d1006d29169d",
@@ -3510,7 +3871,7 @@
     "pdfItems": "",
     "parcels": [],
     "pdfStatus": "unavailable",
-    "scrapedAt": "2026-12-18T23:00:37.127829+00:00",
+    "scrapedAt": "2026-12-19T01:27:32.108570+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -3576,7 +3937,7 @@
     "pdfItems": "7) Reports from Zoning Administrator and City Officers",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:37.483373+00:00",
+    "scrapedAt": "2026-12-19T01:27:32.170081+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   },
   {
@@ -3599,7 +3960,7 @@
     "pdfItems": "7. REPORTS FROM ZONING ADMINISTRATOR & CITY OFFICERS",
     "parcels": [],
     "pdfStatus": "parsed",
-    "scrapedAt": "2026-12-18T23:00:36.765491+00:00",
+    "scrapedAt": "2026-12-19T01:27:32.036770+00:00",
     "sourceId": "ALG-ALLE-CITY-PC"
   }
 ]
