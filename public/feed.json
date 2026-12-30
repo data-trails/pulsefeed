@@ -341,6 +341,28 @@
     "sourceId": "OTT-JAME-TWP-PC"
   },
   {
+    "id": "350f99ec7f36b50b",
+    "county": "Ottawa",
+    "source": "Village of Spring Lake Planning Commission",
+    "title": "Village of Spring Lake Planning Commission Agenda · 2026-12-15",
+    "date": "2026-12-15",
+    "dateDisplay": "Tue, Dec 15",
+    "time": "",
+    "summary": "6) EPICUREAN VILLAGE: Special Land Use Amendment to allow up to six (6) short term\n7) BLAUWKAMP: Special Land Use requests to conduct short term rentals at 110 W.",
+    "details": "",
+    "link": "https://www.springlakevillage.org/AgendaCenter/ViewFile/Agenda/_12152026-730",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "6) EPICUREAN VILLAGE: Special Land Use Amendment to allow up to six (6) short term\n7) BLAUWKAMP: Special Land Use requests to conduct short term rentals at 110 W.",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-30T15:24:53.702002+00:00",
+    "sourceId": "OTT-SPRL-VILL-PC"
+  },
+  {
     "id": "1ab873dfacd00743",
     "county": "Ottawa",
     "source": "Jamestown Charter Township Planning Commission",
@@ -1228,6 +1250,28 @@
     "pdfStatus": "parsed",
     "scrapedAt": "2026-12-28T21:27:51.616370+00:00",
     "sourceId": "OTT-TALL-TWP-PC"
+  },
+  {
+    "id": "7b947c17a8564ad4",
+    "county": "Ottawa",
+    "source": "Village of Spring Lake Planning Commission",
+    "title": "Village of Spring Lake Planning Commission Agenda · 2026-11-24",
+    "date": "2026-11-24",
+    "dateDisplay": "Tue, Nov 24",
+    "time": "",
+    "summary": "6) INFINITY DENTAL: Site Plan Review for a building addition at 102 S. Buchanan and",
+    "details": "",
+    "link": "https://www.springlakevillage.org/AgendaCenter/ViewFile/Agenda/_11242026-724",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "6) INFINITY DENTAL: Site Plan Review for a building addition at 102 S. Buchanan and",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-30T15:24:55.123225+00:00",
+    "sourceId": "OTT-SPRL-VILL-PC"
   },
   {
     "id": "3c5e8a64011227b2",
@@ -2816,6 +2860,28 @@
     "pdfStatus": "unavailable",
     "scrapedAt": "2026-10-29T17:21:52.125072+00:00",
     "sourceId": "ALG-GANG-TWP-PC"
+  },
+  {
+    "id": "074cd6307068c9b6",
+    "county": "Ottawa",
+    "source": "Village of Spring Lake Planning Commission",
+    "title": "Village of Spring Lake Planning Commission Agenda · 2026-10-27",
+    "date": "2026-10-27",
+    "dateDisplay": "Tue, Oct 27",
+    "time": "",
+    "summary": "6) CBL PROPERTIES/BARRETT BOAT WORKS: SITE PLAN AND SPECIAL LAND USE",
+    "details": "",
+    "link": "https://www.springlakevillage.org/AgendaCenter/ViewFile/Agenda/_10272026-715",
+    "tag": "Recent",
+    "docType": "Agenda",
+    "topics": [
+      "Zoning"
+    ],
+    "pdfItems": "6) CBL PROPERTIES/BARRETT BOAT WORKS: SITE PLAN AND SPECIAL LAND USE",
+    "parcels": [],
+    "pdfStatus": "parsed",
+    "scrapedAt": "2026-12-30T15:24:56.616023+00:00",
+    "sourceId": "OTT-SPRL-VILL-PC"
   },
   {
     "id": "52272bf25692dee3",

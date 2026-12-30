@@ -699,10 +699,13 @@
     "county": "Ottawa",
     "name": "Village of Spring Lake Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://www.springlakevillage.org/boards/planning-commission/",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Official-looking dedicated page; test redirect behavior in production scraper.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "url": "https://www.springlakevillage.org/AgendaCenter/Village-Planning-Commission-5",
+    "deploymentStatus": "Production",
+    "handler": "civicplus",
+    "notes": "Official village category verified against October 27, November 24 and December 15, 2026 agenda PDFs.",
+    "endpoints": {
+      "agenda_center_url": "https://www.springlakevillage.org/AgendaCenter/Village-Planning-Commission-5",
+      "base_url": "https://www.springlakevillage.org"
+    }
   }
 ]
