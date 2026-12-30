@@ -380,7 +380,7 @@ function CalendarView({ items }) {
 function SourcesView({ sourceStatus, items }) {
   const results = new Map((sourceStatus?.sources || []).map(s => [s.sourceId, s]));
   const automated = SOURCES.filter(s => s.deploymentStatus === 'Production' && s.handler !== 'manual').length;
-  const now = Date.now();
+  const [now] = useState(() => Date.now());
   const freshFor = 3 * 24 * 60 * 60 * 1000;
   const successfulStates = new Set(['collected', 'no_matches', 'archive_outside_window', 'partial']);
   const monitored = new Set(SOURCES.filter(source => {
