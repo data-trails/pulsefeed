@@ -54,5 +54,68 @@
       "rss": ""
     },
     "note": "Dedicated official page retrieved through Firecrawl on 2026-12-18 (HTTP 200); most recent linked meeting minutes dated September 16, outside current 91-day window as of test. Review independently before promotion; no coverage claim."
+  },
+  {
+    "sourceId": "ALG-CASC-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://www.cascotownship.info/meetings---planning-commission.html",
+      "rss": ""
+    },
+    "note": "Historical fixture: July 22 minutes. Archive uses extensionless off-site PDF links."
+  },
+  {
+    "sourceId": "ALG-TROW-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://trowbridgetownship.org/meeting-minutes",
+      "rss": ""
+    },
+    "note": "Historical fixture: September 17. Scope discovery to Planning Committee Meetings Minutes."
+  },
+  {
+    "sourceId": "OTT-ZEEC-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://www.zeelandtwp.org/boards_government/planning_commission/agendas_minutes.php",
+      "rss": ""
+    },
+    "note": "Official archive entry point. Verify the actual document links."
+  },
+  {
+    "sourceId": "ALG-SALE-TWP-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://salemtownshipacmi.gov/planning-commission/",
+      "rss": ""
+    },
+    "note": "Official Allegan County Planning Commission page. Verify document links."
+  },
+  {
+    "sourceId": "OTT-GRHV-CITY-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+      "rss": ""
+    },
+    "note": "Follow year links under Planning Commission. The 2026 child page is /pub/news/posts/1193."
+  },
+  {
+    "sourceId": "ALG-WAYL-CITY-PC",
+    "handler": "rss_html",
+    "endpoints": {
+      "url": "https://waylandcitymi.documents-on-demand.com/?l=ecd6e7dc1fa6eb11a336000c29a59557&r=43603139B109E83849A27FA6DE8AB5E8",
+      "rss": ""
+    },
+    "note": "User-supplied portal folder. Verify category and public document access."
+  },
+  {
+    "sourceId": "OTT-SPRL-VILL-PC",
+    "handler": "civicplus",
+    "endpoints": {
+      "agenda_center_url": "https://www.springlakevillage.org/AgendaCenter/Village-Planning-Commission-5",
+      "base_url": "https://www.springlakevillage.org"
+    },
+    "note": "Verify December 15, November 24, and October 27 agendas. Use only the village category."
   }
 ]
