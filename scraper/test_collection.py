@@ -174,7 +174,13 @@ class RegistryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'RSS mismatch'): compile_registry(self.tables)
 
     def test_candidate_cannot_activate_without_endpoints(self):
-        row = next(r for r in self.tables['Active Sources'] if r['Deployment Status'] != 'Production')
+        row = self.tables['Active Sources'][0]
+        self.tables['Source Endpoints'] = [
+            endpoint for endpoint in self.tables['Source Endpoints']
+            if endpoint['Source ID'] != row['Source ID']
+        ]
+        row['Deployment Status'] = 'Ready for Testing'
+        compile_registry(self.tables)
         row['Deployment Status'] = 'Production'
         with self.assertRaisesRegex(ValueError, 'Missing production'): compile_registry(self.tables)
 
