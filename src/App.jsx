@@ -377,9 +377,22 @@ function CalendarView({ items }) {
 // Sources view
 // ---------------------------------------------------------------------------
 
-function SourcesView({ sourceStatus }) {
+function SourcesView({ sourceStatus, items }) {
   const results = new Map((sourceStatus?.sources || []).map(s => [s.sourceId, s]));
   const automated = SOURCES.filter(s => s.deploymentStatus === 'Production' && s.handler !== 'manual').length;
+  const [now] = useState(() => Date.now());
+  const freshFor = 3 * 24 * 60 * 60 * 1000;
+  const successfulStates = new Set(['collected', 'no_matches', 'archive_outside_window', 'partial']);
+  const monitored = new Set(SOURCES.filter(source => {
+    const result = results.get(source.id);
+    const age = now - Date.parse(result?.checkedAt);
+    return source.deploymentStatus === 'Production' && source.handler !== 'manual' &&
+      successfulStates.has(result?.status) && result.successfulRequests > 0 &&
+      result.successfulRequests === result.requests && age >= 0 && age <= freshFor;
+  }).map(source => source.id));
+  const feedIds = new Set(items.map(item => item.sourceId));
+  const feedNames = new Set(items.filter(item => !item.sourceId).map(item => item.source));
+  const represented = SOURCES.filter(source => feedIds.has(source.id) || feedNames.has(source.name)).length;
   const byCounty = useMemo(() => {
     const map = {};
     SOURCES.forEach(s => { (map[s.county] = map[s.county] || []).push(s); });
@@ -388,9 +401,17 @@ function SourcesView({ sourceStatus }) {
 
   return (
     <div>
-      <p className="text-sm text-slate-500 mb-4">
-        {SOURCES.length} sources tracked across Allegan and Ottawa counties. {automated} configured for automatic collection. Others need testing or manual review.
-      </p>
+      <section className="bg-white rounded-2xl border border-slate-100 p-4 mb-4" aria-label="Monitoring coverage">
+        <h2 className="font-bold text-slate-700">
+          {sourceStatus ? `${monitored.size} of ${SOURCES.length} municipalities actively monitored` : 'Monitoring status unavailable'}
+        </h2>
+        <p className="text-sm text-slate-500 mt-1">
+          {represented} represented in the current feed · {automated} configured for automatic checks
+        </p>
+        <p className="text-xs text-slate-500 mt-2">
+          An automated check counts when its requests succeeded within the last 72 hours, even if it found no new documents.
+        </p>
+      </section>
       {Object.entries(byCounty).map(([county, sources]) => (
         <div key={county} className="mb-6">
           <h2 className="font-bold text-slate-700 mb-2">{county} County</h2>
@@ -408,6 +429,9 @@ function SourcesView({ sourceStatus }) {
                   <span className="block font-medium">{s.name}</span>
                   <span className={`block text-xs mt-1 ${['error', 'partial', 'manual'].includes(state) ? 'text-amber-700' : 'text-slate-500'}`}>
                     {labels[state] || state}{result?.checkedAt ? ` · Checked ${new Date(result.checkedAt).toLocaleString()}` : ''}
+                  </span>
+                  <span className="block text-xs text-slate-500 mt-1">
+                    {monitored.has(s.id) ? 'Current monitoring check' : 'Monitoring gap'}
                   </span>
                   {result?.issues?.length > 0 && <span className="block text-xs text-slate-500 mt-1 break-all">{result.issues[0].slice(0, 240)}</span>}
                 </span>
@@ -610,7 +634,7 @@ export default function App() {
         {activeTab === 'saved' && <SavedView items={savedItems} onUnsave={unsave} />}
 
         {/* Sources */}
-        {activeTab === 'sources' && <SourcesView sourceStatus={sourceStatus} />}
+        {activeTab === 'sources' && <SourcesView sourceStatus={sourceStatus} items={items} />}
 
       </main>
     </div>
