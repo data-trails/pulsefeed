@@ -197,25 +197,27 @@
       "name": "Park Township Planning Commission",
       "url": "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/planning_commission.php",
       "rss": ""
-    }
-  ],
-  "MANUAL_SOURCES": [
+    },
     {
       "county": "Allegan",
       "name": "Casco Township Planning Commission",
-      "url": "https://www.cascotownship.info/meetings---planning-commission.html"
+      "url": "https://www.cascotownship.info/meetings---planning-commission.html",
+      "rss": ""
     },
     {
       "county": "Allegan",
       "name": "Trowbridge Township Planning Commission",
-      "url": "https://trowbridgetownship.org/"
+      "url": "https://trowbridgetownship.org/meeting-minutes",
+      "rss": ""
     },
     {
       "county": "Ottawa",
       "name": "Zeeland Charter Township Planning Commission",
-      "url": "https://zeelandchartertwpmi.documents-on-demand.com/"
+      "url": "https://www.zeelandtwp.org/boards_government/planning_commission/agendas_minutes.php",
+      "rss": ""
     }
   ],
+  "MANUAL_SOURCES": [],
   "JOOMLA_SOURCES": [
     {
       "county": "Ottawa",

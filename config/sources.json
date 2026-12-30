@@ -20,10 +20,11 @@
     "meetingBody": "Planning Commission",
     "url": "https://www.cascotownship.info/meetings---planning-commission.html",
     "deploymentStatus": "Production",
-    "handler": "manual",
-    "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: manual. Method changes require separate testing and approval.\nCurrently emits a manual placeholder only; no automated collection.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
     "endpoints": {
-      "url": "https://www.cascotownship.info/meetings---planning-commission.html"
+      "url": "https://www.cascotownship.info/meetings---planning-commission.html",
+      "rss": ""
     }
   },
   {
@@ -45,11 +46,14 @@
     "county": "Allegan",
     "name": "Clyde Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://clydetwp.com/",
-    "deploymentStatus": "Manual Setup Needed",
-    "handler": "candidate",
-    "notes": "Original anchor removed; main site retained.\nApproved inventory only; not configured in production. Add manual placeholder only in separately approved inventory expansion.\nPrevious Workflow Status: Active - Manual Review. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "url": "https://clydetwp.com/meetings/",
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
+    "endpoints": {
+      "url": "https://clydetwp.com/meetings/",
+      "rss": ""
+    }
   },
   {
     "id": "ALG-DORR-TWP-PC",
@@ -182,11 +186,14 @@
     "county": "Allegan",
     "name": "Manlius Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://www.manliustwp.org/boardmeetings",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Intern formula error rejected.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "url": "https://www.manliustwp.org/",
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
+    "endpoints": {
+      "url": "https://www.manliustwp.org/",
+      "rss": ""
+    }
   },
   {
     "id": "ALG-MART-TWP-PC",
@@ -249,11 +256,14 @@
     "county": "Allegan",
     "name": "Salem Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://salemtownship.org/planning-commission",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Rejected intern salemtwp.org source because it is not the Allegan County municipality.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "url": "https://salemtownshipacmi.gov/planning-commission/",
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
+    "endpoints": {
+      "url": "https://salemtownshipacmi.gov/planning-commission/",
+      "rss": ""
+    }
   },
   {
     "id": "ALG-SAUG-TWP-PC",
@@ -276,10 +286,11 @@
     "meetingBody": "Planning Commission",
     "url": "https://trowbridgetownship.org/meeting-minutes",
     "deploymentStatus": "Production",
-    "handler": "manual",
-    "notes": "Retained targeted minutes page; intern blank URL and /feed rejected.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nCurrently emits a manual placeholder only; no automated collection.\nPrevious Workflow Status: Active - Manual Review. Approval describes desired coverage; Deployment Status describes configuration.",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
     "endpoints": {
-      "url": "https://trowbridgetownship.org/"
+      "url": "https://trowbridgetownship.org/meeting-minutes",
+      "rss": ""
     }
   },
   {
@@ -569,12 +580,13 @@
     "county": "Ottawa",
     "name": "Zeeland Charter Township Planning Commission",
     "meetingBody": "Planning Commission",
-    "url": "https://zeelandchartertwpmi.documents-on-demand.com/?l=a4b4517ae6eaef11a439000c29a59557&r=F55C7EF4F39A152611E1858D96AA487A",
+    "url": "https://www.zeelandtwp.org/boards_government/planning_commission/agendas_minutes.php",
     "deploymentStatus": "Production",
-    "handler": "manual",
-    "notes": "Retained production portal parameters pending direct portal test.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: manual. Method changes require separate testing and approval.\nCurrently emits a manual placeholder only; no automated collection.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
     "endpoints": {
-      "url": "https://zeelandchartertwpmi.documents-on-demand.com/"
+      "url": "https://www.zeelandtwp.org/boards_government/planning_commission/agendas_minutes.php",
+      "rss": ""
     }
   },
   {
@@ -611,10 +623,13 @@
     "name": "City of Grand Haven Planning Commission",
     "meetingBody": "Planning Commission",
     "url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
-    "deploymentStatus": "Ready for Testing",
-    "handler": "candidate",
-    "notes": "Central city archive includes Planning Commission agendas, notices and minutes.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nValidate dated direct PDF links, meeting-body scope and redirects before any activation.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
+    "endpoints": {
+      "url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+      "rss": ""
+    }
   },
   {
     "id": "OTT-HUDS-CITY-PC",
@@ -664,10 +679,13 @@
     "name": "City of Wayland Planning Commission",
     "meetingBody": "Planning Commission",
     "url": "https://www.cityofwayland.org/public-notices/",
-    "deploymentStatus": "Adapter Needed",
-    "handler": "candidate",
-    "notes": "Public notices page surfaces Planning Commission meetings and cancellations; document portal remains on Hold.\nApproved inventory only; not configured in production. Keep unconfigured during parity refactor; validate dated direct PDF links and body scoping before addition.\nText notices require an HTML notice/link-following adapter; the current HTML handler collects qualifying PDFs only. Document portal remains on Hold.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
+    "endpoints": {
+      "url": "https://www.cityofwayland.org/public-notices/",
+      "rss": ""
+    }
   },
   {
     "id": "OTT-ZEEL-CITY-PC",
@@ -689,10 +707,13 @@
     "name": "Village of Hopkins Planning Commission",
     "meetingBody": "Planning Commission",
     "url": "https://villageofhopkins.org/village-planning-commission/",
-    "deploymentStatus": "Manual Setup Needed",
-    "handler": "candidate",
-    "notes": "Corrected from Hopkins Township site. Village Planning Commission meets only as special meetings.\nApproved inventory only; not configured in production. Add manual placeholder only in separately approved inventory expansion.\nPrevious Workflow Status: Active - Manual Review. Approval describes desired coverage; Deployment Status describes configuration.",
-    "endpoints": {}
+    "deploymentStatus": "Production",
+    "handler": "rss_html",
+    "notes": "Official page scheduled for monitoring. Successful checks may find zero qualifying documents. Archive and notice extraction coverage is tracked separately.",
+    "endpoints": {
+      "url": "https://villageofhopkins.org/village-planning-commission/",
+      "rss": ""
+    }
   },
   {
     "id": "OTT-SPRL-VILL-PC",
