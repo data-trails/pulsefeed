@@ -233,7 +233,7 @@
     "handler": "rss_html",
     "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
-      "rss": "https://www.otsegotownship.org/feed",
+      "rss": "https://www.otsegotownship.org/feed/",
       "url": "https://www.otsegotownship.org/building-planning-and-zoning/"
     }
   },
@@ -387,7 +387,7 @@
     "handler": "rss_html",
     "notes": "Production = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: html.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
-      "rss": "https://www.chester-twp.org/feed",
+      "rss": "https://chesterottawami.gov/feed/",
       "url": "https://www.chester-twp.org/documents/"
     }
   },
@@ -473,7 +473,7 @@
     "handler": "rss_html",
     "notes": "Exact duplicate removed; document category retained because it contains current agenda and minutes.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nPrevious Scraper Type: file.\nPrevious Workflow Status: Active - Automated. Approval describes desired coverage; Deployment Status describes configuration.\n2026-12-18: Dedicated official Planning Commission archive verified through isolated audit; three current minutes PDFs parsed successfully. Existing RSS kept for notices.",
     "endpoints": {
-      "rss": "https://www.olivetownship.org/feed",
+      "rss": "https://olivetownship-mi.gov/feed/",
       "url": "https://olivetownship-mi.gov/planning-commission/"
     }
   },
@@ -571,7 +571,7 @@
     "handler": "rss_html",
     "notes": "Intern dedicated page could not be independently verified; retain current production source.\nProduction = configured in JSON; does not certify successful automated collection. Exact operational URLs are on Source Endpoints.\nDesired method differs from production: rss_html. Method changes require separate testing and approval.\nPrevious Workflow Status: Active - Manual Review. Approval describes desired coverage; Deployment Status describes configuration.",
     "endpoints": {
-      "rss": "http://wrighttownshipottawami.gov/feed",
+      "rss": "https://wrighttownshipottawami.gov/feed/",
       "url": "https://wrighttownshipottawami.gov/meeting-minutes/"
     }
   },
