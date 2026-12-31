@@ -381,23 +381,26 @@ function SourcesView({ sourceStatus, items }) {
   const results = new Map((sourceStatus?.sources || []).map(s => [s.sourceId, s]));
   const automated = SOURCES.filter(s => s.deploymentStatus === 'Production' && s.handler !== 'manual').length;
   const [now] = useState(() => Date.now());
+  const [attentionOnly, setAttentionOnly] = useState(false);
   const freshFor = 3 * 24 * 60 * 60 * 1000;
   const successfulStates = new Set(['collected', 'no_matches', 'archive_outside_window', 'partial']);
   const monitored = new Set(SOURCES.filter(source => {
     const result = results.get(source.id);
-    const age = now - Date.parse(result?.checkedAt);
-    return source.deploymentStatus === 'Production' && source.handler !== 'manual' &&
+    const hasPageResult = result && Object.hasOwn(result, 'pageCheckedAt');
+    const age = now - Date.parse(hasPageResult ? result.pageCheckedAt : result?.checkedAt);
+    const pageSucceeded = hasPageResult ? Boolean(result.pageCheckedAt) :
       successfulStates.has(result?.status) && result.successfulRequests > 0 &&
-      result.successfulRequests === result.requests && age >= 0 && age <= freshFor;
+      result.successfulRequests === result.requests;
+    return source.deploymentStatus === 'Production' && source.handler !== 'manual' &&
+      pageSucceeded && age >= 0 && age <= freshFor;
   }).map(source => source.id));
   const feedIds = new Set(items.map(item => item.sourceId));
   const feedNames = new Set(items.filter(item => !item.sourceId).map(item => item.source));
   const represented = SOURCES.filter(source => feedIds.has(source.id) || feedNames.has(source.name)).length;
-  const byCounty = useMemo(() => {
-    const map = {};
-    SOURCES.forEach(s => { (map[s.county] = map[s.county] || []).push(s); });
-    return map;
-  }, []);
+  const visibleSources = SOURCES.filter(source => !attentionOnly ||
+    !monitored.has(source.id) || results.get(source.id)?.issues?.length);
+  const byCounty = {};
+  visibleSources.forEach(source => { (byCounty[source.county] ||= []).push(source); });
 
   return (
     <div>
@@ -409,9 +412,17 @@ function SourcesView({ sourceStatus, items }) {
           {represented} represented in the current feed · {automated} configured for automatic checks
         </p>
         <p className="text-xs text-slate-500 mt-2">
-          An automated check counts when its requests succeeded within the last 72 hours, even if it found no new documents.
+          Successful official-page checks count for 72 hours, including checks that found no new documents.
         </p>
+        <div className="flex flex-wrap items-center justify-between gap-2 mt-3">
+          {sourceStatus?.checkedAt && <p className="text-xs text-slate-500">Last run {new Date(sourceStatus.checkedAt).toLocaleString()}</p>}
+          <label className="flex items-center gap-2 text-sm text-slate-700">
+            <input type="checkbox" checked={attentionOnly} onChange={event => setAttentionOnly(event.target.checked)} />
+            Needs attention
+          </label>
+        </div>
       </section>
+      {visibleSources.length === 0 && <p className="text-sm text-slate-500">No sources need attention.</p>}
       {Object.entries(byCounty).map(([county, sources]) => (
         <div key={county} className="mb-6">
           <h2 className="font-bold text-slate-700 mb-2">{county} County</h2>
@@ -433,7 +444,10 @@ function SourcesView({ sourceStatus, items }) {
                   <span className="block text-xs text-slate-500 mt-1">
                     {monitored.has(s.id) ? 'Current monitoring check' : 'Monitoring gap'}
                   </span>
-                  {result?.issues?.length > 0 && <span className="block text-xs text-slate-500 mt-1 break-all">{result.issues[0].slice(0, 240)}</span>}
+                  {Object.entries(result?.checkIssues || {}).map(([channel, issues]) => (
+                    <span key={channel} className="block text-xs text-amber-700 mt-1 break-words">{channel === 'rss' ? 'RSS' : channel[0].toUpperCase() + channel.slice(1)} · {issues[0]}</span>
+                  ))}
+                  {result?.issues?.length > 0 && !Object.keys(result.checkIssues || {}).length && <span className="block text-xs text-slate-500 mt-1 break-words">{result.issues[0]}</span>}
                 </span>
                 <ExternalLink size={12} className="text-slate-300 group-hover:text-slate-400 shrink-0" />
               </a>
