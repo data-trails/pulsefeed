@@ -2,8 +2,8 @@ name: Scrape planning commission feeds
 
 on:
   schedule:
-    # Runs daily at 11:00 UTC (6 AM EST / 7 AM EDT)
-    - cron: '0 11 * * *'
+    # Runs Wednesdays and Fridays at 11:00 UTC (6 AM EST / 7 AM EDT)
+    - cron: '0 11 * * 3,5'
   workflow_dispatch: # allow manual trigger from GitHub UI
 
 concurrency:

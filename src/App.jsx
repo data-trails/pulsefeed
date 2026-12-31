@@ -382,7 +382,7 @@ function SourcesView({ sourceStatus, items }) {
   const automated = SOURCES.filter(s => s.deploymentStatus === 'Production' && s.handler !== 'manual').length;
   const [now] = useState(() => Date.now());
   const [attentionOnly, setAttentionOnly] = useState(false);
-  const freshFor = 3 * 24 * 60 * 60 * 1000;
+  const freshFor = 6 * 24 * 60 * 60 * 1000;
   const successfulStates = new Set(['collected', 'no_matches', 'archive_outside_window', 'partial']);
   const monitored = new Set(SOURCES.filter(source => {
     const result = results.get(source.id);
@@ -412,7 +412,7 @@ function SourcesView({ sourceStatus, items }) {
           {represented} represented in the current feed · {automated} configured for automatic checks
         </p>
         <p className="text-xs text-slate-500 mt-2">
-          Successful official-page checks count for 72 hours, including checks that found no new documents.
+          Successful official-page checks count for six days, including checks that found no new documents.
         </p>
         <div className="flex flex-wrap items-center justify-between gap-2 mt-3">
           {sourceStatus?.checkedAt && <p className="text-xs text-slate-500">Last run {new Date(sourceStatus.checkedAt).toLocaleString()}</p>}
