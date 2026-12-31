@@ -22,7 +22,7 @@ from browser_collection import render_public_page
 from source_workbook import WORKBOOK, REGISTRY, compile_registry, read_tables, atomic_json
 from municipal_archives import REPAIRED, archive_candidates, validate_document
 from collection import (parse_date, link_date, document_link, planning_link, request_bytes,
-                        begin_source, source_diagnostics, record_issue, record_archive_date)
+                        begin_source, source_diagnostics, record_issue, record_archive_date, record_page_check)
 
 import feedparser
 import pdfplumber
@@ -188,14 +188,19 @@ def parse_flexible_date(date_str: str) -> datetime | None:
 
 
 def fetch_html(url: str) -> BeautifulSoup | None:
-    raw, final_url = request_bytes(url)
+    raw, final_url = request_bytes(url, channel='page')
     if raw is None:
         return None
     if b"sgcaptcha" in raw[:2000].lower() or b"awswaf" in raw[:2000].lower():
-        record_issue(f"Site requires browser verification: {url}")
+        record_issue(f"Site requires browser verification: {url}", "page")
         return None
     soup = BeautifulSoup(raw, "lxml")
     soup._source_url = final_url
+    if soup.get_text(strip=True):
+        record_page_check()
+    else:
+        record_issue(f"Page has no readable text: {url}", "page")
+        return None
     return soup
 
 
@@ -219,9 +224,9 @@ def date_near_link(a_tag) -> str:
 
 
 def fetch_pdf_bytes(pdf_url: str) -> bytes | None:
-    raw, _ = request_bytes(pdf_url, max_bytes=MAX_PDF_BYTES)
+    raw, _ = request_bytes(pdf_url, max_bytes=MAX_PDF_BYTES, channel='document')
     if raw is not None and not raw.lstrip().startswith(b"%PDF-"):
-        record_issue(f"Download is not a PDF: {pdf_url}")
+        record_issue(f"Download is not a PDF: {pdf_url}", "document")
         return None
     return raw
 
@@ -269,10 +274,10 @@ def _fetch_pdf_text(pdf_url: str) -> str:
         if not text.strip():
             text = PDF_OCR.recover(raw, pdf_url)
         if not text.strip():
-            record_issue(f"PDF has no extractable text in the first six pages; OCR may be needed: {pdf_url}")
+            record_issue(f"PDF has no extractable text in the first six pages; OCR may be needed: {pdf_url}", "extraction")
         return text
     except Exception as exc:
-        record_issue(f"PDF parse error {pdf_url}: {exc}")
+        record_issue(f"PDF parse error {pdf_url}: {exc}", "extraction")
         return ""
 
 
@@ -306,12 +311,12 @@ def scrape_rss(source: dict) -> list[dict]:
         return []
     items = []
     try:
-        raw, _ = request_bytes(source["rss"])
+        raw, _ = request_bytes(source["rss"], channel='rss')
         if raw is None:
             return []
         feed = feedparser.parse(raw)
         if not feed.get("version"):
-            record_issue(f"Response is not an RSS/Atom feed: {source['rss']}")
+            record_issue(f"Response is not an RSS/Atom feed: {source['rss']}", "rss")
             return []
         for entry in feed.entries[:20]:
             title = clean(entry.get("title", ""))
@@ -349,7 +354,7 @@ def scrape_rss(source: dict) -> list[dict]:
             })
 
     except Exception as exc:
-        record_issue(f"RSS parsing failed: {exc}")
+        record_issue(f"RSS parsing failed: {exc}", "rss")
 
     return items
 
@@ -418,12 +423,12 @@ def scrape_scoped_archive(source, fetch_page=None):
         text = _fetch_pdf_text(url)
         dt = validate_document(text, municipality)
         if not dt:
-            record_issue(f"Unverified commission identity or document date: {url}")
+            record_issue(f"Unverified commission identity or document date: {url}", "document")
             continue
         if not is_within_window(dt):
             continue
         if dt.year != hint.year or dt.month != hint.month:
-            record_issue(f"Archive/document meeting date mismatch: {url}")
+            record_issue(f"Archive/document meeting date mismatch: {url}", "document")
             continue
         kind = detect_doc_type(url, label, text)
         if "agenda" not in (url+" "+label).lower() and re.search(r"\b(?:was called to order|called the meeting to order|meeting was called|meeting commenced|meeting was adjourned)\b", text[:1400], re.I):
@@ -434,7 +439,7 @@ def scrape_scoped_archive(source, fetch_page=None):
             # Some municipal minutes use generic names; infer only from heading.
             if re.search(r"\bmins\b", text[:800], re.I): kind = "Minutes"
         if not kind:
-            record_issue(f"Unverified document type: {url}")
+            record_issue(f"Unverified document type: {url}", "document")
             continue
         selected = filter_pdf_by_topic(extract_agenda_items(text))
         title = f"{dt.strftime('%B %d, %Y')} Planning Commission {kind}"
@@ -452,6 +457,8 @@ def scrape_html_source(source: dict, existing_ids: set[str], *, browser=False, f
     soup = (fetch_page or (render_public_page if browser else fetch_html))(source["url"])
     if soup is None:
         return []
+    if browser and soup.get_text(strip=True):
+        record_page_check()
     page_url = soup._source_url or source["url"]
     base = soup.find("base", href=True)
     base_url = urljoin(page_url, base["href"]) if base else page_url

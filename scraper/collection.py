@@ -11,17 +11,28 @@ _diagnostics = []
 _requests = 0
 _successes = 0
 _archive_dates = []
+_check_issues = {}
+_last_page_check = None
 
 
 def begin_source():
-    global _requests, _successes
+    global _requests, _successes, _last_page_check
+    _last_page_check = None
+    _check_issues.clear()
     _diagnostics.clear()
     _archive_dates.clear()
     _requests = _successes = 0
 
 
-def record_issue(message):
+def record_issue(message, channel=None):
     _diagnostics.append(message)
+    if channel:
+        _check_issues.setdefault(channel, []).append(message)
+
+
+def record_page_check():
+    global _last_page_check
+    _last_page_check = datetime.now(timezone.utc).isoformat()
 
 
 def record_archive_date(dt):
@@ -32,10 +43,12 @@ def record_archive_date(dt):
 def source_diagnostics():
     return {'requests': _requests, 'successfulRequests': _successes,
             'issues': list(dict.fromkeys(_diagnostics)),
+            'checkIssues': {key: list(dict.fromkeys(values)) for key, values in _check_issues.items()},
+            'pageCheckedAt': _last_page_check,
             'latestArchivedDate': max(_archive_dates, default=None)}
 
 
-def request_bytes(url, max_bytes=5 * 1024 * 1024):
+def request_bytes(url, max_bytes=5 * 1024 * 1024, *, channel=None):
     global _requests, _successes
     _requests += 1
     try:
@@ -53,7 +66,7 @@ def request_bytes(url, max_bytes=5 * 1024 * 1024):
             _successes += 1
             return raw, response.url
     except (requests.RequestException, ValueError) as exc:
-        record_issue(f'{url}: {exc}')
+        record_issue(f'{url}: {exc}', channel)
         return None, url
 
 
