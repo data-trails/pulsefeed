@@ -51,7 +51,7 @@
     {
       "county": "Allegan",
       "name": "Otsego Township Planning Commission",
-      "rss": "https://www.otsegotownship.org/feed",
+      "rss": "https://www.otsegotownship.org/feed/",
       "url": "https://www.otsegotownship.org/building-planning-and-zoning/"
     },
     {
@@ -93,7 +93,7 @@
     {
       "county": "Ottawa",
       "name": "Chester Township Planning Commission",
-      "rss": "https://www.chester-twp.org/feed",
+      "rss": "https://chesterottawami.gov/feed/",
       "url": "https://www.chester-twp.org/documents/"
     },
     {
@@ -111,7 +111,7 @@
     {
       "county": "Ottawa",
       "name": "Olive Township Planning Commission",
-      "rss": "https://www.olivetownship.org/feed",
+      "rss": "https://olivetownship-mi.gov/feed/",
       "url": "https://olivetownship-mi.gov/planning-commission/"
     },
     {
@@ -141,7 +141,7 @@
     {
       "county": "Ottawa",
       "name": "Wright Township Planning Commission",
-      "rss": "http://wrighttownshipottawami.gov/feed",
+      "rss": "https://wrighttownshipottawami.gov/feed/",
       "url": "https://wrighttownshipottawami.gov/meeting-minutes/"
     },
     {
